@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《天文醫案》（三喜齋昌純，安永二年，千葉大學附屬圖書館亥鼻分館，國書 300055487） / Tenbun ian — A Japanese Medical Casebook Attributed to Sankisai (1773 Edition)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055487-tenbun-ian/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「天文医案」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055487">81642</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨。逐欄本以〔 〕記小字、旁訓、訓點與返點。閱讀本略去旁訓、訓點與返點，保留正文假名、重文、合文、句讀與正文數量。夾註及書目小字用圓括號，｜分隔原有小行。 ab represents one vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>天文醫案</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/2"/>
+<ab xml:id="c003R01" type="byline" n="R01">三喜齋先生稿本　參河<hi rend="small">若山立意　評註｜加藤玄順　校正</hi></ab>
+<ab xml:id="c003R02" type="label" n="R02">天文醫案</ab>
+<ab xml:id="c003R03" type="imprint" n="R03">大阪　星文堂</ab>
+<ab xml:id="c003L01" type="label" n="L01">天文醫案敘</ab>
+<ab xml:id="c003L02" type="column" n="L02">醫案者。天文年間昌純子所述</ab>
+<ab xml:id="c003L03" type="column" n="L03">也。當此際海內雺霧。英雄競起</ab>
+<ab xml:id="c003L04" type="column" n="L04">並驅逐鹿。人氣猛健也。右方者</ab>
+<ab xml:id="c003L05" type="column" n="L05">流。謂天地無古今矣。然如彼昔</ab>
+<ab xml:id="c003L06" type="column" n="L06">文章掃地偶觀國字鄙語之方</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">書。則盡是萬病一熱之教也野</ab>
+<ab xml:id="c004R02" type="column" n="R02">夫脚力。些不渉虛者。可獲速効</ab>
+<ab xml:id="c004R03" type="column" n="R03">耳。方中。以巴豆大黄爲專用者。</ab>
+<ab xml:id="c004R04" type="column" n="R04">與萬病一毒之教。大同小異。而</ab>
+<ab xml:id="c004R05" type="column" n="R05">其療法畧佀焉。友人敬齋。乞序</ab>
+<ab xml:id="c004R06" type="column" n="R06">於余。授諸剞劂氏。蓋欲使人知</ab>
+<ab xml:id="c004L01" type="column" n="L01">古今有異治也。方今升平日久</ab>
+<ab xml:id="c004L02" type="column" n="L02">國富人逸。而內傷病居多矣。老</ab>
+<ab xml:id="c004L03" type="column" n="L03">醫傳有云。亂世。肝膽氣鬱少。治</ab>
+<ab xml:id="c004L04" type="column" n="L04">世。肝膽氣鬱多。故以熊膽開其</ab>
+<ab xml:id="c004L05" type="column" n="L05">鬱。令肝膽氣達。此言也實中矣。</ab>
+<ab xml:id="c004L06" type="column" n="L06">然則治法亦因治亂風氣。不可</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">無取舍云</ab>
+<ab xml:id="c005R02" type="byline" n="R02">明和辛卯孟冬藤<unclear>懿</unclear>之書于主</ab>
+<ab xml:id="c005R03" type="byline" n="R03">篤菴</ab>
+<ab xml:id="c005L01" type="label" n="L01">天文醫案序</ab>
+<ab xml:id="c005L02" type="column" n="L02">酌今可以觀古者。其惟方藥乎。享</ab>
+<ab xml:id="c005L03" type="column" n="L03">保中。有<unclear>茂谷</unclear>翁某君。先人之執也。</ab>
+<ab xml:id="c005L04" type="column" n="L04">嘗持一書來。謂先人曰。僕家世傳三喜</ab>
+<ab xml:id="c005L05" type="column" n="L05">齋昌純。天文中所著方書二卷。然</ab>
+<ab xml:id="c005L06" type="column" n="L06">案不佞不進醫<hi rend="small"><gap reason="illegible"/></hi>。不知其可否。願</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">贈諸<unclear>足下</unclear>。以有可用者。擇用焉。先人</ab>
+<ab xml:id="c006R02" type="column" n="R02">謝其厚意而藏之云。某少時讀之。竊</ab>
+<ab xml:id="c006R03" type="column" n="R03">自謂某家自曾祖。傳醫業。到于今。</ab>
+<ab xml:id="c006R04" type="column" n="R04">安用此國字書爲矣。客案曝書之</ab>
+<ab xml:id="c006R05" type="column" n="R05">日。或閱之曰。是書也。天下應只此一本。</ab>
+<ab xml:id="c006R06" type="column" n="R06">盍公于世。予曰今之方書。汗牛充棟。</ab>
+<ab xml:id="c006L01" type="column" n="L01">何必有求此。既而憮然改曰。求之與</ab>
+<ab xml:id="c006L02" type="column" n="L02">不求。置而不論也。酌今可以觀古者。</ab>
+<ab xml:id="c006L03" type="column" n="L03">其惟方藥乎。將使世人知此時有</ab>
+<ab xml:id="c006L04" type="column" n="L04"><unclear>若</unclear>人而施治如此不亦可乎。乃敢</ab>
+<ab xml:id="c006L05" type="column" n="L05"><unclear>辨</unclear>以此爲治病之規矩也。竟殺木。</ab>
+<ab xml:id="c006L06" type="column" n="L06">以示于世云。</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/6"/>
+<ab xml:id="c007R01" type="byline" n="R01">明和八年辛卯冬十月</ab>
+<ab xml:id="c007R02" type="byline" n="R02">三河　敬齋主人撰</ab>
+<ab xml:id="c007L01" type="label" n="L01">附言</ab>
+<ab xml:id="c007L02" type="column" n="L02">○此書原本平假字ニ行草雜書セリ今片假字ニ眞</ab>
+<ab xml:id="c007L03" type="column" n="L03">字雜書ス</ab>
+<ab xml:id="c007L04" type="column" n="L04">○三喜齋ヨリ茂呂氏ニ授ケシトキハ書ノ題目ナ<unclear>シ</unclear>享保中</ab>
+<ab xml:id="c007L05" type="column" n="L05">茂呂翁ヨリ先人ニ贈テ三喜齋秘法ト名ツク今天文醫</ab>
+<ab xml:id="c007L06" type="column" n="L06">案ト名ヅクルハ主篤菴主人ノ改定ナリ</ab>
+<ab xml:id="c007L07" type="column" n="L07">○本文ノ傍間漢字アルハ主篤菴ノ附スルトコロナリ</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">○寒熱論及痘瘡麻疹妊婦等ノ論後ノ低書ハ余カ加フ</ab>
+<ab xml:id="c008R02" type="column" n="R02">ルトコロナリ</ab>
+<ab xml:id="c008R03" type="column" n="R03">○藥方中原本はんげトアルハ今半夏ト書スなんかトアルト</ab>
+<ab xml:id="c008R04" type="column" n="R04">コロハハンカト書ス或ハ半夏ナラント疑フトイヘドモ臆斷ヲモツ</ab>
+<ab xml:id="c008R05" type="column" n="R05">テ妄ニコレヲ改メズ</ab>
+<ab xml:id="c008R06" type="column" n="R06">○三喜齋ハ東國ノ人ト見ユレトモ其郷邑ヲ知ラズ本朝醫考</ab>
+<ab xml:id="c008R07" type="column" n="R07">病家示訓ニ載ル所ノ導道諱ハ三喜ト同人ナラス導道ハ天</ab>
+<ab xml:id="c008L01" type="column" n="L01">文六年ニ卒スト醫考ニ見ルニ此書ハ天文十八年ノ著述</ab>
+<ab xml:id="c008L02" type="column" n="L02">ナリ導道ハ明<hi rend="small">シ</hi>國ニ到テ留ル事十二年東垣丹溪ノ術ヲ</ab>
+<ab xml:id="c008L03" type="column" n="L03">學ブト見ユ此書ノ治法ハ劉守眞張子和ニ似タレハ其術ヲ</ab>
+<ab xml:id="c008L04" type="column" n="L04">ナレカラス初學ノ士誤テ同人ト爲ン事ヲ恐テコレヲ記ス</ab>
+<ab xml:id="c008L05" type="column" n="L05">○此書ノ治法世俗ノ所謂古方家ノ術ニ似タレトモ理中圓</ab>
+<ab xml:id="c008L06" type="column" n="L06">ヲ用ルナト小異アリ此書ヲ見ン人玩味アルヘキナリ</ab>
+<ab xml:id="c008L07" type="byline" n="L07">敬　齋</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/8"/>
+<ab xml:id="c009L01" type="column" n="L01">○夫<hi rend="small">ソレ</hi>寒<hi rend="small">カン</hi>熱<hi rend="small">子ツ</hi>ヲ見<hi rend="small">ミ</hi>ワケベキ事<hi rend="small">コト</hi>。カウベ<hi rend="small">頭</hi>オモク<hi rend="small">重</hi>。ハナ<hi rend="small">鼻</hi>フサガリ<hi rend="small">塞</hi>。クチ<hi rend="small">口</hi>カハキ<hi rend="small">乾</hi>。腰<hi rend="small">コシ</hi></ab>
+<ab xml:id="c009L02" type="column" n="L02">痛<hi rend="small">イタミ</hi>ホ子<hi rend="small">骨</hi>痛。ケ<hi rend="small">痙</hi>シベキ<hi rend="small">癖</hi>指出<hi rend="small">サシイデ</hi>。身<hi rend="small">ミ</hi>シビレ<hi rend="small">痺</hi>。シハブキ<hi rend="small">嗽</hi>出<hi rend="small">イデ</hi>。コヱ<hi rend="small">声</hi>オモク<hi rend="small">重</hi>。痰<hi rend="small">タン</hi>子バリ<hi rend="small">粘</hi>。</ab>
+<ab xml:id="c009L03" type="column" n="L03">汗<hi rend="small">アセ</hi>出<hi rend="small">イデ</hi>足<hi rend="small">アシ</hi>冷<hi rend="small">ヒエ</hi>。腹<hi rend="small">ハラ</hi>フクレ<hi rend="small">滿</hi>。ムカヒケ<hi rend="small">嘔</hi>有。又コサムケ<hi rend="small">惡寒</hi>ダチ耳<hi rend="small">ミヽ</hi>ナリ<hi rend="small">鳴</hi>。腹<hi rend="small">ハラ</hi>アツク<hi rend="small">熱</hi>。</ab>
+<ab xml:id="c009L04" type="column" n="L04">小用<hi rend="small">セウヨウ</hi>黄<hi rend="small">キ</hi>色<hi rend="small">イロ</hi>ニ濁<hi rend="small">ニゴ</hi>リ渋<hi rend="small">シブ</hi>リ。目<hi rend="small">メ</hi>マハリ<hi rend="small">眩</hi>頭<hi rend="small">カシラ</hi>ウチ<hi rend="small">痛</hi>。コヱ<hi rend="small">声</hi>シ井<hi rend="small">啞</hi>。オクビ<hi rend="small">噫</hi>出<hi rend="small">イデ</hi>。イキ<hi rend="small">倍</hi></ab>
+<ab xml:id="c009L05" type="column" n="L05">クルシク<hi rend="small">息</hi>。ケツナ<hi rend="small">喘</hi>ド痛<hi rend="small">イタム</hi>ハミナミナ。熱<hi rend="small">子ツ</hi>氣<hi rend="small">キ</hi>ナリ。スヽハナ<hi rend="small">清涕</hi>油<hi rend="small">ユ</hi>新<hi rend="small">シン</hi>ナク出<hi rend="small">イヅル</hi>モ</ab>
+<ab xml:id="c009L06" type="column" n="L06">熱<hi rend="small">子ツ</hi>氣<hi rend="small">キ</hi>ナリ。但<hi rend="small">タヽシ</hi>冬<hi rend="small">フユ</hi>ハ。チトカハルベシ。春<hi rend="small">ハル</hi>ノ末<hi rend="small">スエ</hi>ヨリ秋<hi rend="small">アキ</hi>ノ末<hi rend="small">スエ</hi>マデ。只<hi rend="small">タヾ</hi>熱<hi rend="small">子ツ</hi></ab>
+<ab xml:id="c009L07" type="column" n="L07">氣<hi rend="small">キ</hi>ナリ。シハブキ<hi rend="small">嗽</hi>出<hi rend="small">イデ</hi>。スヽハナ<hi rend="small">清涕</hi>出<hi rend="small">イヅル</hi>ハ風<hi rend="small">カゼ</hi>ヲ引<hi rend="small">ヒキ</hi>候ヤウニ。皆々<hi rend="small">ミナヽヽ</hi>心<hi rend="small">コヽロ</hi>得<hi rend="small">エ</hi>ラレ</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">候大ニヒガ事<hi rend="small">コト</hi>ニテ候。冬<hi rend="small">フユ</hi>ニテ候ハヾセメテナリ。ハナ<hi rend="small">鼻</hi>ノフサガリ<hi rend="small">塞</hi></ab>
+<ab xml:id="c010R02" type="column" n="R02">タルハ本<hi rend="small">モト</hi>ヨリ熱<hi rend="small">アツ</hi>氣<hi rend="small">キ</hi>ナリ。夜中<hi rend="small">ヤチウ</hi>子イリ<hi rend="small">寢</hi>テ。ハナ<hi rend="small">鼻</hi>フサガル<hi rend="small">塞</hi>ハ上實<hi rend="small">シヤウジツ</hi>ナ</ab>
+<ab xml:id="c010R03" type="column" n="R03">リ。又<hi rend="small">マタ</hi>熱<hi rend="small">子ツ</hi>氣<hi rend="small">キ</hi>タル故<hi rend="small">ユヘ</hi>ナリ。但<hi rend="small">タヾシ</hi>唐瘡煩<hi rend="small">ワヅラヒ</hi>候者<hi rend="small">モノ</hi>十人ニ七八人ハミナ。ハ</ab>
+<ab xml:id="c010R04" type="column" n="R04">ナフサガリ候。是<hi rend="small">コレ</hi>モ上實<hi rend="small">シヤウジツ</hi>ナリ。サリナガラタイガイ唐瘡ノ餘<hi rend="small">ヨ</hi></ab>
+<ab xml:id="c010R05" type="column" n="R05">氣<hi rend="small">キ</hi>ニテフサガル<hi rend="small">塞</hi>ナリ。コレハサンワウグハン<hi rend="small">三黄丸</hi>。ビキウヱン<hi rend="small">備急圓</hi>。又<hi rend="small">マタ</hi>ハ白物<hi rend="small">シロモノ</hi><hi rend="small">口傳</hi></ab>
+<ab xml:id="c010R06" type="column" n="R06">肝要<hi rend="small">カンヨウ</hi>ナリ。ワランベ<hi rend="small">童</hi>モ風<hi rend="small">カゼ</hi>ヲ引<hi rend="small">ヒキ</hi>タル様<hi rend="small">ヤウ</hi>ニ。シハブキ<hi rend="small">嗽</hi>出<hi rend="small">イデ</hi>。水バナ<hi rend="small">清涕</hi>出<hi rend="small">イヅル</hi>ナリ</ab>
+<ab xml:id="c010R07" type="column" n="R07">夫<hi rend="small">ソレ</hi>ヲアタヽメ<hi rend="small">温</hi>候養生<hi rend="small">ヨウジヤウ</hi>。又<hi rend="small">マタ</hi>フウ<hi rend="small">風</hi>藥<hi rend="small">ヤク</hi>ナドヲ用可<hi rend="small">レ</hi>然也。殊<hi rend="small">コト</hi>ニ春<hi rend="small">ハル</hi>ノ末<hi rend="small">スエ</hi></ab>
+<ab xml:id="c010L01" type="column" n="L01">ヨリ秋<hi rend="small">アキ</hi>ノ末<hi rend="small">スエ</hi>マデコノ御心得肝要<hi rend="small">カンヨウ</hi>也。風<hi rend="small">カゼ</hi>ヲ引<hi rend="small">ヒキ</hi>タル様<hi rend="small">ヤウ</hi>ニテ。シハブキ<hi rend="small">嗽</hi></ab>
+<ab xml:id="c010L02" type="column" n="L02">スヽハナ<hi rend="small">清涕</hi>出<hi rend="small">イヅル</hi>トモ。或<hi rend="small">アルヒハ</hi>カザ<hi rend="small">惡</hi>ニツミ<hi rend="small">風</hi>ナド出來。クチ<hi rend="small">口</hi>ノウチ<hi rend="small">心</hi>アツク<hi rend="small">熱</hi>。テ<hi rend="small">手</hi>ノ</ab>
+<ab xml:id="c010L03" type="column" n="L03">ウチ<hi rend="small">心</hi>又<hi rend="small">マタ</hi>腹<hi rend="small">ハラ</hi>ナドアツク<hi rend="small">熱</hi>候ハヾ。只<hi rend="small">タヾ</hi>熱<hi rend="small">子ツ</hi>氣<hi rend="small">キ</hi>ト心得ベキナリ</ab>
+<ab xml:id="c010L04" type="column" n="L04">按<hi rend="small">アン</hi>ズルニ唐瘡<hi rend="small">タウサウ</hi>ハ即<hi rend="small">スナハチ</hi>揚梅瘡<hi rend="small">ヤウバイサウ</hi>ナリ</ab>
+<ab xml:id="c010L05" type="column" n="L05">○寒<hi rend="small">カン</hi>タル様躰ハ。脉<hi rend="small">ミヤク</hi>コトシユナク<hi rend="small">數</hi>。面ノ色<hi rend="small">イロ</hi>サウサウト<hi rend="small">蒼々</hi>シテ。腹<hi rend="small">ハラ</hi>ニ</ab>
+<ab xml:id="c010L06" type="column" n="L06">身<hi rend="small">ミ</hi>スクナク。チイサクシテアツキ物<hi rend="small">モノ</hi>ヲコノミ<hi rend="small">好</hi>。スキ<hi rend="small">酸</hi>物<hi rend="small">モノ</hi>ヲイヤガリ<hi rend="small">惡</hi>。</ab>
+<ab xml:id="c010L07" type="column" n="L07">クダリ<hi rend="small">大便</hi>ヤスク候。但<hi rend="small">タヾシ</hi>アツキ物<hi rend="small">モノ</hi>ヲコノミ候モノモ煩<hi rend="small">ワヅラヒ</hi>ニヨリ</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">熱<hi rend="small">アツ</hi>氣<hi rend="small">キ</hi>ニモソノ分<hi rend="small">ブン</hi>ニ候。當世<hi rend="small">タウセイ</hi>ハ寒<hi rend="small">カン</hi>タルモノ百人<hi rend="small">ヒヤクニン</hi>ノウチニ一人<hi rend="small">ニン</hi>二</ab>
+<ab xml:id="c011R02" type="column" n="R02">人<hi rend="small">ニン</hi>モナク候。エンテイゴゾンヂノ前<hi rend="small">マヘ</hi>ニ候。寒<hi rend="small">カン</hi>ヽタルモノハ一人<hi rend="small">ニン</hi>モ有</ab>
+<ab xml:id="c011R03" type="column" n="R03">マジク候ト御心得<hi rend="small">ヲンコヽロエ</hi>可<hi rend="small">レ</hi>有<hi rend="small">レ</hi>之候。此<hi rend="small">コノ</hi>儀<hi rend="small">ギ</hi>療治<hi rend="small">リヤウヂ</hi>ノウチニテ候。マタ</ab>
+<ab xml:id="c011R04" type="column" n="R04">脉<hi rend="small">ミヤク</hi>ニトシユ<hi rend="small">數</hi>ナキニ熱<hi rend="small">子ツ</hi>氣<hi rend="small">キ</hi>ノ煩<hi rend="small">ワヅラヒ</hi>多<hi rend="small">オホク</hi>候。ソノ様躰共<hi rend="small">トモ</hi>熱證<hi rend="small">子ツシヤウ</hi>ニ候ハヽ。</ab>
+<ab xml:id="c011R05" type="column" n="R05">脉<hi rend="small">ミヤク</hi>ニ御<hi rend="small">ヲン</hi>トリ合<hi rend="small">アヒ</hi>ナク。様躰ニ御取合<hi rend="small">ヲントリアヒ</hi>候テ養生<hi rend="small">ヤウジヤウ</hi>肝要<hi rend="small">カンヨウ</hi>也<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c011R06" type="column" n="R06">○タトヘ風引<hi rend="small">カゼヒキ</hi>候トモ。春<hi rend="small">ハル</hi>ノ末<hi rend="small">スエ</hi>ヨリ秋<hi rend="small">アキ</hi>ノ半<hi rend="small">ナカバ</hi>マデハ。ハヤクサマス<hi rend="small">解熱</hi>養<hi rend="small">ヨウ</hi></ab>
+<ab xml:id="c011R07" type="column" n="R07">生<hi rend="small">ジヤウ</hi>秘事<hi rend="small">ヒジ</hi>ニテ候。フウ<hi rend="small">風</hi>藥<hi rend="small">ヤク</hi>ナド三日トオモヒ候テハ。サメ<hi rend="small">解</hi>カ子申ベシ</ab>
+<ab xml:id="c011L01" type="column" n="L01">一日二日用候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。又秋ハ陽氣<hi rend="small">ヤウキ</hi>オトロヘ。腹<hi rend="small">フク</hi>中カヒナキ<hi rend="small">虛</hi>物<hi rend="small">モノ</hi>ニ</ab>
+<ab xml:id="c011L02" type="column" n="L02">テ候。夫<hi rend="small">ソレ</hi>ヲバ。ヤウヤク<hi rend="small">漸</hi>ニサマシ候テ能<hi rend="small">ヨク</hi>候。キツキ<hi rend="small">劇</hi>養生<hi rend="small">ヤウジヤウ</hi>アシク候</ab>
+<ab xml:id="c011L03" type="column" n="L03">但<hi rend="small">タヾシ</hi>病者<hi rend="small">ビヤウジヤ</hi>ノ様躰ヲ見合<hi rend="small">ミアハセ</hi>候テ養生<hi rend="small">ヤウジヤウ</hi>肝<hi rend="small">カン</hi>要ナリ。ヘ<unclear>ヰキ</unclear>養生<hi rend="small">ヤウジヤウ</hi>エン</ab>
+<ab xml:id="c011L04" type="column" n="L04">三モ<hi rend="small">モツトモ</hi>ニ候</ab>
+<ab xml:id="c011L05" type="column" n="L05">○ハウサウ<hi rend="small">痘瘡</hi>ハ様躰色々<hi rend="small">イロヽヽ</hi>ニ候。ツヨキ<hi rend="small">強</hi>ハ身レイシキ<hi rend="small">例式</hi>ノ煩<hi rend="small">ワヅラヒ</hi>ヨリツヨ<hi rend="small">甚</hi></ab>
+<ab xml:id="c011L06" type="column" n="L06">クアツク<hi rend="small">熱</hi>候。サイサイ<hi rend="small">時々</hi>氣ヲウシナヒ候モ御坐候。ムシ<hi rend="small">虫</hi>ケノヤウニ。</ab>
+<ab xml:id="c011L07" type="column" n="L07">トキ<hi rend="small">吐</hi>ヤク<hi rend="small">逆</hi>イタシ候。先々<hi rend="small">マヅヽヽ</hi>一日ハヤウダイヲ御ランシ合<hi rend="small">アハセ</hi>ラレバヤウ</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">ダイニ少見エ申ベシ。タトヒ見エ申サズ候トモ。セン藥ヲ少</ab>
+<ab xml:id="c012R02" type="column" n="R02">ヅヽ用サセラレハヤ少<hi rend="small">スコシ</hi>ヅヽ見エ<hi rend="small">見點</hi>申候ハヾ。又別ノセンヤクヲアタ</ab>
+<ab xml:id="c012R03" type="column" n="R03">ヘ。イデキ候テノチモ。ホツ子ツ<hi rend="small">發熱</hi>強<hi rend="small">ツヨ</hi>ク候ハヾ。ハヤク<hi rend="small">急</hi>サマス<hi rend="small">解</hi>養生可</ab>
+<ab xml:id="c012R04" type="column" n="R04"><hi rend="small">レ</hi>然候。サンワウグハン<hi rend="small">三黄丸</hi>ヲモ。出來<hi rend="small">出痘</hi>候テヨリ二日バカリ後ヨリ熱氣</ab>
+<ab xml:id="c012R05" type="column" n="R05">ニ。ヨワク<hi rend="small">少</hi>用サセラルベク候　ハウ瘡<hi rend="small">サウ</hi>ハ。シヤウカン<hi rend="small">傷寒</hi>同前<hi rend="small">ドウゼン</hi>ナル熱氣。カ</ab>
+<ab xml:id="c012R06" type="column" n="R06">ギリナク<hi rend="small">無限</hi>候カルガルシク<hi rend="small">輕忽</hi>養生候テハ。不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>然候。裏<hi rend="small">大便</hi>サイシヨヨリ</ab>
+<ab xml:id="c012R07" type="column" n="R07">下<hi rend="small">クダ</hi>リ候ハ大セツニ候。夫<hi rend="small">ソレ</hi>ヲバアマリサマス<hi rend="small">解熱</hi>養生<hi rend="small">ヤウジヤウ</hi>ハアシク候。カルキ<hi rend="small">輕</hi></ab>
+<ab xml:id="c012L01" type="column" n="L01">藥ヲ少<hi rend="small">スコシ</hi>ツヽ用。熱<hi rend="small">子ツ</hi>氣<hi rend="small">キ</hi>ノカサナリ候ニシタガツテ。次<hi rend="small">シ</hi>第<hi rend="small">ダイ</hi>ニツヨク。サ</ab>
+<ab xml:id="c012L02" type="column" n="L02">マシテ可<hi rend="small">レ</hi>然ナリ氣<hi rend="small">キ</hi>ヲウシナヒ絶入<hi rend="small">セツニユ</hi>イク度<hi rend="small">タビ</hi>有<hi rend="small">アリ</hi>トモ出來<hi rend="small">出痘前</hi>候ハス。ハ</ab>
+<ab xml:id="c012L03" type="column" n="L03">ジメニハ少<hi rend="small">スコシ</hi>モクルシカラズ候。其時<hi rend="small">ソノトキ</hi>氣藥<hi rend="small">キヤク</hi><hi rend="small">氣付</hi>セイシン<hi rend="small">清心</hi>圓<hi rend="small">ヱン</hi>ナド。少<hi rend="small">スコシ</hi>ヅヽ</ab>
+<ab xml:id="c012L04" type="column" n="L04">水<hi rend="small">ミヅ</hi>ニテウスクトキ。用サセ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。出來候テ後<hi rend="small">ノチ</hi>氣<hi rend="small">キ</hi>ヲウシナヒ絶入</ab>
+<ab xml:id="c012L05" type="column" n="L05">イタシ候ハヾ。イキガタク<hi rend="small">難治</hi>候。出來候ハヌ。サイシヨハ。イカヤウニ</ab>
+<ab xml:id="c012L06" type="column" n="L06">煩<hi rend="small">ワヅラヒ</hi>候トモ不<hi rend="small">ズレ</hi>苦<hi rend="small">クルシカラ</hi>候千言万句<hi rend="small">センゲンバンク</hi>煩<hi rend="small">ワヅラヒ</hi>ノウチハ申ニオヨバズナホリ候</ab>
+<ab xml:id="c012L07" type="column" n="L07">テ魚<hi rend="small">ウヲ</hi>鳥<hi rend="small">トリ</hi>アシク候。カルク煩<hi rend="small">ワヅラヒ</hi>候モノハ少<hi rend="small">スコシ</hi>早<hi rend="small">ハヤ</hi>ク魚<hi rend="small">ウヲ</hi>ヲ用候テ不<hi rend="small">ズレ</hi>苦<hi rend="small">クルシカラ</hi>。左<hi rend="small">サ</hi></ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">様<hi rend="small">ヤウ</hi>ニ候トモ。アマリ早<hi rend="small">ハヤ</hi>ク用候ハヾカサ<hi rend="small">瘡</hi>出來何<hi rend="small">ナニ</hi>トナク煩<hi rend="small">ワヅラヒ</hi>申ベシ。其<hi rend="small">ソノ</hi></ab>
+<ab xml:id="c013R02" type="column" n="R02">心持<hi rend="small">コヽロモチ</hi>カンエウナリ</ab>
+<ab xml:id="c013R03" type="column" n="R03">○ハウサウ<hi rend="small">痘瘡</hi>ノサイシヨ<hi rend="small">最初</hi>ニ可<hi rend="small">ベキレ</hi>用藥。周麻飲<hi rend="small">シウマイン</hi>三日コロマデ可<hi rend="small">ベキレ</hi>用ナリ。</ab>
+<ab xml:id="c013R04" type="column" n="R04">升麻<hi rend="small">シヤウマ</hi>三分葛根<hi rend="small">カツコン</hi>一兩芍藥<hi rend="small">シヤクヤク</hi>二分枳實三分甘草<hi rend="small">カンサウ</hi>少是<hi rend="small">コレ</hi>ヲ能々<hi rend="small">ヨク〳〵</hi>合<hi rend="small">アハセ</hi>。ウ</ab>
+<ab xml:id="c013R05" type="column" n="R05">スクセンジ候テ。ノミ候。オホコニハコノマヽモ少<hi rend="small">スコシ</hi>ヅヽ可<hi rend="small">レ</hi>然候。又<hi rend="small">マタ</hi>ノミ</ab>
+<ab xml:id="c013R06" type="column" n="R06">ヱヌ。ワランベ<hi rend="small">童</hi>ニハ。水<hi rend="small">ミヅ</hi>ニウメテ少<hi rend="small">スコシ</hi>ヅヽアタヘベシ。又<hi rend="small">マタ</hi>乳<hi rend="small">チ</hi>ノマセ候モノニモ。</ab>
+<ab xml:id="c013R07" type="column" n="R07">サイサイ<hi rend="small">時々</hi>用サセ其<hi rend="small">ソノ</hi>刻<hi rend="small">トキ</hi>乳<hi rend="small">チ</hi>ヲ。ヤカテノマセ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候</ab>
+<ab xml:id="c013L01" type="column" n="L01">○ヤウヤク出來候テ。オコリザメ<hi rend="small">熱往來</hi>裏<hi rend="small">リ</hi>ツカヘ候時<hi rend="small">トキ</hi>ノ藥。清肌散<hi rend="small">セイキサン</hi>。</ab>
+<ab xml:id="c013L02" type="column" n="L02">コレハ四日<hi rend="small">ヨツカ</hi>五日<hi rend="small">イツ</hi>ゴロヨリ。　柴胡<hi rend="small">サイコ</hi>一兩葛根<hi rend="small">カツコン</hi>一兩黄芩<hi rend="small">ワウゴン</hi>一兩枳實三分芍<hi rend="small">シヤク</hi></ab>
+<ab xml:id="c013L03" type="column" n="L03">藥<hi rend="small">ヤク</hi>二分升麻<hi rend="small">シヤウマ</hi>一分甘草<hi rend="small">カンサウ</hi>少。用様<hi rend="small">ヤウ</hi>ハ同前<hi rend="small">ドウゼン</hi>ナリ。是<hi rend="small">コレ</hi>ニテ<unclear>モ</unclear>熱氣<hi rend="small">子ツキ</hi>サメカ</ab>
+<ab xml:id="c013L04" type="column" n="L04">子。裏<hi rend="small">リ</hi>モ。ツカヘバ別<hi rend="small">ベツ</hi>ノ藥用ベキナリ</ab>
+<ab xml:id="c013L05" type="column" n="L05">○四五<hi rend="small">シゴ</hi>日ノチ<hi rend="small">後</hi>。オコリザメ<hi rend="small">熱往來</hi>。ツヨク。子ツシ裏<hi rend="small">リ</hi>モツカヘコヽロニヤウヤク。</ab>
+<ab xml:id="c013L06" type="column" n="L06">灌膿<hi rend="small">ウミタマリ</hi>候時分<hi rend="small">ジブン</hi>ヨリアタヘ候藥。加減清肌散<hi rend="small">カゲンセイキサン</hi>。柴胡<hi rend="small">サイコ</hi>二兩黄芩<hi rend="small">ワウゴン</hi>二兩</ab>
+<ab xml:id="c013L07" type="column" n="L07">大黄<hi rend="small">ダイワウ</hi>二兩枳實一兩芍藥<hi rend="small">シヤクヤク</hi>三分ハンカ二分甘草<hi rend="small">カンザウ</hi>少。ミナミナウミ候</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">テ。オコリザメ<hi rend="small">熱往來</hi>シゲク候テクチ<hi rend="small">口舌瘡</hi>ノウチナドニモノ出來候ハヾ。</ab>
+<ab xml:id="c014R02" type="column" n="R02">犀角<hi rend="small">サイカク</hi>ヲ二分<hi rend="small">フン</hi>バカリクハヘ<hi rend="small">加</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候ミナミナウミ候テ。ヤウヤウ。ス</ab>
+<ab xml:id="c014R03" type="column" n="R03">コシヅヽホシケウミナドイテ候ハヾ。連翹<hi rend="small">レンギヤウ</hi>ヲ二分<hi rend="small">フン</hi>バカリ。クハヘ<hi rend="small">加</hi>可</ab>
+<ab xml:id="c014R04" type="column" n="R04"><hi rend="small">レ</hi>然候。サンワウ丸<hi rend="small">三黄グハン</hi>サイサイ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。ツヨクウミ。ホツ<hi rend="small">發</hi></ab>
+<ab xml:id="c014R05" type="column" n="R05">子ツ<hi rend="small">熱</hi>モ候テ。オコリザメ<hi rend="small">熱往來</hi>シゲク候ハヾビキウヱン<hi rend="small">備急圓</hi>可<hi rend="small">ベ<unclear>ク</unclear>レ</hi>然<hi rend="small">シカル</hi>候。裏<hi rend="small">リ</hi>ハヨキ</ab>
+<ab xml:id="c014R06" type="column" n="R06">コロニテ。ホツ子ツ<hi rend="small">發熱</hi>ツヨク。オコリザメ<hi rend="small">熱往來</hi>アラバビキウヱン<hi rend="small">備急圓</hi>ヲ。少<hi rend="small">スコシ</hi>ヅヽ</ab>
+<ab xml:id="c014R07" type="column" n="R07">三<hi rend="small">サン</hi>ワウ丸<hi rend="small">グハン</hi>ニマゼベキ者<hi rend="small">モノ</hi>也<hi rend="small">ナリ</hi>。裏<hi rend="small">リ</hi>モツカヘ。オコリザメ<hi rend="small">熱往來</hi>シゲク。口<hi rend="small">クチ</hi>ハツ<hi rend="small">乾燥</hi></ab>
+<ab xml:id="c014L01" type="column" n="L01">キ候ハヾ。ビキウ圓<hi rend="small">ヱン</hi>カズヲ用サセベシ。ウミケツキ候ハヌイゼン<hi rend="small">以前</hi>モ。</ab>
+<ab xml:id="c014L02" type="column" n="L02">子ツ氣<hi rend="small">キ</hi>ツヨクアラバ。サンワウ丸サイサイ可<hi rend="small">レ</hi>然候。ウミケツキ候</ab>
+<ab xml:id="c014L03" type="column" n="L03">テ。熱氣<hi rend="small">子ツキ</hi>ツヨク。オコリザメシゲク。裏<hi rend="small">リ</hi>モツカヘ申候ハヾ。ホシケ候</ab>
+<ab xml:id="c014L04" type="column" n="L04">ハヌ以前<hi rend="small">イゼン</hi>モ。ビキウ圓<hi rend="small">ヱン</hi>肝<hi rend="small">カン</hi>要<hi rend="small">ヨウ</hi>ナリ。後<hi rend="small">ノチ</hi>ナホシ可<hi rend="small">レ</hi>然候。タトヘ煩<hi rend="small">ワヅラヒ</hi>ハナク候</ab>
+<ab xml:id="c014L05" type="column" n="L05">共<hi rend="small">トモ</hi>。ホシケ<hi rend="small">結痂</hi>候テ後<hi rend="small">ノチ</hi>モ。ヒキウ圓<hi rend="small">ヱン</hi>ヲ用不<hi rend="small">ズレ</hi>申候ハヾ。ノチニイカ様ノ</ab>
+<ab xml:id="c014L06" type="column" n="L06">ワヅラヒカ指出<hi rend="small">サシイデ</hi>可<hi rend="small">ベシレ</hi>申。熱氣<hi rend="small">子ツキ</hi>ノコリ候ニ。ハヤク鳥<hi rend="small">トリ</hi>ヲ用候ヘバ。</ab>
+<ab xml:id="c014L07" type="column" n="L07">必<hi rend="small">カナラズ</hi>煩<hi rend="small">ワヅラヒ</hi>出<hi rend="small">イヅ</hi>ルナリ</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">○ハウサウ。ホシケ<hi rend="small">結痂</hi>候テモ。熱氣<hi rend="small">子ツキ</hi>残<hi rend="small">ノコリ</hi>口<hi rend="small">クチ</hi>ノ中<hi rend="small">ウチ</hi>ニ。モノ出來目<hi rend="small">メ</hi>ヲエズガリ。</ab>
+<ab xml:id="c015R02" type="column" n="R02">オコリザメ<hi rend="small">熱往來</hi>ナド候ハヾ。アタヘベキ藥<hi rend="small">クスリ</hi>。加減<hi rend="small">カゲン</hi>犀角湯<hi rend="small">サイカクタウ</hi>。犀角<hi rend="small">サイカク</hi>二分柴<hi rend="small">サイ</hi></ab>
+<ab xml:id="c015R03" type="column" n="R03">胡<hi rend="small">コ</hi>二兩黄芩<hi rend="small">ワウゴン</hi>二兩枳實三分大黄<hi rend="small">ダイワウ</hi>二兩芒消三分知母三分ハンカ一分門冬</ab>
+<ab xml:id="c015R04" type="column" n="R04">一兩連翹<hi rend="small">レンギヤウ</hi>二分滑石三分甘草<hi rend="small">カンザウ</hi>少。是ハハウサウノ。ナホリカ子候ニモヨク</ab>
+<ab xml:id="c015R05" type="column" n="R05">候。ソウベツハウサウホシケ候時分<hi rend="small">ジブン</hi>ヨリ用候ハヾ。イカニモ可<hi rend="small">レ</hi>然候。</ab>
+<ab xml:id="c015R06" type="column" n="R06">多ク出來<hi rend="small">キ</hi>ツヨク煩<hi rend="small">ワヅラヒ</hi>候ハ。スミヤカニナホリガタク候。キン物<hi rend="small">モツ</hi>。ヤウ生<hi rend="small">ジヤウ</hi></ab>
+<ab xml:id="c015R07" type="column" n="R07">油斷<hi rend="small">ユダン</hi>ニテハ不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c015L01" type="column" n="L01">○カウ物<hi rend="small">ブツ</hi>ノ事。　クリ<hi rend="small">栗</hi>。アヅキ<hi rend="small">小豆</hi>。フキ<hi rend="small">蕗</hi>。梅ボシ。チヤ<hi rend="small">茶</hi>。クズ<hi rend="small">葛</hi>水。クズ</ab>
+<ab xml:id="c015L02" type="column" n="L02">湯<hi rend="small">ユ</hi>。カウノ物<hi rend="small">香</hi>。ナ<hi rend="small">菜</hi>。大コン。<hi rend="small">ツヨクニ候トキコ｜ハ少シヒカヘ左三候</hi>。ス<hi rend="small">酢</hi>。<hi rend="small">ウスク。｜シテ</hi>ユズ<hi rend="small">柚</hi>。アリノミ。<hi rend="small">チト｜ウミ</hi></ab>
+<ab xml:id="c015L03" type="column" n="L03"><hi rend="small">候ジブン。｜ヨリヨシ</hi>ミカン。カウジ<hi rend="small">柑子</hi>。<hi rend="small">ウミケツキ｜申時分ヨリ</hi>ユカウ。リンゴ。アンズ。<hi rend="small">少シヅヽ。｜ヨロシ</hi>ウリ<hi rend="small">瓜</hi>。</ab>
+<ab xml:id="c015L04" type="column" n="L04">サヽゲ。ユフカホ。トウグハ<hi rend="small">冬瓜</hi>。ノリ。<hi rend="small">少シ。｜ヅヽ</hi>コンブ<hi rend="small">昆布</hi>。<hi rend="small">同ジ。</hi>湯<hi rend="small">ユ</hi>ヅケ。水ヅケ。</ab>
+<ab xml:id="c015L05" type="column" n="L05">クコノモエ。カユ。<hi rend="small">ユルク。｜シテ</hi>アケビノモエ。如<hi rend="small">レ</hi>此先々用候テ。熱氣<hi rend="small">子ツキ</hi>モサメ裏<hi rend="small">リ</hi></ab>
+<ab xml:id="c015L06" type="column" n="L06">モクダリヤスク候時分<hi rend="small">ジブン</hi>。サケノシホビキ。シホ能<hi rend="small">ヨク</hi>出<hi rend="small">イタ</hi>シ少シヅヽ。マタコ</ab>
+<ab xml:id="c015L07" type="column" n="L07">チノヒ魚<hi rend="small">ウヲ</hi>是<hi rend="small">コレ</hi>モシホ能出シ候テ少シヅヽ。是<hi rend="small">コレ</hi>ヲ用候テアタリ申サズ</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">候ハヾ次第次第ニ。ヒカツヲ<hi rend="small">鰹節</hi>ナド可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。アタラシキ。タヒ<hi rend="small">鯛</hi>モスコシヅヽ</ab>
+<ab xml:id="c016R02" type="column" n="R02">能<hi rend="small">ヨク</hi>候。返々<hi rend="small">カヘス〴〵</hi>。ハウ瘡<hi rend="small">サウ</hi>ハ。ビキウ圓<hi rend="small">補急ヱン</hi>カンエウニ候</ab>
+<ab xml:id="c016R03" type="column" n="R03">○按<hi rend="small">アン</hi>ズルニ。痘瘡ノ論<hi rend="small">ロン</hi>如<hi rend="small">ゴトシレ</hi>此<hi rend="small">カク</hi>トイヘドモ。以上<hi rend="small">イジヤウ</hi>ノ方劑初學<hi rend="small">シヨカク</hi>ノ士<hi rend="small">シ</hi>ミダリニ</ab>
+<ab xml:id="c016R04" type="column" n="R04">用テ人ヲアヤマルベカラズ。凡<hi rend="small">ヲヨ</hi>ソ痘瘡十ニ七八ハ虛痘<hi rend="small">キヨトウ</hi>ニシテ。十ニ</ab>
+<ab xml:id="c016R05" type="column" n="R05">二三モ實痘<hi rend="small">ジツトウ</hi>アリ。虛寒<hi rend="small">キヨカン</hi>ノ痘兒<hi rend="small">トウニ</hi>ニ。三黄丸。備急圓<hi rend="small">ビキウヱン</hi>ハ勿論<hi rend="small">モチロン</hi>。寒凉<hi rend="small">カンレウ</hi></ab>
+<ab xml:id="c016R06" type="column" n="R06">ノ峻劑ハ用ベカラズ實熱<hi rend="small">ジツ子ツ</hi>ノ痘兒<hi rend="small">トウニ</hi>トイフトモ。寒凉<hi rend="small">カンレウ</hi>ノ峻劑ハミダ</ab>
+<ab xml:id="c016R07" type="column" n="R07">リニ用ベカラズ。ヤム事<hi rend="small">コト</hi>ヲ得<hi rend="small">エ</hi>ズシテ。清凉解毒<hi rend="small">セイレウゲドク</hi>ノ劑<hi rend="small">ザイ</hi>ヲ用トモ過用</ab>
+<ab xml:id="c016L01" type="column" n="L01">スベカラズ。此書<hi rend="small">コノシヨ</hi>ノ方<hi rend="small">ハウ</hi>ヲ用ントナラバ明良ノ醫人ニ詢謀アルベシ。虛<hi rend="small">キヨ</hi></ab>
+<ab xml:id="c016L02" type="column" n="L02">實<hi rend="small">ジツ</hi>寒<hi rend="small">カン</hi>熱<hi rend="small">子ツ</hi>スコシモアヤマレバ。其<hi rend="small">ソノ</hi>害<hi rend="small">ガイ</hi>大ナリ。コレヲツヽシメコレヲツヽ</ab>
+<ab xml:id="c016L03" type="column" n="L03">シメ。此書<hi rend="small">コノシヨ</hi>中ヲケミスルニ實兒<hi rend="small">ジツニ</hi>ノ痘瘡熱氣<hi rend="small">子ツキ</hi>ノツヨキモノヽ</ab>
+<ab xml:id="c016L04" type="column" n="L04">タメニ方<hi rend="small">ハウ</hi>ヲ立<hi rend="small">タテ</hi>タルモノナリ。好物モマタシカリ。コレ亦<hi rend="small">マタ</hi>良醫<hi rend="small">リヤウイ</hi>ニ謀</ab>
+<ab xml:id="c016L05" type="column" n="L05">ラルベシ。痘瘡ノ方論<hi rend="small">ハウロン</hi>ハ聶久吾ヲ聖トス　主篤菴　主人</ab>
+<ab xml:id="c016L06" type="column" n="L06">ノ曰ク實痘<hi rend="small">ジツトウ</hi>ニハ兎角<hi rend="small">トカク</hi>參耆ヲ禁ズ甚キ熱毒ノ症<hi rend="small">シヤウ</hi>ニハ活</ab>
+<ab xml:id="c016L07" type="column" n="L07">幼心法ヲ用ベカラズ。痘科鍵拔偏瑣言ナドノ治法<hi rend="small">ヂホウ</hi>ニ從<hi rend="small">シタガフ</hi>ベシ。</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">此<hi rend="small">コノ</hi>間ノ補<hi rend="small">ホ</hi>泻<hi rend="small">シヤ</hi>ノ無<hi rend="small">ナキレ</hi>偏<hi rend="small">ヘン</hi>療法<hi rend="small">リヤウホウ</hi>ノ書<hi rend="small">シヨ</hi>。近刻<hi rend="small">キンコク</hi>ノ痘疹結要ヲ熟讀<hi rend="small">ジユクドク</hi>ス</ab>
+<ab xml:id="c017R02" type="column" n="R02">ベシ。亦<hi rend="small">マタ</hi>近刻<hi rend="small">キンコク</hi>種痘<hi rend="small">シユトウ</hi>ノ法<hi rend="small">ホウ</hi>アリ兒<hi rend="small">コ</hi>ニヨリ甚<hi rend="small">ハナハダ</hi>經驗<hi rend="small">ケイケン</hi>多シ。然共不治ノ</ab>
+<ab xml:id="c017R03" type="column" n="R03">症<hi rend="small">シヤウ</hi>トナルアリ。是<hi rend="small">コレ</hi>ハ元來先天慾火ノ病ユヘ生死一概ニ種痘<hi rend="small">シユトウ</hi>ノ</ab>
+<ab xml:id="c017R04" type="column" n="R04">法<hi rend="small">ホウ</hi>ニテモ决シガタシ</ab>
+<ab xml:id="c017R05" type="column" n="R05">○ハウサウノ脉ハ。ドシユカギリナク候。ウミ候ジブンニチト。ドシユモオ</ab>
+<ab xml:id="c017R06" type="column" n="R06">チ。脉<hi rend="small">ミヤク</hi>少<hi rend="small">スコシ</hi>フトクヤハラカニナルガ能<hi rend="small">ヨク</hi>御坐候。ウミ候テ後。見テ一向</ab>
+<ab xml:id="c017R07" type="column" n="R07">カヒナク。ユビニサハリ候ハヌヤウニナルハアシク候</ab>
+<ab xml:id="c017L01" type="column" n="L01">○物<hi rend="small">モノ</hi>ヲアツクキセアマリアタヽムル養生<hi rend="small">ヤウジヤウ</hi>アシク候殊<hi rend="small">コ</hi>更春ノ末<hi rend="small">スエ</hi>ヨ</ab>
+<ab xml:id="c017L02" type="column" n="L02">リ秋<hi rend="small">アキ</hi>ノ末<hi rend="small">スエ</hi>マデ此心持カンエウナリ。ツヨクアタヽムレバ熱氣<hi rend="small">子ツキ</hi>モツヨク</ab>
+<ab xml:id="c017L03" type="column" n="L03">ナリ。又オホク出來申ナリ。何トシテモ多ク出來候テハ。煩<hi rend="small">ワヅラヒ</hi>モツヨ</ab>
+<ab xml:id="c017L04" type="column" n="L04">ク。ナホリ候モオソク御坐候</ab>
+<ab xml:id="c017L05" type="column" n="L05">○ハウサウノイロノシロクナルハ大セツナリ。イヨイヨハヤク</ab>
+<ab xml:id="c017L06" type="column" n="L06">サマシテヨキナリ</ab>
+<ab xml:id="c017L07" type="column" n="L07">○ハウサウイデヽ後<hi rend="small">ノチ</hi>。ハギリイタシ候ハタイセツニ候</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">○ハシカノヤウ生<hi rend="small">養生ジヤウ</hi>モ。ハウサウ<hi rend="small">痘</hi>ト同前<hi rend="small">ドウゼン</hi>ナリ。サリナガラハシカハ。ザイ</ab>
+<ab xml:id="c018R02" type="column" n="R02">シヨ<hi rend="small">發</hi>ヨリ裏タイガイクダリ<hi rend="small">泻</hi>コヽロニ候。脉<hi rend="small">ミヤク</hi>モカヒナク<hi rend="small">弱</hi>トシユ<hi rend="small">數</hi>モアリ。</ab>
+<ab xml:id="c018R03" type="column" n="R03">裏モクダリコヽロニアルウチハ。キツクサマシ候ハヌヤウ生<hi rend="small">養生</hi>可<hi rend="small">レ</hi>然候。</ab>
+<ab xml:id="c018R04" type="column" n="R04">ハシカハカルキ煩<hi rend="small">ワヅラヒ</hi>ニ候。夫<hi rend="small">ソレ</hi>モツヨク<hi rend="small">強</hi>オホク<hi rend="small">多</hi>出來熱<hi rend="small">子ツ</hi>シ候ヘバ。ツヨク煩</ab>
+<ab xml:id="c018R05" type="column" n="R05">申ナリ。ノチハサマスヤウ生<hi rend="small">養生ジヤウ</hi>カンエウ<hi rend="small">肝要</hi>ナリ</ab>
+<ab xml:id="c018R06" type="column" n="R06">○ハシカノ藥。　清解散　サイシヨヨリ。　升麻<hi rend="small">シヤウマ</hi>三分　葛根一兩半</ab>
+<ab xml:id="c018R07" type="column" n="R07">枳實三分　柴<hi rend="small">サイ</hi>胡一兩　芍薬二分甘草<hi rend="small">カンザウ</hi>少。　如<hi rend="small">レ</hi>此調合アリテ少ヅヽ</ab>
+<ab xml:id="c018L01" type="column" n="L01">アタヘベシ。裏クダリ候テ。アタリ申様<hi rend="small">ヤウ</hi>ニ候ハヾ少<hi rend="small">スコ</hi>シヅヽ可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c018L02" type="column" n="L02">○加減洗心湯<hi rend="small">カゲンセンシンタウ</hi>　柴胡<hi rend="small">サイコ</hi>二兩　黄芩<hi rend="small">ワウゴン</hi>二兩　枳實三分　大黄二兩　芒消三分</ab>
+<ab xml:id="c018L03" type="column" n="L03">芍藥<hi rend="small">シヤクヤク</hi>二分　ハンカ一分　甘草少　如<hi rend="small">レ</hi>此ノ藥。ノム中<hi rend="small">ウチ</hi>モ三ワウ<hi rend="small">三黄</hi>丸サイ</ab>
+<ab xml:id="c018L04" type="column" n="L04">サイ可<hi rend="small">レ</hi>然候。ハシカハ出來<hi rend="small">イデキ</hi>候其日<hi rend="small">ソノヒ</hi>ヨリ三黄丸可<hi rend="small">レ</hi>然也。後<hi rend="small">ノチ</hi>ビキウ<hi rend="small">備急</hi></ab>
+<ab xml:id="c018L05" type="column" n="L05">圓<hi rend="small">ヱン</hi>ヨキナリ。ハシカハ魚<hi rend="small">ウヲ</hi>ナドハヤク用候テモ不<hi rend="small">ズレ</hi>苦<hi rend="small">クルシカラ</hi>候。但ハシカハ</ab>
+<ab xml:id="c018L06" type="column" n="L06">ヤガテナホリテモ。オコリサメナト候テ煩<hi rend="small">ワヅラヒ</hi>候ニハ。魚ナドハヤクハ</ab>
+<ab xml:id="c018L07" type="column" n="L07">アシク候。ハシカ出來候テナホリ候ヲ。ウチヘ入タルナドヽ心得候</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">テハ口<hi rend="small">クチ</hi>オシク候。ケリヤウ引コミ候テ。後サマシ候テ可<hi rend="small">レ</hi>然候。</ab>
+<ab xml:id="c019R02" type="column" n="R02">ハシカハタイガイシハブキヲイタス。イヨイヨノチハビキウ圓肝要</ab>
+<ab xml:id="c019R03" type="column" n="R03">ニ候キンカウ物<hi rend="small">ブツ</hi>ハ。ホウサウト同前ニ候サリナガラ。ハシカハハヤク</ab>
+<ab xml:id="c019R04" type="column" n="R04">魚<hi rend="small">ウヲ</hi>ナド用テモクルシカラズ</ab>
+<ab xml:id="c019R05" type="column" n="R05">○按ズルニ。麻疹ノ方論<hi rend="small">ハウロン</hi>カクノゴトシトイヘトモ。三黄丸備急圓</ab>
+<ab xml:id="c019R06" type="column" n="R06">加減<hi rend="small">カゲン</hi>洗心湯<hi rend="small">センシンタウ</hi>ナド。初學<hi rend="small">シヨカク</hi>ノ士<hi rend="small">シ</hi>ミタリニ用テ人ヲアヤマルベカラズ。</ab>
+<ab xml:id="c019R07" type="column" n="R07">人ニ虛實<hi rend="small">キヨジツ</hi>アリ。病<hi rend="small">ヤマヒ</hi>ニ輕重アリ。此書<hi rend="small">コノシヨ</hi>ノ方ヲ用ントナラハ良醫</ab>
+<ab xml:id="c019L01" type="column" n="L01">ニ謀ラルベシ且<hi rend="small">カツ</hi>活幼心法麻疹ノ方論<hi rend="small">ハウロン</hi>ヲ熟讀<hi rend="small">シユクトク</hi>可<hi rend="small">ベキレ</hi>有也。又<hi rend="small">マタ</hi>近來<hi rend="small">キンライ</hi></ab>
+<ab xml:id="c019L02" type="column" n="L02">和刻<hi rend="small">ワコク</hi>ノ麻疹精要<hi rend="small">マシンセイエウ</hi>ヲ以<hi rend="small">モツ</hi>テ施治スルトキハ少シモ謬誤ナカル</ab>
+<ab xml:id="c019L03" type="column" n="L03">ベシ</ab>
+<ab xml:id="c019L04" type="column" n="L04">○アカキ<hi rend="small">痢疾</hi>腹<hi rend="small">ハラ</hi>ノ養生<hi rend="small">ヤウジヤウ</hi>ハ。先々<hi rend="small">マヅ〳〵</hi>三<hi rend="small">サン</hi>ワウ丸サイサイ用。ナマ血<hi rend="small">チ</hi>ナドオホ</ab>
+<ab xml:id="c019L05" type="column" n="L05">ク下<hi rend="small">クダ</hi>リ候ハヾ。後<hi rend="small">ノチ</hi>ビキウ圓<hi rend="small">ヱン</hi>ヲ用尤<hi rend="small">モツトモ</hi>ニ候ナリ。アマリハヤクビキウ圓<hi rend="small">ヱン</hi></ab>
+<ab xml:id="c019L06" type="column" n="L06">ヲ用候ヘバトマリカ子候。大熱<hi rend="small">ダイ子ツ</hi>ヨリオコリタル煩<hi rend="small">ワヅラヒナリノサル</hi>也。大ニ程<hi rend="small">ホド</hi>ニスミヤ</ab>
+<ab xml:id="c019L07" type="column" n="L07">カニナホリ候テモアシク候マタイカ成<hi rend="small">ナル</hi>ヤウ生<hi rend="small">ジヤウ</hi>イタシ候テモ。ス</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">ミヤカニハ留<hi rend="small">トマル</hi>マジク候。ビキウ圓<hi rend="small">ヱン</hi>二三度<hi rend="small">ニサンド</hi>モ用候テ。トマリ兼<hi rend="small">カ子</hi>候ハヾ</ab>
+<ab xml:id="c020R02" type="column" n="R02">少<hi rend="small">スコシ</hi>指置<hi rend="small">サシオキ</hi>痛<hi rend="small">イタミ</hi>モツヨクナリ。シブリ候時<hi rend="small">トキ</hi>又<hi rend="small">マタ</hi>用候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。如<hi rend="small">ゴトクレ</hi>斯<hi rend="small">カク</hi>養<hi rend="small">ヤウ</hi></ab>
+<ab xml:id="c020R03" type="column" n="R03">生<hi rend="small">ジヤウ</hi>イタシ候ヘバ。ヤウヤクニ取直<hi rend="small">トリナホ</hi>シ煩<hi rend="small">ワヅラヒ</hi>モナキ也<hi rend="small">ナリ</hi></ab>
+<ab xml:id="c020R04" type="column" n="R04">○赤<hi rend="small">アカ</hi>キ腹<hi rend="small">ハラ</hi>ノ煎<hi rend="small">セン</hi>薬<hi rend="small">ヤク</hi>。　立効散<hi rend="small">リウカウサン</hi>。柴胡<hi rend="small">サイコ</hi>三兩　黄芩<hi rend="small">ワウゴン</hi>一兩半　芍薬<hi rend="small">シヤクヤク</hi>三分</ab>
+<ab xml:id="c020R05" type="column" n="R05">ハンカ二分　門冬一兩　滑石二兩　枳殻三分　甘草<hi rend="small">カンサウ</hi>少。　ツヨク熱<hi rend="small">子ツ</hi>シ裏</ab>
+<ab xml:id="c020R06" type="column" n="R06">ハサノミツウゼズ。オコリサメナド有<hi rend="small">アル</hi>ハ大黄<hi rend="small">ダイワウ</hi>ヲ一兩<hi rend="small">リヤウ</hi>クハヘベシ。但<hi rend="small">タヾシ</hi></ab>
+<ab xml:id="c020R07" type="column" n="R07">大黄<hi rend="small">ダイワウ</hi>ヲツカツテ腹中<hi rend="small">フクチウ</hi>ニアタリ申候ハヾヒカヘ候テ可<hi rend="small">レ</hi>然候。オ</ab>
+<ab xml:id="c020L01" type="column" n="L01">ナシクハ丸薬<hi rend="small">ヤク</hi>。育腸丸。黄連<hi rend="small">ワウレン</hi>三兩黄蘗<hi rend="small">ワウバク</hi>三兩黄芩<hi rend="small">ワウゴン</hi>二兩滑石一兩</ab>
+<ab xml:id="c020L02" type="column" n="L02">芍薬<hi rend="small">シヤクヤク</hi>一兩。飯<hi rend="small">メシ</hi>ヲノリニオシ○是<hi rend="small">コレ</hi>ホトニ丸ジテ五十リウ百リウヅヽ</ab>
+<ab xml:id="c020L03" type="column" n="L03">ヌルユニテモ。水<hi rend="small">ミヅ</hi>ニテモ用可<hi rend="small">クレ</hi>然<hi rend="small">シカル</hi>候。同<hi rend="small">オナジク</hi>丸薬阿膠圓。コレハ醫<hi rend="small">イ</hi>書<hi rend="small">シヨ</hi>ノ</ab>
+<ab xml:id="c020L04" type="column" n="L04">阿膠圓ニテハナシ。　阿膠二兩黄連三兩黄蘗<hi rend="small">ワウバク</hi>三兩黄芩<hi rend="small">ワウゴン</hi>二兩甘草<hi rend="small">カンザウ</hi></ab>
+<ab xml:id="c020L05" type="column" n="L05">少サイサイ合<hi rend="small">アハセ</hi>テ是<hi rend="small">コレ</hi>モノリニテ○是<hi rend="small">コレ</hi>程<hi rend="small">ホト</hi>ニ丸ジテヌル湯<hi rend="small">ユ</hi>ニテモ。マタ</ab>
+<ab xml:id="c020L06" type="column" n="L06">水<hi rend="small">ミヅ</hi>ニテモアタヘベシ</ab>
+<ab xml:id="c020L07" type="column" n="L07">○アカキ腹<hi rend="small">ハラ</hi>ニ取分<hi rend="small">トリワケ</hi>ビキウ圓<hi rend="small">ヱン</hi>カンヨウナリ。但<hi rend="small">タヾシ</hi>唐瘡<hi rend="small">楊梅タウサウ</hi>ヲ煩<hi rend="small">ワヅラヒ</hi>候者<hi rend="small">モノ</hi>ノ</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">赤<hi rend="small">アカ</hi>腹<hi rend="small">ハラ</hi>ハビキウ圓<hi rend="small">ヱン</hi>ニテ急度<hi rend="small">キツト</hi>ハ留<hi rend="small">トマ</hi>リ申マシ夫<hi rend="small">ソレ</hi>ヲバヤウヤクニヤウ</ab>
+<ab xml:id="c021R02" type="column" n="R02">生<hi rend="small">ジヤウ</hi>可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c021R03" type="column" n="R03">○白キ<hi rend="small">白痢</hi>腹<hi rend="small">ハラ</hi>ト申ハ赤<hi rend="small">アカ</hi>腹<hi rend="small">ハラ</hi>ノヤウ生<hi rend="small">ジヤウ</hi>カンエウニ候。ナメノ白<hi rend="small">シロ</hi>クカタマリ</ab>
+<ab xml:id="c021R04" type="column" n="R04">血<hi rend="small">チ</hi>ノマジリ候ハヌヲ白リ<hi rend="small">白痢</hi>ト申ナリ。醫書<hi rend="small">イシヨ</hi>ニハ是<hi rend="small">コレ</hi>ヲ寒<hi rend="small">カン</hi>トシルシ</ab>
+<ab xml:id="c021R05" type="column" n="R05">申候ヘドモ。只<hi rend="small">タヾ</hi>是<hi rend="small">コレ</hi>モ熱氣<hi rend="small">子ツキ</hi>ニテ候。ビキウ圓<hi rend="small">ヱン</hi>ヲ用候ハヾヤウヤク<hi rend="small">漸々</hi>ニ</ab>
+<ab xml:id="c021R06" type="column" n="R06">留<hi rend="small">トマ</hi>リ申ベシ。アタヽメ候ヤウ生<hi rend="small">ジヤウ</hi>ニテハユメユメシルシアルマシク候。リ<hi rend="small">裏</hi></ab>
+<ab xml:id="c021R07" type="column" n="R07">ノツウジ候時<hi rend="small">トキ</hi>モ痛<hi rend="small">イタミ</hi>候テナメクダリ候ハヾイヨイヨ。ビキウ圓<hi rend="small">ヱン</hi>シカ</ab>
+<ab xml:id="c021L01" type="column" n="L01">ルベク候痛<hi rend="small">イタミ</hi>ナシトモナメツヨク。カタク白<hi rend="small">シロ</hi>ク候ハヾビキウ圓<hi rend="small">ヱン</hi>カンエウ<hi rend="small">肝要</hi></ab>
+<ab xml:id="c021L02" type="column" n="L02">ニ候。ザヤウニ下リ候ハホソ<hi rend="small">臍</hi>ノ下<hi rend="small">シタ</hi>痛<hi rend="small">イタミ</hi>候。マタイタミ候ハ子ドモ腰<hi rend="small">コシ</hi>ナ</ab>
+<ab xml:id="c021L03" type="column" n="L03">ド痛事<hi rend="small">イタムコト</hi>候イヅレニモ。ビキウ圓<hi rend="small">ヱン</hi>能<hi rend="small">ヨク</hi>候。但<hi rend="small">タヾシ</hi>唐瘡<hi rend="small">トウサウ</hi><hi rend="small">楊梅</hi>ワヅラヒ候故<hi rend="small">ユヘ</hi>也。</ab>
+<ab xml:id="c021L04" type="column" n="L04">○アカキリ。白<hi rend="small">シロ</hi>キリノカウ物<hi rend="small">ブツ</hi>。アハノカユ<hi rend="small">栗粥</hi>。白<hi rend="small">シラ</hi>カユ。茶<hi rend="small">チヤ</hi>。クズ<hi rend="small">葛</hi>水<hi rend="small">ミヅ</hi>。</ab>
+<ab xml:id="c021L05" type="column" n="L05">クズ湯<hi rend="small">ユ</hi>。麥<hi rend="small">ムギ</hi>メシ。<hi rend="small">スコシ｜ヅヽ</hi>フキ<hi rend="small">蕗</hi>。梅干。大根<hi rend="small">タイコン</hi>。菜<hi rend="small">ナ</hi>。干<hi rend="small">ホシ</hi>菜<hi rend="small">ナ</hi>。</ab>
+<ab xml:id="c021L06" type="column" n="L06">クキツケ。<hi rend="small">ハホヲアラ。｜ヒイダシテ</hi>青梅<hi rend="small">アヲウメ</hi>。茄<hi rend="small">ナスヒ</hi>。ウリ<hi rend="small">瓜</hi>。トウグハ<hi rend="small">冬瓜</hi>。タデ。ス<hi rend="small">酢</hi>。</ab>
+<ab xml:id="c021L07" type="column" n="L07">ユス<hi rend="small">柚</hi>。リンゴ。大角豆<hi rend="small">サヽゲ</hi>　モチ<hi rend="small">餅</hi>。<hi rend="small">スコシヅヽ。但痛ツヨク裏｜カタク熱シ申トキハ無用</hi>柑子<hi rend="small">カウジ</hi>。ミカン。</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">ユカウ。　アリノミ。トウフ<hi rend="small">豆腐</hi>。<hi rend="small">少ヅヽ｜ヨシ</hi>　アヅキ<hi rend="small">小豆</hi>。　如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カク</hi>アタヘ熱氣<hi rend="small">子ツキ</hi>モ</ab>
+<ab xml:id="c022R02" type="column" n="R02">大方<hi rend="small">オホカタ</hi>サメ。シキノリモシゲク候時分<hi rend="small">ジブン</hi>。コチノヒ魚<hi rend="small">ウヲ</hi>。アヂノヒ物<hi rend="small">モノ</hi>。スルメ。</ab>
+<ab xml:id="c022R03" type="column" n="R03">ナド用サセ。是ニテモ。子ツシ候ハズハ。シホビキノ鮒<hi rend="small">フナ</hi>ナド可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c022R04" type="column" n="R04">○黄<hi rend="small">キ</hi>ナルリノ事<hi rend="small">コト</hi>。是<hi rend="small">コレ</hi>モ熱氣<hi rend="small">子ツキ</hi>ヨリ下<hi rend="small">クダ</hi>リ候。夫<hi rend="small">ソレ</hi>ヲハヤクトメ又<hi rend="small">マタ</hi>アタヽメ</ab>
+<ab xml:id="c022R05" type="column" n="R05">候ヤウ生<hi rend="small">ジヤウ</hi>ヲイタシ候ヘバ。カナラズアカキ腹<hi rend="small">ハラ</hi>ニ成<hi rend="small">ナリ</hi>申候。先々<hi rend="small">マヅ〳〵</hi>少<hi rend="small">スコシ</hi>ハ</ab>
+<ab xml:id="c022R06" type="column" n="R06">クダシ候テ。ツヨク下<hi rend="small">クダ</hi>リチカラモオチ候ハヾ。チンヒ丸。アンチウ丸</ab>
+<ab xml:id="c022R07" type="column" n="R07">ナド少<hi rend="small">スコシ</hi>ヅヽ用候テ。リ<hi rend="small">痢</hi>モトホク成<hi rend="small">ナル</hi>時分<hi rend="small">ジブン</hi>三<hi rend="small">サン</hi>ワウ丸ヲ水<hi rend="small">ミヅ</hi>ニテ用候テ</ab>
+<ab xml:id="c022L01" type="column" n="L01">能<hi rend="small">ヨク</hi>候。リ中<hi rend="small">チウ</hi>圓<hi rend="small">ヱン</hi>。リキ<hi rend="small">利氣</hi>圓<hi rend="small">ヱン</hi>。コクスリナド用候ハヾ。必々<hi rend="small">カナラズ〳〵</hi>アカキリニナリ申</ab>
+<ab xml:id="c022L02" type="column" n="L02">ベシ。食<hi rend="small">シヨク</hi>ジモスベシキモノ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。ノドカハキ<hi rend="small">渇</hi>候ハヾ水<hi rend="small">ミヅ</hi>ノマセラレ能<hi rend="small">ヨク</hi>候</ab>
+<ab xml:id="c022L03" type="column" n="L03">ベク候。二三日モクダリ<hi rend="small">下痢</hi>。ドツヨク<hi rend="small">強</hi>カハキ<hi rend="small">渇</hi>。身<hi rend="small">ミ</hi>モホトホリ<hi rend="small">熱</hi>候ニ。三<hi rend="small">サン</hi>ワウ丸</ab>
+<ab xml:id="c022L04" type="column" n="L04">ニテモトマリ申サズ候ハヾ。ビキウ圓<hi rend="small">ヱン</hi>ヲ用サセラレベキ也<hi rend="small">ナリ</hi>。殊更<hi rend="small">コトサラニ</hi>コヽ</ab>
+<ab xml:id="c022L05" type="column" n="L05">ロエ候ハヌモノ。理<hi rend="small">リ</hi>中<hi rend="small">チウ</hi>圓<hi rend="small">ヱン</hi>リキ圓<hi rend="small">ヱン</hi>ゴワウ<hi rend="small">牛黄</hi>圓<hi rend="small">ヱン</hi>ナドヲ用サセ留<hi rend="small">トマ</hi>リ候ハ</ab>
+<ab xml:id="c022L06" type="column" n="L06">ヌニハ。イヨイヨビキウ圓<hi rend="small">ヱン</hi>カンエウ<hi rend="small">肝要</hi>ナリ。春<hi rend="small">ハル</hi>ノスヱヨリ秋<hi rend="small">アキ</hi>ノスヱマデノ。</ab>
+<ab xml:id="c022L07" type="column" n="L07">黄<hi rend="small">ワウ</hi>痢<hi rend="small">リ</hi>皆<hi rend="small">ミナ</hi>熱氣<hi rend="small">子ツキ</hi>ヨリオコルナリ。キツク<hi rend="small">強</hi>トメテハ口惜<hi rend="small">クチヲシ</hi>キ事<hi rend="small">コト</hi>ニテ候。但<hi rend="small">タヾシ</hi></ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">秋<hi rend="small">アキ</hi>ハ夏<hi rend="small">ナツ</hi>ヨリモ腹中<hi rend="small">フクチウ</hi>少<hi rend="small">スコシ</hi>カヒナク候。ヤウ生<hi rend="small">ジヤウ</hi>專要<hi rend="small">センエウ</hi>ニ候</ab>
+<ab xml:id="c023R02" type="column" n="R02">○黄痢<hi rend="small">ワウリ</hi>ノセンヤク調中散<hi rend="small">テウチウサン</hi>。　柴胡<hi rend="small">サイコ</hi>一兩　猪苓三分　門冬三分<hi rend="small">ナマシキヲ</hi></ab>
+<ab xml:id="c023R03" type="column" n="R03">黄芩<hi rend="small">ワウゴン</hi>一兩　人参<hi rend="small">ニンジン</hi>少　甘草<hi rend="small">カンザウ</hi>少　滑石二分　右<hi rend="small">ミギ</hi>如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カク</hi>合<hi rend="small">アワセ</hi>候テセンジ<hi rend="small">テ</hi></ab>
+<ab xml:id="c023R04" type="column" n="R04">タヘヤウヤクトムル。ツヨク子ツシ<hi rend="small">熱</hi>。リモツカヘ。身<hi rend="small">ミ</hi>ホトボリ。ノドカハ</ab>
+<ab xml:id="c023R05" type="column" n="R05">キ候ハヾビキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c023R06" type="column" n="R06">○子ツキ候ハデ身<hi rend="small">ミ</hi>モヒヘ。腹中<hi rend="small">フクチウ</hi>モ寒<hi rend="small">ヒヘ</hi>テ。ツメタキ物<hi rend="small">モノ</hi>ヲイヤガリ。リノ</ab>
+<ab xml:id="c023R07" type="column" n="R07">水ニゴリサケノヤウニクダリ。ノドカハキ候ハズハ。此<hi rend="small">コノ</hi>薬可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c023L01" type="column" n="L01">養胃散<hi rend="small">ヤウイサン</hi>　茯苓<hi rend="small">ブクレウ</hi>三兩　人参<hi rend="small">ニンジン</hi>三分　木香<hi rend="small">モクカウ</hi>二分　甘草<hi rend="small">カンサウ</hi>二分　草撥三分</ab>
+<ab xml:id="c023L02" type="column" n="L02">是<hi rend="small">コレ</hi>ヲ粉藥ニシテ。イカニモイカニモマツシテ。アヂヲコヽロミ少<hi rend="small">スコ</hi>シ</ab>
+<ab xml:id="c023L03" type="column" n="L03">カラク<hi rend="small">辛</hi>。チトアマキ<hi rend="small">甘</hi>ヤウニ合セ。湯<hi rend="small">白湯</hi>ニテノマセ能<hi rend="small">ヨク</hi>候ナリ</ab>
+<ab xml:id="c023L04" type="column" n="L04">○サハラノカウ物<hi rend="small">フツ</hi>。アハカユ<hi rend="small">粟粥</hi>。シラカユ<hi rend="small">白粥</hi>。カウノ物<hi rend="small">モノ</hi>。干梅。大コン。</ab>
+<ab xml:id="c023L05" type="column" n="L05">干<hi rend="small">ホシ</hi>菜<hi rend="small">ナ</hi>。湯<hi rend="small">ユ</hi>ツケ。水ツケ。松タケ<hi rend="small">茸</hi>。メシノ湯<hi rend="small">ユ</hi>。クズ<hi rend="small">葛</hi>湯<hi rend="small">ユ</hi>。茄<hi rend="small">ナスビヨク。｜茹ニテ</hi></ab>
+<ab xml:id="c023L06" type="column" n="L06">サヽゲ。ウリ<hi rend="small">瓜</hi>。<hi rend="small">少シ｜ヅヽ</hi>リンゴ。タデ。コチノヒ魚<hi rend="small">ウヲ</hi>。スルメ。ヒカツヲ</ab>
+<ab xml:id="c023L07" type="column" n="L07">アヂノヒ魚<hi rend="small">ウヲ</hi>。如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カク</hi>用サセ。リモトマリ熱<hi rend="small">子ツ</hi>シ候ハズハ。別<hi rend="small">ベツ</hi>ノウヲモ</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c024R02" type="column" n="R02">○下血<hi rend="small">ゲゲツ</hi>ノ薬。神効湯<hi rend="small">シンカウタウ</hi>煎薬ナリ　柴胡<hi rend="small">サイコ</hi>二兩　黄芩<hi rend="small">ワウゴン</hi>二兩　枳殻三分</ab>
+<ab xml:id="c024R03" type="column" n="R03">門冬<hi rend="small">トウ</hi>一兩　ハンカ二分　槐花三分　地黄<hi rend="small">ヂワウ</hi>三分　甘草<hi rend="small">カンザウ</hi>少。　ツヨク熱<hi rend="small">子ツ</hi>シ</ab>
+<ab xml:id="c024R04" type="column" n="R04">候テヽ血<hi rend="small">チ</hi>クダリ候ヲ。ハヤク留<hi rend="small">トム</hi>ベカラズ。ビキウ圓<hi rend="small">ヱン</hi>ヲ用候ハヾ留<hi rend="small">トマ</hi>リ候</ab>
+<ab xml:id="c024R05" type="column" n="R05">テモ煩<hi rend="small">ワヅラヒ</hi>有マジク候。唐瘡<hi rend="small">楊梅トウサウ</hi>ノ餘<hi rend="small">ヨ</hi>氣ニテクダリ候ハヽ。シウジニハ留<hi rend="small">トマ</hi>ル</ab>
+<ab xml:id="c024R06" type="column" n="R06">マジク候。夫<hi rend="small">ソレ</hi>ヲバ先々<hi rend="small">マヅ〳〵</hi>ビキウ圓ヲ二三度<hi rend="small">ド</hi>モ用候テ。留<hi rend="small">トマ</hi>リカ子候</ab>
+<ab xml:id="c024R07" type="column" n="R07">ハヾ。ヤウヤクニヤウ生<hi rend="small">ジヤウ</hi>可<hi rend="small">レ</hi>然候。　同<hi rend="small">ヲナジク</hi>丸薬。寬腸丸。　黄芩<hi rend="small">ワウゴン</hi>三兩</ab>
+<ab xml:id="c024L01" type="column" n="L01">黄蘗<hi rend="small">ワウバク</hi>三兩　黄連<hi rend="small">ワウレン</hi>三兩　枳殻一兩　檳榔子<hi rend="small">ビンシ</hi>一兩　滑石一兩　蒲黄<hi rend="small">三分少｜炒焦テ</hi></ab>
+<ab xml:id="c024L02" type="column" n="L02">熱<hi rend="small">子ツ</hi>シ候ニハ三黄丸ヲモ用候テ可<hi rend="small">レ</hi>然候。サノミ熱<hi rend="small">子ツ</hi>シ候ハヌモノ用<hi rend="small">モチユ</hi></ab>
+<ab xml:id="c024L03" type="column" n="L03">レバ血<hi rend="small">チ</hi>クダリ候大黄<hi rend="small">ダイワウ</hi>ハ血ヲクダス物故<hi rend="small">ユヘ</hi>也<hi rend="small">ナリ</hi>。ツヨク子ツシ候テ。リモ</ab>
+<ab xml:id="c024L04" type="column" n="L04">カタクツウジ候へバクダリ。目<hi rend="small">メ</hi>マヒ<hi rend="small">眩暈</hi>ム子オドリ<hi rend="small">怔忡</hi>候ニハ氣<hi rend="small">キ</hi>薬可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c024L05" type="column" n="L05">クダリ候ハヾ。ミヽナリ<hi rend="small">耳鳴</hi>。ム子サワギ<hi rend="small">怔忡</hi>。目マヒ申候。一向<hi rend="small">イツカウ</hi>力<hi rend="small">チカラ</hi>ナ</ab>
+<ab xml:id="c024L06" type="column" n="L06">クヤセ申候。ソレヲバソト<hi rend="small">微</hi>ソトサマスヤウ生<hi rend="small">ジヤウ</hi>可<hi rend="small">レ</hi>然候ナリ。廿日卅</ab>
+<ab xml:id="c024L07" type="column" n="L07">日ノ間ハビキウ圓<hi rend="small">ヱン</hi>何<hi rend="small">ナニ</hi>ニモマシ申候。　同<hi rend="small">ヲナジ</hi>クカウ物<hi rend="small">ブツ</hi>之事<hi rend="small">コト</hi>。　ノリ<hi rend="small">海苔</hi>。</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">シラカユ<hi rend="small">白粥</hi>。ユヅケ。水ヅケ。アハカユ<hi rend="small">粟粥</hi>。フキ<hi rend="small">蕗</hi>。アヅキ<hi rend="small">小豆</hi>。サヽゲ。</ab>
+<ab xml:id="c025R02" type="column" n="R02">トウフ<hi rend="small">豆腐</hi>。少ヅヽ　ウコギ。竹子<hi rend="small">タケノコ</hi>。梅干<hi rend="small">ウメボシ</hi>。カウノ物。ヲゴ。アシホソ。</ab>
+<ab xml:id="c025R03" type="column" n="R03">メニハ。コフノリ。クキヅケ。大コン。ス<hi rend="small">酢</hi>。ユス<hi rend="small">柚</hi>。青菜<hi rend="small">アヲナ</hi>。干ナ。</ab>
+<ab xml:id="c025R04" type="column" n="R04">クズ<hi rend="small">葛</hi>水。ウリ<hi rend="small">瓜</hi>。トウグハ<hi rend="small">冬瓜</hi>　ナスビ<hi rend="small">茄</hi>。チヤ<hi rend="small">茶</hi>。クズ湯<hi rend="small">ユ</hi>。キリムギ<hi rend="small">麥</hi>。</ab>
+<ab xml:id="c025R05" type="column" n="R05">タヾテ<hi rend="small">ウスク｜シテ</hi>　松タケ。ヒルタケ。コチ。アヂ。タヒ。カヒ付<hi rend="small">ツキ</hi>。ヒカ</ab>
+<ab xml:id="c025R06" type="column" n="R06">ツヲ　フナ。スルメ。サケ。<hi rend="small">シホ｜ヅケ</hi>サイ。スヾキ。カト。イワシ。</ab>
+<ab xml:id="c025R07" type="column" n="R07">カヾチカ。ヒラメ。アンカウ。<hi rend="small">近日オコリ｜候ハヾム用</hi>ホヤ。スシ。ナマガシ。ウヅラ。</ab>
+<ab xml:id="c025L01" type="column" n="L01">ヒバリ。　此<hi rend="small">コノ</hi>ウチモ少<hi rend="small">スコシ</hi>モアタリ候モノハ無用<hi rend="small">ムヨウ</hi>ナリ</ab>
+<ab xml:id="c025L02" type="column" n="L02">○風<hi rend="small">フウ</hi>氣<hi rend="small">キ</hi>傷寒<hi rend="small">シヤウカン</hi>ハ同事<hi rend="small">ヲナジコト</hi>ナリ。フウキ<hi rend="small">風氣</hi>ト申候ヘバ人<hi rend="small">ヒト</hi>モオソレ<hi rend="small">恐</hi>候。マツ貴<hi rend="small">キ</hi></ab>
+<ab xml:id="c025L03" type="column" n="L03">人<hi rend="small">ニン</hi>ナドヲバフウキトハ。シリヨ<hi rend="small">思慮</hi>イタシ傷寒<hi rend="small">シヤウカン</hi>ト申ナリ。マタ温病ト</ab>
+<ab xml:id="c025L04" type="column" n="L04">申ハチトカハリ申也<hi rend="small">ナリ</hi>。温病ハ人<hi rend="small">ヒト</hi>ニウツル<hi rend="small">傳染</hi>ヲ申ナリ。何<hi rend="small">イヅ</hi>レモ療治<hi rend="small">リヤウヂ</hi>ハ</ab>
+<ab xml:id="c025L05" type="column" n="L05">ヒトツニテ候。シヤウフウ<hi rend="small">傷風</hi>。シヤウカン<hi rend="small">傷寒</hi>ト申候フウキトハ申サス</ab>
+<ab xml:id="c025L06" type="column" n="L06">候ヘドモ定<hi rend="small">サダメ</hi>テ此<hi rend="small">コノ</hi>方<hi rend="small">ハウ</hi>ニテハ。シヤウフウ<hi rend="small">傷風</hi>ヲ。フウキ<hi rend="small">風氣</hi>ト申ベキヨシ。ス<hi rend="small">推</hi></ab>
+<ab xml:id="c025L07" type="column" n="L07">イリヤウ<hi rend="small">量</hi>申候。シヤウフウハ。サイシヨ<hi rend="small">初發</hi>ヨリアセ少<hi rend="small">スコシ</hi>ヅヽ出。カゼニ</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">アフ事<hi rend="small">コト</hi>イヤガリ申候。百解散<hi rend="small">ハツケサン</hi>。サイシヨ<hi rend="small">初發</hi>ヨリアタヘル薬。</ab>
+<ab xml:id="c026R02" type="column" n="R02">香附子<hi rend="small">カウブシ</hi>三兩　葛根<hi rend="small">カツコン</hi>三兩　紫蘇<hi rend="small">シソ</hi>二兩　枳實三分芍藥<hi rend="small">シヤクヤク</hi>二分甘草<hi rend="small">カンザウ</hi>少。</ab>
+<ab xml:id="c026R03" type="column" n="R03">如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カク</hi>合<hi rend="small">修合ヒ</hi>事秘事<hi rend="small">ヒジ</hi>ナリ。タヾノハツケサン<hi rend="small">百解散</hi>。カウソサン<hi rend="small">香</hi>ナドハ別ニテ候。</ab>
+<ab xml:id="c026R04" type="column" n="R04">煩<hi rend="small">ワヅラヒ</hi>ハツヨク子ツシ候ニハ二日バカリ用<hi rend="small">モチ</hi>井。リ<hi rend="small">大便</hi>モツカヘ熱<hi rend="small">子ツ</hi>ツヨクオコリ<hi rend="small">往來</hi></ab>
+<ab xml:id="c026R05" type="column" n="R05">サメシゲク候ハヾ。ハヤクサマシ可<hi rend="small">レ</hi>然候。和解散<hi rend="small">ワゲサン</hi>。三日メヨリヨシ。</ab>
+<ab xml:id="c026R06" type="column" n="R06">柴<hi rend="small">サイ</hi>胡二兩　葛根<hi rend="small">カツコン</hi>二兩　香附子<hi rend="small">カウフシ</hi>一兩　枳實三分　前胡二兩　芍<hi rend="small">シヤク</hi>藥二分</ab>
+<ab xml:id="c026R07" type="column" n="R07">半夏<hi rend="small">ゲ</hi>一分　甘草<hi rend="small">カンザウ</hi>少。如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カク</hi>合<hi rend="small">アハセ</hi>候テサイサイ用。是<hi rend="small">コレ</hi>ニテモリ<hi rend="small">大便</hi>ツカエ。</ab>
+<ab xml:id="c026L01" type="column" n="L01">キフニ煩<hi rend="small">ワヅラヒ</hi>候ハヾ。四五日ヨリ子ツサン<hi rend="small">熱散</hi>ヲ用三<hi rend="small">サン</hi>ワウ丸ナドヲモ。シキリニ</ab>
+<ab xml:id="c026L02" type="column" n="L02">用リ<hi rend="small">大便</hi>ヲシゲク下シ候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。泻心湯<hi rend="small">シヤシンタウ</hi><hi rend="small">五日六日コロ｜ヨリ用ヨク候</hi>柴胡<hi rend="small">サイコ</hi>三兩</ab>
+<ab xml:id="c026L03" type="column" n="L03">黄芩<hi rend="small">ワウゴン</hi>三兩　枳實一兩　半夏<hi rend="small">ゲ</hi>二分　芍藥<hi rend="small">シヤク</hi>三分　大黄<hi rend="small">ダイワウ</hi>三兩　甘草<hi rend="small">カンザウ</hi>少。</ab>
+<ab xml:id="c026L04" type="column" n="L04">此<hi rend="small">コノ</hi>薬サイサイ用。此間ニハ三<hi rend="small">サン</hi>ワウ丸。シヤシン<hi rend="small">泻心丸</hi>丸ユダンナク用。リ<hi rend="small">大便</hi>ノ</ab>
+<ab xml:id="c026L05" type="column" n="L05">シゲキヤウ生<hi rend="small">ジヤウ</hi>カンエウナリ。七日八日ゴロニハ芒<hi rend="small">バウ</hi>消ヲツカフベシ。</ab>
+<ab xml:id="c026L06" type="column" n="L06">モシ小便<hi rend="small">セウベン</hi>トヾコホリ候ハヾ。クハツセキ<hi rend="small">滑石</hi>ヲクハヘベシ。十日バカリニテ</ab>
+<ab xml:id="c026L07" type="column" n="L07">モサメカ子三ワウ丸。シヤシン丸ニテモクダリ候ハズハ。ビキウ圓<hi rend="small">備急ヱン</hi>ヲ</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">クハヘ用サセ尤<hi rend="small">モツトモ</hi>ナリ。ハヤククダリテサメ候。トキヤク<hi rend="small">吐逆</hi>ノ氣<hi rend="small">キ</hi>候ニハ。竹茹</ab>
+<ab xml:id="c027R02" type="column" n="R02">ヲ二分バカリクハヘベシ。リ<hi rend="small">大便</hi>ハクダリスギテ可<hi rend="small">レ</hi>然候。又<hi rend="small">マタ</hi>ヱシヤウカン<hi rend="small">壞症傷寒</hi></ab>
+<ab xml:id="c027R03" type="column" n="R03">トテヒサシク煩<hi rend="small">ワヅラヒ</hi>候。夫<hi rend="small">ソレ</hi>ヲサイシヨ<hi rend="small">初發</hi>ヨリ急<hi rend="small">キウ</hi>ニヤウ生イタシサメカ</ab>
+<ab xml:id="c027R04" type="column" n="R04">子ヒサシク煩<hi rend="small">ワヅラヒ</hi>候ヲバヤウヤク<hi rend="small">漸々</hi>ニヤウ生イタシ。三黄<hi rend="small">サンワウ</hi>丸シヤシン<hi rend="small">泻心</hi></ab>
+<ab xml:id="c027R05" type="column" n="R05">タウヲウスク合<hi rend="small">アハセ</hi>テソツソツトサマシヨキナリ。急度<hi rend="small">キツト</hi>ヤウ生<hi rend="small">ジヤウ</hi>スルハ</ab>
+<ab xml:id="c027R06" type="column" n="R06">アシキナリ。但サイシヨヨリヤウ生チガヒ候ハヾ。ヱシヤウカン<hi rend="small">壞症傷寒</hi>ノ様<hi rend="small">ヤウ</hi></ab>
+<ab xml:id="c027R07" type="column" n="R07">ニヒサシク煩<hi rend="small">ワヅラヒ</hi>申ベシ。ツヨクナンギニ煩<hi rend="small">ワヅラヒ</hi>候者<hi rend="small">モノ</hi>ハ急度<hi rend="small">キツト</hi>本復<hi rend="small">ホンフク</hi>イタシ</ab>
+<ab xml:id="c027L01" type="column" n="L01">エズ候。ソレヲヒサシク煩<hi rend="small">ワヅラヒ</hi>候トテ魚<hi rend="small">ウヲ</hi>ナド用サセ候ヘバ弥<hi rend="small">イヤ</hi>久<hi rend="small">ヒサシ</hi>クワヅ</ab>
+<ab xml:id="c027L02" type="column" n="L02">ラヒ申ナリ。ハウサウ<hi rend="small">痘瘡</hi>ノツヨク煩<hi rend="small">ワヅラヒ</hi>候ト。シヤウカン<hi rend="small">傷寒</hi>ノツヨク煩候ト同<hi rend="small">ドウ</hi></ab>
+<ab xml:id="c027L03" type="column" n="L03">事<hi rend="small">ジ</hi>ニテ候。タヾシイシキヤウ生<hi rend="small">ジヤウ</hi>シテハ不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c027L04" type="column" n="L04">○シヤウカンニム子エズクシヤクリ<hi rend="small">噦</hi>出<hi rend="small">イデ</hi>候ハ大セツニ候。シヤクリモ</ab>
+<ab xml:id="c027L05" type="column" n="L05">上實<hi rend="small">シヤウジツ</hi>ヨリ出<hi rend="small">イデ</hi>申候ハ三ワウ丸。シヤシンタウ<hi rend="small">泻心湯</hi>。サイサイ用サマシ</ab>
+<ab xml:id="c027L06" type="column" n="L06">候ヘバ能<hi rend="small">ヨク</hi>候。夫<hi rend="small">ソレ</hi>モトマラズハヒキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候。トキヤク<hi rend="small">吐逆</hi>イタシ候ヘ</ab>
+<ab xml:id="c027L07" type="column" n="L07">バ。シヤクリ<hi rend="small">噦</hi>モトマリ候カヘスカヘストキヤクイタシ候事カン</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">ヱウニテ候トカクニヒキウ圓可<hi rend="small">レ</hi>然候。トキヤク候テモクダリ候</ab>
+<ab xml:id="c028R02" type="column" n="R02">ヘバ能<hi rend="small">ヨク</hi>御坐候</ab>
+<ab xml:id="c028R03" type="column" n="R03">○シヤウカンニ。リヒヤウ<hi rend="small">痢病</hi>ノアカキリ<hi rend="small">大便</hi>ナメ血<hi rend="small">チ</hi>マジリ痛<hi rend="small">イタミ</hi>候ハ大熱<hi rend="small">タイ子ツ</hi>ナリ。</ab>
+<ab xml:id="c028R04" type="column" n="R04">イヨイヨヒキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候。サイシヨニハ三黄<hi rend="small">サンワウ</hi>丸シヤシンタウ<hi rend="small">泻心湯</hi>。ナ</ab>
+<ab xml:id="c028R05" type="column" n="R05">ドシゲク用ナメナドヲク泻<hi rend="small">シヤ</hi>シテ後<hi rend="small">ノチ</hi>。ビキウ圓<hi rend="small">ヱン</hi>ヲ用候ヘバヤカテ能<hi rend="small">ヨク</hi></ab>
+<ab xml:id="c028R06" type="column" n="R06">候。但<hi rend="small">タヾシ</hi>ヒサシクシヤウカンヲ煩<hi rend="small">ワヅラヒ</hi>テ食<hi rend="small">シヨク</hi>アヂナキナド。又食事<hi rend="small">シヨクジ</hi>ノチカ</ab>
+<ab xml:id="c028R07" type="column" n="R07">ヒアカキリ<hi rend="small">大便</hi>候ハヾハヤクヒキウ圓<hi rend="small">ヱン</hi>ヲ用テ可<hi rend="small">レ</hi>然候。何モ熱氣<hi rend="small">子ツキ</hi>ノ</ab>
+<ab xml:id="c028L01" type="column" n="L01">ウヘノ熱氣<hi rend="small">子ツキ</hi>ト心得ヤウ生<hi rend="small">ジヤウ</hi>尤<hi rend="small">モツトモ</hi>ニ候</ab>
+<ab xml:id="c028L02" type="column" n="L02">○小兒サハラノヤウニクダリ候モ熱氣<hi rend="small">子ツキ</hi>ニハ候ヘドモ。久<hi rend="small">ヒサ</hi>シク煩<hi rend="small">ワヅラヒ</hi>候テ</ab>
+<ab xml:id="c028L03" type="column" n="L03">後<hi rend="small">ノチ</hi>クダルハ。ツヨクサマスヤウ生<hi rend="small">ジヤウ</hi>ヲバヤメ先々<hi rend="small">マヅ〳〵</hi>ケンヒグハン<hi rend="small">健脾丸</hi>。阿膠圓。</ab>
+<ab xml:id="c028L04" type="column" n="L04">アンチウグハン。ナド用痛<hi rend="small">イタミ</hi>モ出來。身ナドホトホリノドカハキ候</ab>
+<ab xml:id="c028L05" type="column" n="L05">ハヾサマスヤウ生<hi rend="small">ジヤウ</hi>可<hi rend="small">レ</hi>然候。三黄<hi rend="small">サンワウ</hi>丸用候テモシカシカト候ハズハ。ビ</ab>
+<ab xml:id="c028L06" type="column" n="L06">キウ圓可<hi rend="small">レ</hi>然候。　瀉心<hi rend="small">シヤシン</hi>丸　大黄五兩　黄芩<hi rend="small">ワウゴン</hi>三兩　芒消<hi rend="small">ハウセウ</hi><hi rend="small">二兩モ｜三兩モ</hi></ab>
+<ab xml:id="c028L07" type="column" n="L07">黄連<hi rend="small">ワウレン</hi>三兩　滑石三兩　青黛一兩　如<hi rend="small">レ</hi>此合ノリヲユルユルトシテ丸ジ申候</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">ヘハ早<hi rend="small">ハヤ</hi>ク下<hi rend="small">クダ</hi>リ申ナリ</ab>
+<ab xml:id="c029R02" type="column" n="R02">○シヤウカンノ身<hi rend="small">ミ</hi>ノ色<hi rend="small">イロ</hi>黄<hi rend="small">キ</hi>ニ成<hi rend="small">ナル</hi>事<hi rend="small">コト</hi>モ大セツニ候。是<hi rend="small">コレ</hi>モタヾ大熱<hi rend="small">ダイ子ツ</hi>ニ候</ab>
+<ab xml:id="c029R03" type="column" n="R03">キツクサマシ候ヤウ生<hi rend="small">ジヤウ</hi>カンヨウニ候。三ワウ丸ハ以<hi rend="small">モツテ</hi>ノ外<hi rend="small">ホカ</hi>成<hi rend="small">ナル</hi>コトニ候</ab>
+<ab xml:id="c029R04" type="column" n="R04">インチン<hi rend="small">カラヨモギノ事ナリ</hi>ト申候薬ヲツカヒ候ヘドモ。サノミ熱<hi rend="small">子ツ</hi>シ申サズ候テタヾ</ab>
+<ab xml:id="c029R05" type="column" n="R05">身<hi rend="small">ミ</hi>ノ色<hi rend="small">イロ</hi>黄<hi rend="small">キ</hi>ニ成<hi rend="small">ナル</hi>ニツカヒテ可<hi rend="small">レ</hi>然候。傷寒<hi rend="small">シヤウカン</hi>身<hi rend="small">ミ</hi>ノ黄<hi rend="small">キ</hi>色<hi rend="small">イロ</hi>成<hi rend="small">ナル</hi>ハ大熱<hi rend="small">タイ子ツ</hi></ab>
+<ab xml:id="c029R06" type="column" n="R06">氣<hi rend="small">キ</hi>ニテ候。インチン<hi rend="small">茵蔯</hi>子ツシ申ベシツカフマシキナリ。ソウ別<hi rend="small">ベツ</hi>何<hi rend="small">ナニ</hi>煩<hi rend="small">ワヅラヒ</hi></ab>
+<ab xml:id="c029R07" type="column" n="R07">ニモ身<hi rend="small">ミ</hi>ノ黄<hi rend="small">キ</hi>色<hi rend="small">イロ</hi>ニ成<hi rend="small">ナル</hi>ハタイセツニ候。サリナガラ唐瘡煩<hi rend="small">ワヅラヒ</hi>候者<hi rend="small">モノ</hi></ab>
+<ab xml:id="c029L01" type="column" n="L01">後<hi rend="small">ノチ</hi>オコリサメナド候テ。黄<hi rend="small">キ</hi>色<hi rend="small">イロ</hi>ニ成<hi rend="small">ナル</hi>ハ苦<hi rend="small">クルシ</hi>カラズ候モアリ。ツヨク黄<hi rend="small">キ</hi></ab>
+<ab xml:id="c029L02" type="column" n="L02">色<hi rend="small">イロ</hi>ニ成<hi rend="small">ナル</hi>ハ大<hi rend="small">タイ</hi>セツニ候</ab>
+<ab xml:id="c029L03" type="column" n="L03">○シヤウカン。シヤウ風<hi rend="small">フウ</hi>ノカウ<hi rend="small">好</hi>物<hi rend="small">ブツ</hi>。アヅキ。アハ。フキ。梅干<hi rend="small">ウメボシ</hi>。クズ</ab>
+<ab xml:id="c029L04" type="column" n="L04">水。クズ湯<hi rend="small">ユ</hi>。チヤ。カウノ物<hi rend="small">モノ</hi>。アリノミ。ヲバ五六七日ゴロヨリ用候</ab>
+<ab xml:id="c029L05" type="column" n="L05">テ可<hi rend="small">レ</hi>然候。ハヤク用候テ。リ下<hi rend="small">クダ</hi>リ候テサメカ子又シヤクリ出<hi rend="small">イデ</hi>熱<hi rend="small">子ツ</hi></ab>
+<ab xml:id="c029L06" type="column" n="L06">モカサナリ。裏<hi rend="small">リ</hi><hi rend="small">大便</hi>モツカヘ心<hi rend="small">コヽロ</hi>ノ時<hi rend="small">トキ</hi>ハ用候ヘバ。熱氣<hi rend="small">子ツキ</hi>モサメ大小用<hi rend="small">ダイセウヨウ</hi>モ自<hi rend="small">ジ</hi></ab>
+<ab xml:id="c029L07" type="column" n="L07">由<hi rend="small">ユウ</hi>ナリ。アヅキモ。リ<hi rend="small">大便</hi>ツカヘ熱氣<hi rend="small">子ツキ</hi>ツヨク候時<hi rend="small">トキ</hi>ハ御<hi rend="small">ヲン</hi>ヒカヘ可<hi rend="small">レ</hi>然候。</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">リンゴ。大コン。シヤクロ。シトミ。ウリ。タデ。ミカン。ユカウ。</ab>
+<ab xml:id="c030R02" type="column" n="R02">カウジ。ス。青<hi rend="small">アヲ</hi>菜<hi rend="small">ナ</hi>。アンズ。ヤマモヽ。サヽキ。サハシカキ。コ</ab>
+<ab xml:id="c030R03" type="column" n="R03">フナリ。熱氣<hi rend="small">子ツキ</hi>ツヨクサメカ子候間ハ先々<hi rend="small">マヅ〳〵</hi>コノ分<hi rend="small">ブン</hi>用候テ。熱氣<hi rend="small">子ツキ</hi></ab>
+<ab xml:id="c030R04" type="column" n="R04">モ能<hi rend="small">ヨク</hi>サメ候ハヾ茄<hi rend="small">ナス</hi>ノシルナドウスウストニ<hi rend="small">煮</hi>テ用夫<hi rend="small">ソレ</hi>ニテモ熱<hi rend="small">子ツ</hi>セズ</ab>
+<ab xml:id="c030R05" type="column" n="R05">候ハヾ。魚<hi rend="small">ウヲ</hi>ナドノゾミ<hi rend="small">望</hi>ノコヽロ有<hi rend="small">アル</hi>時<hi rend="small">トキ</hi>ハ。コチノ干<hi rend="small">ヒ</hi>魚<hi rend="small">ウヲ</hi>フナ<hi rend="small">鮒</hi>用サセラレ矣<hi rend="small">ヨシ</hi></ab>
+<ab xml:id="c030R06" type="column" n="R06">ニテニ熱<hi rend="small">子ツ</hi>シ候ハズハ。ヒカツヲ<hi rend="small">干鰹</hi>サイナト用ラレ。又<hi rend="small">マタ</hi>其<hi rend="small">ソノ</hi>後<hi rend="small">ノチ</hi>ハ。スルメサケ</ab>
+<ab xml:id="c030R07" type="column" n="R07">ノシホ引貝附ナドモ可<hi rend="small">レ</hi>然候是<hi rend="small">コレ</hi>ニテモ熱<hi rend="small">子ツ</hi>シ候ハズハ。廿日卅日モ</ab>
+<ab xml:id="c030L01" type="column" n="L01">スキ候テ。トリルイ<hi rend="small">鳥類</hi>ヲ用サセラレヨキナリ。何<hi rend="small">ナニ</hi>トシテモ鳥魚ヨリ</ab>
+<ab xml:id="c030L02" type="column" n="L02">子ツシ申候バ。アシク候。鯉ヲバ百日ノ内ニハ用申サズ。</ab>
+<ab xml:id="c030L03" type="column" n="L03">ダイ一是<hi rend="small">コレ</hi>ヲキン物<hi rend="small">モツ</hi>ニイタシ候。用候ヘバ病<hi rend="small">ヤミ</hi>カヘシ。又ハカラダノ煩<hi rend="small">ワヅラヒ</hi></ab>
+<ab xml:id="c030L04" type="column" n="L04">出來申ナリ</ab>
+<ab xml:id="c030L05" type="column" n="L05">○オコリ<hi rend="small">瘧</hi>ノ事。一日間<hi rend="small">アヒ</hi>ノオコリハ。ハヤクオチ申ナリ。二日<hi rend="small">フツカ</hi>ト日<hi rend="small">ヒ</hi>オコ</ab>
+<ab xml:id="c030L06" type="column" n="L06">リハ同ジ事ニテ候。サリナガラ日<hi rend="small">ヒ</hi>オコリハ少<hi rend="small">スコ</hi>シウスク候。サテ又</ab>
+<ab xml:id="c030L07" type="column" n="L07">日<hi rend="small">ヒ</hi>オコリモ少々<hi rend="small">セウ〳〵</hi>ノヤウ生<hi rend="small">ジヤウ</hi>ニテハオチガタク候。ヒゴニビキウ圓<hi rend="small">ヱン</hi>ヲ</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">十日モオシツヾケテ用。アハカユナドハカリ用食事<hi rend="small">シヨクジ</hi>モナク。リ<hi rend="small">大便</hi>シゲ</ab>
+<ab xml:id="c031R02" type="column" n="R02">ク下リ候ハヾ十日バカリニテモオチ申ベク候ヘドモ。サヤウニ用井</ab>
+<ab xml:id="c031R03" type="column" n="R03">候人マレニ候又<hi rend="small">マタ</hi>オサナキ人<hi rend="small">ヒト</hi>ナドヲバイタハリテ食事<hi rend="small">シヨクジ</hi>ナドコヽ</ab>
+<ab xml:id="c031R04" type="column" n="R04">ロノマヽニイタサセラレ。リヤウジニハオチマジク候。コトサラ日<hi rend="small">ヒ</hi>オコ</ab>
+<ab xml:id="c031R05" type="column" n="R05">リハヒキウ圓<hi rend="small">ヱン</hi>ヲ用サセ候ヘバ。ハヤク食事<hi rend="small">シヨクジ</hi>ノコヽロ出來申候。夫</ab>
+<ab xml:id="c031R06" type="column" n="R06">ニシタガツテ物<hi rend="small">モノ</hi>ヲクハセ候ヘバ。イヨイヨオチカ子申ナリ。コノアテ<hi rend="small">扱</hi></ab>
+<ab xml:id="c031R07" type="column" n="R07">ガヒシウケ<hi rend="small">イ筭</hi>シナキニハ。ビキウ圓<hi rend="small">ヱン</hi>數<hi rend="small">カズ</hi>ヲ多ク用サセ。リ<hi rend="small">大便</hi>モシゲククダリ候</ab>
+<ab xml:id="c031L01" type="column" n="L01">ハヾ十日バカリ用。其<hi rend="small">ソノ</hi>後<hi rend="small">ノチ</hi>ヒカヘ候ヘバ日數<hi rend="small">ヒカズ</hi>用候シルシニハ。其<hi rend="small">ソノ</hi>ノチ</ab>
+<ab xml:id="c031L02" type="column" n="L02">用候ハデモ落<hi rend="small">オチ</hi>申ナリ。又日オコリノオチカ子候ハ腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>イデ候。</ab>
+<ab xml:id="c031L03" type="column" n="L03">夫<hi rend="small">ソレ</hi>ヲバビキウ圓<hi rend="small">ヱン</hi>ヲホク用テノチソト灸所<hi rend="small">キウシヨ</hi>モ可<hi rend="small">レ</hi>然候。又<hi rend="small">マタ</hi>ハラノ物<hi rend="small">モノ</hi>ハ</ab>
+<ab xml:id="c031L04" type="column" n="L04">候トモオコリダニオチ候テ。三ワウ丸ビキウ圓<hi rend="small">ヱン</hi>ノヤウ生<hi rend="small">ジヤウ</hi>ダイテン</ab>
+<ab xml:id="c031L05" type="column" n="L05">ナク候ヘバ腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>ヲノヅカラキエ申候。一日間ノオコリノ薬ハ同事<hi rend="small">ドウジ</hi></ab>
+<ab xml:id="c031L06" type="column" n="L06">ニテ候。加減<hi rend="small">カゲン</hi>醒脾湯<hi rend="small">セイヒタウ</hi>。是<hi rend="small">コレ</hi>ハ日オコリ又一日間ノオコリニ用申候。</ab>
+<ab xml:id="c031L07" type="column" n="L07">セイヒトハ脾<hi rend="small">ヒ</hi>ヲサマストヨムナリ。　柴胡二兩　黄芩三兩　半夏三分</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">大黃<hi rend="small">三兩</hi>　知母<hi rend="small">二兩</hi>　門冬<hi rend="small">一兩</hi>　枳實<hi rend="small">三分</hi>　滑石<hi rend="small">一兩</hi>　甘草<hi rend="small">少</hi>。</ab>
+<ab xml:id="c032R02" type="column" n="R02">如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>合<hi rend="small">アハセ</hi>サイサイ用能<hi rend="small">ヨク</hi>候。一日間ノオコリニ候ハヾ。オコリ日ニ煎<hi rend="small">セン</hi>藥<hi rend="small">ヤク</hi></ab>
+<ab xml:id="c032R03" type="column" n="R03">ヲモシキリニ用ビキウ圓<hi rend="small">ヱン</hi>ヲタフタフト用テ二三度<hi rend="small">ド</hi>モクダリ候</ab>
+<ab xml:id="c032R04" type="column" n="R04">ハヾ。カナラズカナラズオチ申ベシ。日オコリニハ此<hi rend="small">コノ</hi>煎<hi rend="small">セン</hi>藥<hi rend="small">ヤク</hi>ヒヾニサイサ</ab>
+<ab xml:id="c032R05" type="column" n="R05">イ用備急圓モ日<hi rend="small">ヒ</hi>々ニ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>十日十五日ヤウ生<hi rend="small">ジヤウ</hi>イタシ候テ</ab>
+<ab xml:id="c032R06" type="column" n="R06">モ。日オコリヲバオチカヌルト分<hi rend="small">フン</hi>別<hi rend="small">ベツ</hi>可<hi rend="small">レ</hi>有候。夫<hi rend="small">ソレ</hi>ヲバ十日十五日如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi></ab>
+<ab xml:id="c032R07" type="column" n="R07">養生<hi rend="small">ヤウジヤウ</hi>イタシオチカ子候ヘバ。ノチハビキウ圓<hi rend="small">ヱン</hi>ヲバ一向<hi rend="small">イツカウ</hi>ヒカヘ三<hi rend="small">サン</hi>ワウ</ab>
+<ab xml:id="c032L01" type="column" n="L01">九センヤクバカリ用食事<hi rend="small">シヨクジ</hi>ナドモ能<hi rend="small">ヨク</hi>有<hi rend="small">アリ</hi>テ。又<hi rend="small">マタ</hi>熱氣<hi rend="small">子ツキ</hi>サシ出<hi rend="small">イデ</hi>候ヤウニ見<hi rend="small">ミヘ</hi></ab>
+<ab xml:id="c032L02" type="column" n="L02">オコリモツヨク成<hi rend="small">ナリ</hi>候ハヾ。又<hi rend="small">マタ</hi>ビキウ圓<hi rend="small">ヱン</hi>ノヤウ生<hi rend="small">ジヤウ</hi>カンエウナリ。カヤウニ又<hi rend="small">マタ</hi></ab>
+<ab xml:id="c032L03" type="column" n="L03">五日十日ヤウ生<hi rend="small">ジヤウ</hi>イタシ候テモ。オチカ子腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>サシ出<hi rend="small">イデ</hi>候ハヾ灸<hi rend="small">キウ</hi>所<hi rend="small">シヨ</hi></ab>
+<ab xml:id="c032L04" type="column" n="L04">ニテオチ申ベキナリ。一日アヒダノオコリモオチカ子候ハヾ。シヤク<hi rend="small">積</hi>又<hi rend="small">マタ</hi></ab>
+<ab xml:id="c032L05" type="column" n="L05">腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>ナド候ヘバオチカ子申候夫<hi rend="small">ソレ</hi>モ後<hi rend="small">ノチ</hi>ハ灸<hi rend="small">キウ</hi>所<hi rend="small">シヨ</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候ナリ</ab>
+<ab xml:id="c032L06" type="column" n="L06">○フケノ藥。フケハ虚<hi rend="small">キヨ</hi>ヲカ子タルオコリニテ候。七八九十月ノジブン</ab>
+<ab xml:id="c032L07" type="column" n="L07">ヨリオコリ候ハ年<hi rend="small">トシ</hi>ノ中<hi rend="small">ウチ</hi>能<hi rend="small">ヨク</hi>ヤウ生<hi rend="small">ジヤウ</hi>イタシ候ヘバ。春<hi rend="small">ハル</hi>ニチリ候テカナ</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">ラズ落<hi rend="small">オチ</hi>申ナリ。是<hi rend="small">コレ</hi>ニテ虚<hi rend="small">キヨ</hi>ヲカ子タルト御<hi rend="small">オン</hi>心得尤<hi rend="small">モツトモ</hi>成<hi rend="small">ナル</hi>ヤウ生<hi rend="small">ジヤウ</hi>ナドヲ</ab>
+<ab xml:id="c033R02" type="column" n="R02">イタシ候ハヌモノハ。年<hi rend="small">トシ</hi>ノ内<hi rend="small">ウチ</hi>ヨリオコリ春<hi rend="small">ハル</hi>夏<hi rend="small">ナツ</hi>ニテモオコリ申スナリ。</ab>
+<ab xml:id="c033R03" type="column" n="R03">積<hi rend="small">シヤク</hi>腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>ニカタク出<hi rend="small">イデ</hi>候ヲバ。其<hi rend="small">ソノ</hi>上<hi rend="small">ウヘ</hi>ヲ灸<hi rend="small">キウ</hi>治<hi rend="small">ヂ</hi>申ナリ。腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>ハ候ハズ候</ab>
+<ab xml:id="c033R04" type="column" n="R04">テヒサシクオコリ候ヲバ。一ノ推<hi rend="small">ズイ</hi>十一ノズイ<hi rend="small">推</hi>ヲ灸<hi rend="small">キウ</hi>シテ尤<hi rend="small">モツトモ</hi>ナリ</ab>
+<ab xml:id="c033R05" type="column" n="R05">加<hi rend="small">カ</hi>減<hi rend="small">ゲン</hi>驅瘧飲<hi rend="small">イン</hi>。<hi rend="small">フケノ｜クスリ</hi>　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">三兩</hi>　黃苓<hi rend="small">三兩</hi>　半夏<hi rend="small">二分</hi>　大黃<hi rend="small">二兩</hi></ab>
+<ab xml:id="c033R06" type="column" n="R06">草菓<hi rend="small">二分</hi>　甘草<hi rend="small">少</hi>　知母<hi rend="small">一兩</hi>　檳榔子<hi rend="small">三分</hi>　枳殻<hi rend="small">二分</hi>。如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>合<hi rend="small">アハセ</hi>テ</ab>
+<ab xml:id="c033R07" type="column" n="R07">アマリシゲクチク用サセラレベキナリ。フケヲモヒヾニハ藥ヲスコ</ab>
+<ab xml:id="c033L01" type="column" n="L01">シヅヽケク用魚トリナドヒカヘ。ビキウ圓<hi rend="small">ヱン</hi>オコリ日ニハスコシヅヽ用。ヒカ</ab>
+<ab xml:id="c033L02" type="column" n="L02">ヘ候ヘバオボヘズ。オコリケモヤミ申候。又<hi rend="small">マタ</hi>フケモツヨク熱<hi rend="small">子ツ</hi>シ。裏<hi rend="small">リ</hi>モク</ab>
+<ab xml:id="c033L03" type="column" n="L03">ダリカ子候ニハ。ザウクハヲバヒカユルナリ。フケハノチ何<hi rend="small">ナニ</hi>トコニテモ。シ<hi rend="small">積</hi></ab>
+<ab xml:id="c033L04" type="column" n="L04">ヤク指<hi rend="small">サシ</hi>出<hi rend="small">イデ</hi>申候。然<hi rend="small">シカレ</hi>間ビンラウジ<hi rend="small">檳榔子</hi>。ザウクハヲクハユルナリ。ビンラウジ</ab>
+<ab xml:id="c033L05" type="column" n="L05">ザウクハハシヤク<hi rend="small">積</hi>ムシニハ。サイ<hi rend="small">最</hi>上<hi rend="small">ジヤウ</hi>ノ藥ナリ。オコリニモ無<hi rend="small">ム</hi>上<hi rend="small">ジヤウ</hi>ノ藥</ab>
+<ab xml:id="c033L06" type="column" n="L06">ニテ候サリナガラサイシヨニハ用ベカラズ。フケハサマシテノチ</ab>
+<ab xml:id="c033L07" type="column" n="L07">冬<hi rend="small">フユ</hi>ノ末大<hi rend="small">ヲヽ</hi>イヌ<hi rend="small">赤犬</hi>猿<hi rend="small">サル</hi>ナド用候ヘバオチ申ナリ。サノミ子ツシ候ハ</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">ヌモノハ春<hi rend="small">ハル</hi>用候モオチ申ナリ。タヾノオコリニハ似申サズ候</ab>
+<ab xml:id="c034R02" type="column" n="R02">フシキノ事<hi rend="small">コト</hi>ニテ候</ab>
+<ab xml:id="c034R03" type="column" n="R03">○一日オコリ一日間ノオコリ好<hi rend="small">コウ</hi>物<hi rend="small">ブツ</hi>。　栗<hi rend="small">クリ</hi>。　梅ボシ。　チヤ<hi rend="small">茶</hi>。　カウ</ab>
+<ab xml:id="c034R04" type="column" n="R04">ノ物<hi rend="small">モノ</hi>。　トウグハ。　クズ水<hi rend="small">ミヅ</hi>。　クズ湯<hi rend="small">ユ</hi>。　アヅキ。　フキ。　タデ。　大<hi rend="small">ダイ</hi></ab>
+<ab xml:id="c034R05" type="column" n="R05">コン。　菜<hi rend="small">ナ</hi><hi rend="small">少シ｜ヅヽ</hi>。　リンゴ。　ナス。　サヽゲ。　ス。　ユス。　アリノミ。</ab>
+<ab xml:id="c034R06" type="column" n="R06">トウフ。少ヅヽ　コ子リ。　木<hi rend="small">キ</hi>サハシ。　ミカン。　サハシガキ。　カウジ。</ab>
+<ab xml:id="c034R07" type="column" n="R07">ユカウ。　如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>用サセオコリモオチ。熱氣<hi rend="small">子ツキ</hi>モサメ候ハヾコチノ</ab>
+<ab xml:id="c034L01" type="column" n="L01">ヒ魚<hi rend="small">ウヲ</hi>ナド少<hi rend="small">スコシ</hi>シヅヽ用サセラレ夫<hi rend="small">ソレ</hi>ニテモ熱<hi rend="small">子ツ</hi>セズハ其<hi rend="small">ソノ</hi>後<hi rend="small">ノチ</hi>ハ何<hi rend="small">ナニ</hi>ヲモ可</ab>
+<ab xml:id="c034L02" type="column" n="L02"><hi rend="small">レ</hi>然候。又<hi rend="small">マタ</hi>オチカ子候ヘバ後<hi rend="small">ノチ</hi>ハコチノヒ魚<hi rend="small">ウヲ</hi>シホ引<hi rend="small">ヒキ</hi>ナドスコシヅヽ用候</ab>
+<ab xml:id="c034L03" type="column" n="L03">テモクルシカラズ候</ab>
+<ab xml:id="c034L04" type="column" n="L04">○フケノカウ<hi rend="small">好</hi>物<hi rend="small">ブツ</hi>。　アハガユ。　シラガユ。　ナス。　サヽキ。　ウコギ。　フキ。</ab>
+<ab xml:id="c034L05" type="column" n="L05">梅ボシ。　カウノ物。　ナ。　大<hi rend="small">ダイ</hi>コン。　トウフ。ヅツヽ　フヽ。　ユス。　クス水<hi rend="small">ミヅ</hi>。</ab>
+<ab xml:id="c034L06" type="column" n="L06">チヤ。　青マメ。　トウグハ。　ホシイ。少ヅヽ　コ子リ。　木<hi rend="small">キ</hi>ザハシ。　サハシ</ab>
+<ab xml:id="c034L07" type="column" n="L07">カキ。　クシカキ。　コチノヒ物<hi rend="small">モノ</hi>。　カツヲフシ。　スルメ。　アチノヒ物<hi rend="small">モノ</hi>。</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">サイ。　フナ。<hi rend="small">但ヤ｜キテ</hi>　ホヤ。　タヒ。<hi rend="small">ブエ｜ンヲ</hi>　ウツラ。　サケ。ヅヅヽ　貝附。</ab>
+<ab xml:id="c035R02" type="column" n="R02">タコ。　ナマコ。　エビ。　キリムギ。少ヅヽ　ノリ。　コブ。　コヲリ。　オゴ。</ab>
+<ab xml:id="c035R03" type="column" n="R03">ミル。　トサカ。　如<hi rend="small">レ</hi>此<hi rend="small">コトクカク</hi>ノウチニモアタリ申。又ノゾミナキハ無<hi rend="small">ム</hi>用<hi rend="small">ヨウ</hi>ニテ候</ab>
+<ab xml:id="c035R04" type="column" n="R04">○ク<hi rend="small">霍</hi>ハク乱<hi rend="small">ラン</hi>ノ事<hi rend="small">コト</hi>。ムシ<hi rend="small">虫</hi>ノオコリ候ヤウニテシタイニ痛<hi rend="small">イタミ</hi>ツヨクナリ。ト</ab>
+<ab xml:id="c035R05" type="column" n="R05">キヤク<hi rend="small">吐逆</hi>シテクダリ<hi rend="small">瀉利</hi>申候。何<hi rend="small">ナニ</hi>ニテモクスリヲ用候ヘバアシク候。大<hi rend="small">ダイ</hi>熱<hi rend="small">子ツ</hi></ab>
+<ab xml:id="c035R06" type="column" n="R06">ヨリオコリタルナリ只當<hi rend="small">タウ</hi>意<hi rend="small">イ</hi>ノクミ水クスリナリ。ヌルキ水<hi rend="small">ミヅ</hi>ハ毒<hi rend="small">ドク</hi></ab>
+<ab xml:id="c035R07" type="column" n="R07">ニテ候。ヒエタルヨキ水<hi rend="small">ミヅ</hi>カンエウ也。ヤウヤク<hi rend="small">漸</hi>リ<hi rend="small">瀉</hi>モトマリ<hi rend="small">止</hi>。トキヤク<hi rend="small">吐逆</hi>モ。ヤ</ab>
+<ab xml:id="c035L01" type="column" n="L01">ミテ食事<hi rend="small">シヨクジ</hi>ナキニハ三ワウ丸ヲ少ヅヽ用テ可<hi rend="small">レ</hi>然候。二三日モ裏<hi rend="small">リ</hi>モ</ab>
+<ab xml:id="c035L02" type="column" n="L02">通<hi rend="small">ツウ</hi>シ候ハデ食事<hi rend="small">シヨクジ</hi>モナキハ。三ワウ丸カス<hi rend="small">數十粒</hi>ヲ用サセ又<hi rend="small">マタ</hi>センヤクモ可<hi rend="small">レ</hi>然</ab>
+<ab xml:id="c035L03" type="column" n="L03">候。クハクランノ後<hi rend="small">ノチ</hi>サマシ候ハヌハシバラク食事<hi rend="small">シヨクジ</hi>ナドシカシカトナクキ</ab>
+<ab xml:id="c035L04" type="column" n="L04">ツクオコリサメナド出來申候。オコリサメシテノリ<hi rend="small">大便</hi>モツカヘ心<hi rend="small">コヽロ</hi>ニ</ab>
+<ab xml:id="c035L05" type="column" n="L05">候ハヾビキウ圓<hi rend="small">ヱン</hi>尤<hi rend="small">モツトモ</hi>ニ候</ab>
+<ab xml:id="c035L06" type="column" n="L06">○クハクランノ後<hi rend="small">ノチ</hi>氣<hi rend="small">キ</hi>オモク<hi rend="small">重</hi>食事<hi rend="small">シヨクジ</hi>ナク。リモトホク候ハヾ此藥少<hi rend="small">スコシ</hi>ヅヽ</ab>
+<ab xml:id="c035L07" type="column" n="L07">可<hi rend="small">レ</hi>用候。　正氣<hi rend="small">シヤウキ</hi>散<hi rend="small">サン</hi>。　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">二兩</hi>　ハンカ<hi rend="small">半夏</hi><hi rend="small">二分</hi>　黃芩<hi rend="small">ワウコン</hi><hi rend="small">一兩</hi>　枳實<hi rend="small">三分</hi></ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01">滑石<hi rend="small">三分</hi>　門冬<hi rend="small">モントウ</hi><hi rend="small">二分</hi><hi rend="small">但ナツキヲ</hi>　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi><hi rend="small">一分</hi>　甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi><hi rend="small">少</hi>　如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>合<hi rend="small">アハセ</hi>用サセ是<hi rend="small">コレ</hi>ニ</ab>
+<ab xml:id="c036R02" type="column" n="R02">テモ熱<hi rend="small">子ツ</hi>シ。リ<hi rend="small">大便</hi>モツカヘ候ハヽ大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi>ヲ一兩モ二兩モ子ツキニヨリクハヘ</ab>
+<ab xml:id="c036R03" type="column" n="R03">ベシ。夫<hi rend="small">ソレ</hi>ニテモサメカ子候ハヾビキウ圓<hi rend="small">ヱン</hi>カンエウニテ候。タヾサマス。ヤ<hi rend="small">養</hi></ab>
+<ab xml:id="c036R04" type="column" n="R04">ウ生<hi rend="small">ジヤウ</hi>專<hi rend="small">セン</hi>要<hi rend="small">エウ</hi>ニテ候。七月ノ末<hi rend="small">スエ</hi>ヨリ八月ナドノクハクランニハ。アマリキ</ab>
+<ab xml:id="c036R05" type="column" n="R05">ツヨキヤウ生<hi rend="small">ジヤウ</hi>アシク候</ab>
+<ab xml:id="c036R06" type="column" n="R06">○クハクランノカウ<hi rend="small">好</hi>物<hi rend="small">ブツ</hi>。　アハノカユ。<hi rend="small">ヒヤシテ</hi>　清水。　チヤ。　サイ。　クズ水。</ab>
+<ab xml:id="c036R07" type="column" n="R07">クズ湯。　ユツケ。　水<hi rend="small">ミヅ</hi>ヅケ。　梅干。　サヽキ。　鮒<hi rend="small">フナ</hi>。<hi rend="small">アタラシキヲヨク｜ニテ用候テヨシ</hi>　アヅキ。</ab>
+<ab xml:id="c036L01" type="column" n="L01">コチノヒ魚<hi rend="small">ウヲ</hi>。　アヂノヒウヲ。　カツヲブシ。　スルメ。少ヅヽ　タヒ。　貝附。</ab>
+<ab xml:id="c036L02" type="column" n="L02">此内<hi rend="small">コノウチ</hi>ニモアタリ候ヲバム用<hi rend="small">ヨウ</hi>ナリ。魚ヲバハヤク用候テアシキコト有<hi rend="small">アリ</hi></ab>
+<ab xml:id="c036L03" type="column" n="L03">コトゴトク腹中<hi rend="small">フクチウ</hi>モヨクナリ候テ熱<hi rend="small">子ツ</hi>セズハ用候テモシカルベク候</ab>
+<ab xml:id="c036L04" type="column" n="L04">○虫<hi rend="small">ムシ</hi>ノ事<hi rend="small">コト</hi>。先<hi rend="small">マヅ</hi>々アシチウ丸<hi rend="small">安虫</hi>シンセンエン<hi rend="small">神仙圓</hi>ナド用夫<hi rend="small">ソレ</hi>ニテモ痛<hi rend="small">イタミ</hi>ヤミ申サズ</ab>
+<ab xml:id="c036L05" type="column" n="L05">候ハヾ三<hi rend="small">サン</hi>ワウ丸ヲ用リ<hi rend="small">大便</hi>モクダリ候ハヾ。イタミヤミ可<hi rend="small">レ</hi>申候。身<hi rend="small">ミ</hi>ホトホリ<hi rend="small">熱氣</hi></ab>
+<ab xml:id="c036L06" type="column" n="L06">カシラウチ<hi rend="small">頭痛</hi>虫<hi rend="small">ムシ</hi>ツヨクイタミ。コトサラカタサキ<hi rend="small">肩</hi>ハライタミ<hi rend="small">腹</hi>候ハヾシヤウカ<hi rend="small">傷寒</hi></ab>
+<ab xml:id="c036L07" type="column" n="L07">ンノ煩タルベシ。ソレニモ先<hi rend="small">マヅ</hi>安<hi rend="small">アン</hi>虫<hi rend="small">チウ</hi>丸ヲ用虫<hi rend="small">ムシ</hi>ノイタミヤミ。カタサキ<hi rend="small">肩</hi>ハラ<hi rend="small">腹</hi></ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">ハカリイタミ候ハヾシヤウカン<hi rend="small">傷寒</hi>ノヤウ生<hi rend="small">ジヤウ</hi>尤<hi rend="small">モツトモ</hi>ニ候。和<hi rend="small">ワ</hi>解<hi rend="small">ゲ</hi>散<hi rend="small">サン</hi>ヲスコシヅヽ</ab>
+<ab xml:id="c037R02" type="column" n="R02">用リ<hi rend="small">大便</hi>モツカエホトホリ<hi rend="small">熱氣</hi>モマスヤウニ候ハヾヤウ生<hi rend="small">シヤウ</hi>可<hi rend="small">レ</hi>然候。シヤシンタ<hi rend="small">瀉心湯</hi></ab>
+<ab xml:id="c037R03" type="column" n="R03">ウ三ワウグハンナドヲ用候テ可<hi rend="small">レ</hi>然候。マタカミモウタズ身<hi rend="small">ミ</hi>モホトホ</ab>
+<ab xml:id="c037R04" type="column" n="R04">リ申サズムシ<hi rend="small">虫</hi>ハカリクヒツキイタムニハ先<hi rend="small">マヅ〱</hi>々サキノゴトクアンチウ<hi rend="small">安虫</hi></ab>
+<ab xml:id="c037R05" type="column" n="R05">丸シン仙<hi rend="small">神仙圓</hi><hi rend="small">セン</hi>ナドヲ用夫<hi rend="small">ソレ</hi>ニテモ痛<hi rend="small">イタミ</hi>ヤミ候ハズハ三ワウ丸ヲ用ソレ</ab>
+<ab xml:id="c037R06" type="column" n="R06">ニテモイタミヤマズハビキウ<hi rend="small">備急</hi>圓<hi rend="small">ヱン</hi>ヲ用トキヤク<hi rend="small">吐逆</hi>候テ。リ<hi rend="small">大便</hi>モクダリ申候</ab>
+<ab xml:id="c037R07" type="column" n="R07">ハヾヤガテ痛<hi rend="small">イタミ</hi>ヤムナリ。虫<hi rend="small">ムシ</hi>モシヅマリ心<hi rend="small">コヽロ</hi>モ能<hi rend="small">ヨク</hi>候ハヾヤウヤク<hi rend="small">漸々</hi>ニヤウ<hi rend="small">養</hi></ab>
+<ab xml:id="c037L01" type="column" n="L01">生<hi rend="small">ジヤウ</hi>能候其上ニモ身ナホホトホリ熱<hi rend="small">子ツ</hi>シ候ハヾ又サマスセンヤク尤<hi rend="small">モツトモ</hi></ab>
+<ab xml:id="c037L02" type="column" n="L02">ニ候。三ワウ丸ビキウ圓<hi rend="small">ヱン</hi>ハ其<hi rend="small">ソノ</hi>身<hi rend="small">ミ</hi>ノヤウダイ<hi rend="small">容体</hi>ニヨリ可<hi rend="small">レ</hi>申候イヅレ</ab>
+<ab xml:id="c037L03" type="column" n="L03">トモニムシ<hi rend="small">虫</hi>ハカリニ候トモ備<hi rend="small">ヒ</hi>急<hi rend="small">キウ</hi>圓<hi rend="small">ヱン</hi>カンエウニ候。ツヨクオコリ申サズ</ab>
+<ab xml:id="c037L04" type="column" n="L04">候トモ。サイサイムシイタミムカヒケアルニビキウ圓<hi rend="small">ヱン</hi>何<hi rend="small">ナニ</hi>ニモマシ申</ab>
+<ab xml:id="c037L05" type="column" n="L05">ベク候ムカヒケモ上<hi rend="small">ジヤウ</hi>實<hi rend="small">ジツ</hi>ニテ候マタ好<hi rend="small">コウ</hi>物<hi rend="small">ブツ</hi>ハカキシルシ申ニ及<hi rend="small">ヨバ</hi>バズ候。</ab>
+<ab xml:id="c037L06" type="column" n="L06">ムシシヅマリ別<hi rend="small">ベツ</hi>ニ煩<hi rend="small">ワヅラヒ</hi>ナクバ好<hi rend="small">コウ</hi>物<hi rend="small">ブツ</hi>モイリ申マジク候。ケレウ虫<hi rend="small">ムシ</hi>ニアタ</ab>
+<ab xml:id="c037L07" type="column" n="L07">リ申ベキ物<hi rend="small">モノ</hi>又<hi rend="small">マタ</hi>熱<hi rend="small">子ツ</hi>スル物ハアシク候</ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/37"/>
+<ab xml:id="c038R01" type="column" n="R01">○ビキウ圓<hi rend="small">ヱン</hi>ヲ用候テモ虫シヅマリ申サズハ。此センヤクヲ少<hi rend="small">スコシ</hi>ヅヽ用</ab>
+<ab xml:id="c038R02" type="column" n="R02">可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。　加<hi rend="small">カ</hi>減<hi rend="small">ゲン</hi>快脾湯<hi rend="small">タウ</hi>。　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">二兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">二兩</hi>　檳<hi rend="small">ビン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">ジ</hi><hi rend="small">三分</hi>　ハン<hi rend="small">半</hi></ab>
+<ab xml:id="c038R03" type="column" n="R03">カ<hi rend="small">夏</hi><hi rend="small">二分</hi>　枳實<hi rend="small">三分</hi>　滑石<hi rend="small">ミキ</hi><hi rend="small">三分</hi>　陳<hi rend="small">チン</hi>皮<hi rend="small">ヒ</hi><hi rend="small">一分</hi>　甘<hi rend="small">カン</hi>草<hi rend="small">サウ</hi><hi rend="small">少</hi>　ウスウスト合<hi rend="small">アハセ</hi></ab>
+<ab xml:id="c038R04" type="column" n="R04">此<hi rend="small">コノ</hi>上<hi rend="small">ウヘ</hi>ニモ熱<hi rend="small">子ツ</hi>シ申候ハヾ三ワウ丸ヒキウ圓<hi rend="small">ヱン</hi>能<hi rend="small">ヨク</hi>候秘スベシ秘スベシ</ab>
+<ab xml:id="c038R05" type="column" n="R05">○サン<hi rend="small">産</hi>前<hi rend="small">ゼン</hi>ノクスリ。クハイ<hi rend="small">懷</hi>ニン<hi rend="small">妊</hi>シテム子<hi rend="small">胸</hi>ツカエ<hi rend="small">痞</hi>トキヤク<hi rend="small">吐逆</hi>ノ心<hi rend="small">コヽロ</hi>シゲク食<hi rend="small">シヨク</hi></ab>
+<ab xml:id="c038R06" type="column" n="R06">事<hi rend="small">ジ</hi>シカシカトナク。カミウチ<hi rend="small">頭痛</hi>子ツスルニ用ベキ藥。　安<hi rend="small">アン</hi>胎<hi rend="small">タイ</hi>飲<hi rend="small">イン</hi>。</ab>
+<ab xml:id="c038R07" type="column" n="R07">柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">一兩半</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">一兩</hi>　ハンカ<hi rend="small">半夏</hi><hi rend="small">二分</hi>　枳實<hi rend="small">三分</hi>　竹茹　甘<hi rend="small">カン</hi>草<hi rend="small">サウ</hi><hi rend="small">少</hi></ab>
+<ab xml:id="c038L01" type="column" n="L01">門冬<hi rend="small">モンドウ</hi><hi rend="small">二分｜ナヽシキヲ</hi><hi rend="small">ナカノシンヲ｜トルベク候</hi>　如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>ウスク合<hi rend="small">アハセ</hi>テ少ヅヽ用アタヘ。又<hi rend="small">マタ</hi>三<hi rend="small">サン</hi>ワウ丸</ab>
+<ab xml:id="c038L02" type="column" n="L02">ヲサイサイ用候テ可<hi rend="small">レ</hi>然候。ソレニテモオコリサメヤマズハビキウ圓<hi rend="small">ヱン</hi></ab>
+<ab xml:id="c038L03" type="column" n="L03">カンエウニテ候。クハイニンニハ巴豆ナドノ入申クスリキン物<hi rend="small">モツ</hi>トイ</ab>
+<ab xml:id="c038L04" type="column" n="L04">ヘドモオコリサメナドニテ。ツヨク子ツシ候ニハビキウ圓<hi rend="small">ヱン</hi>何<hi rend="small">ナニ</hi>ニモマシ</ab>
+<ab xml:id="c038L05" type="column" n="L05">申候。煩<hi rend="small">ワヅラヒ</hi>候ハヌニビキウ圓<hi rend="small">ヱン</hi>ナド用候テコソ腹中<hi rend="small">フクチウ</hi>ニモアタル事<hi rend="small">コト</hi>モ候</ab>
+<ab xml:id="c038L06" type="column" n="L06">ヘク候煩<hi rend="small">ワヅラヒ</hi>ニ用候ハズハケツク腹中<hi rend="small">フクチウ</hi>ノ子<hi rend="small">コ</hi>ニゾ損申ベク候。用候ヘバ母</ab>
+<ab xml:id="c038L07" type="column" n="L07">子<hi rend="small">シ</hi>トモニケンゴニ子<hi rend="small">コ</hi>モサウイナク。ケナゲニタシカニオボエ候三</ab>
+<pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/38"/>
+<ab xml:id="c039R01" type="column" n="R01">黃<hi rend="small">ワウ</hi>丸ヲ常<hi rend="small">ツ子</hi>々<hi rend="small">〱</hi>用可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c039R02" type="column" n="R02">○按<hi rend="small">アン</hi>ズルニ妊<hi rend="small">ニン</hi>婦<hi rend="small">フ</hi>ノ方<hi rend="small">ハウ</hi>論<hi rend="small">ロン</hi>カクノゴトシトイヘドモ。初<hi rend="small">シヨ</hi>學<hi rend="small">カク</hi>ノ士妄ニ三</ab>
+<ab xml:id="c039R03" type="column" n="R03">黃丸備<hi rend="small">ビ</hi>急<hi rend="small">キウ</hi>圓<hi rend="small">ヱン</hi>ヲ用テ人<hi rend="small">ヒト</hi>ヲアヤマルベカラズ。内<hi rend="small">ダイ</hi>經<hi rend="small">キヤウ</hi>中<hi rend="small">チウ</hi>ニ有<hi rend="small">ルレ</hi>故無</ab>
+<ab xml:id="c039R04" type="column" n="R04">殞ノ語<hi rend="small">ゴ</hi>アレドモ峻劑ハ妄ニ用ベキニアラズ。コレヲツヽシメコレヲ</ab>
+<ab xml:id="c039R05" type="column" n="R05">ツヽシメ</ab>
+<ab xml:id="c039R06" type="column" n="R06">○コシケノ藥　催生散　熟<hi rend="small">ジユク</hi>地<hi rend="small">ヂ</hi>黃<hi rend="small">ワウ</hi><hi rend="small">一兩</hi>　芍<hi rend="small">シヤク</hi>藥<hi rend="small">ヤク</hi><hi rend="small">三分</hi><hi rend="small">ヒサシキヲツカヒ候テ｜可<hi rend="small">レ</hi>然候キツキハアシク候</hi></ab>
+<ab xml:id="c039R07" type="column" n="R07">黃<hi rend="small">ワウ</hi>芩<hi rend="small">コン</hi><hi rend="small">一兩</hi>　半<hi rend="small">ハン</hi>夏<hi rend="small">ゲ</hi><hi rend="small">二分</hi>　枳殻<hi rend="small">三兩</hi>　川<hi rend="small">セン</hi>芎<hi rend="small">キウ</hi><hi rend="small">一分</hi>　杏<hi rend="small">キヤウ</hi>仁<hi rend="small">ニン</hi><hi rend="small">三分</hi><hi rend="small">ヌルユニヒタシカハノ｜ウキタルヲトリマザ</hi></ab>
+<ab xml:id="c039L01" type="column" n="L01"><hi rend="small">ミホシテ｜ツカフベシ</hi>　瞿麥<hi rend="small">一兩</hi><hi rend="small">ナデシコノ｜ハナノコト</hi>　甘草<hi rend="small">少</hi>。　是<hi rend="small">コレ</hi>ハ何<hi rend="small">イヅ</hi>レモ秘<hi rend="small">ヒ</hi>方<hi rend="small">ハウ</hi>ニアリトイヘ</ab>
+<ab xml:id="c039L02" type="column" n="L02">ドモ書<hi rend="small">カキ</hi>進<hi rend="small">シンジ</hi>候。ユメユメ御<hi rend="small">ゴ</hi>他<hi rend="small">タ</hi>見<hi rend="small">ケン</hi>口<hi rend="small">クチ</hi>ヲシク可<hi rend="small">レ</hi>存<hi rend="small">ゾンズ</hi>候。ヂワウナク候ハヾ</ab>
+<ab xml:id="c039L03" type="column" n="L03">生地黃ホシテモツカフベキナリ。如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>合<hi rend="small">アハセ</hi>コシノケ有時少ヅヽ用サセ腰</ab>
+<ab xml:id="c039L04" type="column" n="L04">氣<hi rend="small">ケ</hi>ツヨク候時ハクスリヲモシゲク用サセコシノ氣<hi rend="small">ケ</hi>トホク候時ハ。ク</ab>
+<ab xml:id="c039L05" type="column" n="L05">スリモ間ヲ遠ク用サセ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候ウマレベキ時分<hi rend="small">ブン</hi>定<hi rend="small">サダマ</hi>リ候モミタテ</ab>
+<ab xml:id="c039L06" type="column" n="L06">コシヲ痛<hi rend="small">イタメ</hi>クスリモセメテハ以ノ外<hi rend="small">ホカ</hi>不<hi rend="small">レ</hi>可<hi rend="small">レ</hi>然候。ハジメテサンナドイ</ab>
+<ab xml:id="c039L07" type="column" n="L07">タス者<hi rend="small">モノ</hi>ハ二三日モ腹<hi rend="small">ハラ</hi>ヲヤミ候。キフニヤウ生<hi rend="small">シヤウ</hi>口<hi rend="small">クチ</hi>ヲシク候腰ヲイタ</ab>
+<pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/39"/>
+<ab xml:id="c040R01" type="column" n="R01">ミ裏<hi rend="small">リ</hi>モツカヘ子ツシ候ハヾ三<hi rend="small">サン</hi>黃丸用候テ能<hi rend="small">ヨク</hi>候。サヤウニ候ハヾ</ab>
+<ab xml:id="c040R02" type="column" n="R02">サンモハヤク煩<hi rend="small">ワヅラヒ</hi>モナク候。腰ノ氣ノ内血心<hi rend="small">コヽロノ</hi>目マハリ<hi rend="small">血暈</hi>候ハヽ氣<hi rend="small">キ</hi>藥<hi rend="small">ヤク</hi>可<hi rend="small">ベク</hi></ab>
+<ab xml:id="c040R03" type="column" n="R03"><hi rend="small">レ</hi>然<hi rend="small">シカル</hi>候。ソカウ圓清<hi rend="small">セイ</hi>心<hi rend="small">シン</hi>圓<hi rend="small">ヱン</hi>熱<hi rend="small">子ツ</hi>シ申ヘク候</ab>
+<ab xml:id="c040R04" type="column" n="R04">○後<hi rend="small">ノチ</hi>ノ物<hi rend="small">モノ</hi>ノ藥　楡皮散。　楡白皮<hi rend="small">一兩</hi><hi rend="small">是ハカラニモ有ニレノ木ト申木ノ｜カハニテ候是ヲトリホシテツカフベシ</hi></ab>
+<ab xml:id="c040R05" type="column" n="R05">地黃<hi rend="small">一兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">三兩</hi>　枳殻<hi rend="small">三兩</hi><hi rend="small">イリテ｜ツカフ</hi>　蒲黃　牛膝<hi rend="small">二兩</hi><hi rend="small">是ハコマノヒ｜ナト申候クサ</hi></ab>
+<ab xml:id="c040R06" type="column" n="R06"><hi rend="small">ノ子ニ｜テ候</hi>　葵子<hi rend="small">三兩</hi><hi rend="small">是ハ日本ニテハカラアフヒト申物ノ｜ミニテ候ヨクニノヘタルヲツカフベシ</hi>川芎<hi rend="small">少</hi>甘草<hi rend="small">少</hi>如<hi rend="small">レ</hi>此合テ</ab>
+<ab xml:id="c040R07" type="column" n="R07">スコシヅヽサイサイ用候。猶<hi rend="small">ナヲ</hi>可<hi rend="small">レ</hi>然候三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸ヲモサイサイ用候</ab>
+<ab xml:id="c040L01" type="column" n="L01">テ可<hi rend="small">レ</hi>然候カヤウニ用テモオリ候ハズハ。シゲクハム用<hi rend="small">ヨウ</hi>ニテ候。其<hi rend="small">ソノ</hi>身<hi rend="small">ミ</hi>血<hi rend="small">ケ</hi></ab>
+<ab xml:id="c040L02" type="column" n="L02">コヽロナトナクケンゴニ候ヘバオソクオリテモクルシカラス候。カヤウナ</ab>
+<ab xml:id="c040L03" type="column" n="L03">ルニハ食事<hi rend="small">シヨクジ</hi>ヲ少ヅヽスヽメ三黃丸ヲサイサイ用其<hi rend="small">ソノ</hi>上<hi rend="small">ウヘ</hi>ニ裏<hi rend="small">リ</hi>モ能<hi rend="small">ヨク</hi>通<hi rend="small">ツウ</hi></ab>
+<ab xml:id="c040L04" type="column" n="L04">シ候ハヾ。ヒシセシ又<hi rend="small">マタ</hi>センヤクヲ少<hi rend="small">スコシ</hi>ヅヽ用可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。後<hi rend="small">ノチ</hi>ノ物<hi rend="small">モノ</hi>オリ腹<hi rend="small">ハラ</hi>ソコ<hi rend="small">底</hi>ナト</ab>
+<ab xml:id="c040L05" type="column" n="L05">ノイタミマタシツ<hi rend="small">濕</hi>ハラナトヽ申ヤウニイタムニハ。ヒキウ圓<hi rend="small">ヱン</hi>ヲ三黃丸</ab>
+<ab xml:id="c040L06" type="column" n="L06">ニマゼ用候ヘバ。リ<hi rend="small">大便</hi>モクタリアク<hi rend="small">惡</hi>血<hi rend="small">チ</hi>モクダリテヤガテヨク候ソウ別<hi rend="small">ベツ</hi></ab>
+<ab xml:id="c040L07" type="column" n="L07">サン後<hi rend="small">ゴ</hi>ニヒキウ圓<hi rend="small">ヱン</hi>ヲハヤク用候ヘバ何<hi rend="small">ナニ</hi>煩<hi rend="small">ワヅラヒ</hi>モ有<hi rend="small">アル</hi>マシク候。シンセン<hi rend="small">神仙</hi>ハ</ab>
+<pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/40"/>
+<ab xml:id="c041R01" type="column" n="R01">サン後<hi rend="small">ゴ</hi>ニ無<hi rend="small">ム</hi>上<hi rend="small">ジヤウ</hi>ノ藥ニ候ヘドモ子ツシ候ハヤク用候ヘバ相<hi rend="small">サウ</hi>當<hi rend="small">タウ</hi>イタ</ab>
+<ab xml:id="c041R02" type="column" n="R02">サズ先<hi rend="small">マヅ〱</hi>々三<hi rend="small">サン</hi>備<hi rend="small">ヒ</hi>ノヤウ生<hi rend="small">ジヤウ</hi>ヲイタシテ後<hi rend="small">ノチ</hi>用候ヘバ。シダイニキ<hi rend="small">奇</hi>ドク<hi rend="small">特</hi>アラ</ab>
+<ab xml:id="c041R03" type="column" n="R03">ハレ候又後<hi rend="small">ノチ</hi>ノモノトヾコホリ候テチヲユダンナクアゲ候ハヾホド<hi rend="small">程</hi>アル</ab>
+<ab xml:id="c041R04" type="column" n="R04">マジク候。夫<hi rend="small">ソレ</hi>ハ藥モ入<hi rend="small">イル</hi>マシク候。カヤウニ候ニハ氣<hi rend="small">キ</hi>藥<hi rend="small">ヤク</hi>三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸バカリ</ab>
+<ab xml:id="c041R05" type="column" n="R05">用可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候腰<hi rend="small">コシ</hi>氣<hi rend="small">ケ</hi>ノ有<hi rend="small">アル</hi>時<hi rend="small">トキ</hi>ノ脈<hi rend="small">ミヤク</hi>ハイトフトク<hi rend="small">太</hi>ヤハラカニ成<hi rend="small">ナリ</hi>候。ド<hi rend="small">數</hi>シユノ</ab>
+<ab xml:id="c041R06" type="column" n="R06">有モクルシカラズ候。又<hi rend="small">マタ</hi>ドシユナキモ不<hi rend="small">ズレ</hi>苦<hi rend="small">クルシ</hi>ウミ<hi rend="small">産</hi>候テ後<hi rend="small">ノチ</hi>ハ。脈<hi rend="small">ミヤク</hi>ヤハラ</ab>
+<ab xml:id="c041R07" type="column" n="R07">カニ力ヒナキヤウナルガ能<hi rend="small">ヨク</hi>候。ドシユノ有<hi rend="small">アル</hi>モアリフシン<hi rend="small">不審</hi>ニハ候ヘドモ</ab>
+<ab xml:id="c041L01" type="column" n="L01">力候ハヌハ不<hi rend="small">ズレ</hi>苦<hi rend="small">クルシカラ</hi>候サンゴニカツヨクテドシユ有ハタイセツナリ。力<hi rend="small">チカラ</hi></ab>
+<ab xml:id="c041L02" type="column" n="L02">ハ候ハヌトモドシユノカギリナク候モ大<hi rend="small">タイ</hi>セツニ候ナリ。トカクビキウ</ab>
+<ab xml:id="c041L03" type="column" n="L03">圓<hi rend="small">ヱン</hi>ヲハヤク用候ハヾドシユモ落<hi rend="small">オチチカラ</hi>力モオノヅカラ申ベシ。産<hi rend="small">ウミ</hi>血<hi rend="small">チ</hi>一向クダリ</ab>
+<ab xml:id="c041L04" type="column" n="L04">候ハヌニハドシユノ有モ苦<hi rend="small">クルシ</hi>カラズ候。イヨイヨ備<hi rend="small">ビ</hi>急<hi rend="small">キウ</hi>圓可<hi rend="small">レ</hi>然候備<hi rend="small">ビ</hi></ab>
+<ab xml:id="c041L05" type="column" n="L05">急<hi rend="small">キウ</hi>圓<hi rend="small">ヱン</hi>ヲ用候ヘバ。血<hi rend="small">チ</hi>モクダリリ<hi rend="small">大便</hi>モクダリ候タトヘ血<hi rend="small">チ</hi>ハクダラズトモ用候テ。</ab>
+<ab xml:id="c041L06" type="column" n="L06">リ<hi rend="small">大便</hi>クダリテケツ子ツ<hi rend="small">血熱</hi>モサメテ煩<hi rend="small">ワツラヒ</hi>有<hi rend="small">アル</hi>マジク候サンゴニハヤク魚ヲ用</ab>
+<ab xml:id="c041L07" type="column" n="L07">候ヘバ何<hi rend="small">ナニ</hi>ヨリアシク候。其<hi rend="small">ソレ</hi>故<hi rend="small">ユヘ</hi>ニチモクダリカ子食事<hi rend="small">シヨクジ</hi>モスヽマズカ<hi rend="small">頭</hi></ab>
+<pb n="042" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/41"/>
+<ab xml:id="c042R01" type="column" n="R01">ウベオモク血<hi rend="small">チ</hi>コヽロナド出來申。コトサラノシアハビナマウヲアシ</ab>
+<ab xml:id="c042R02" type="column" n="R02">ク候。トリ<hi rend="small">鳥</hi>ノタグヒハ三十五日ノ内<hi rend="small">ウチ</hi>ハケンゴニ有トモ用井候ヘバタウ</ab>
+<ab xml:id="c042R03" type="column" n="R03">ザ煩<hi rend="small">ワヅラヒ</hi>候ハストモ後<hi rend="small">ノチ</hi>煩<hi rend="small">ワヅラヒ</hi>出<hi rend="small">デ</hi>來申ベク候</ab>
+<ab xml:id="c042R04" type="column" n="R04">○サン前<hi rend="small">ゼン</hi>ノ好<hi rend="small">コウ</hi>物<hi rend="small">ブツ</hi>　アハ。　アヅキ。　フキ。　菜<hi rend="small">ナ</hi>。　ウコキ。　梅干。　チヤ。</ab>
+<ab xml:id="c042R05" type="column" n="R05">クズ<hi rend="small">水<hi rend="small">ミヅ</hi>｜ユ</hi>。　大コン。　ユフガホ。　カウノ物<hi rend="small">モノ</hi>。　クキヅケ。　ス。　ユズ。　ナス。</ab>
+<ab xml:id="c042R06" type="column" n="R06">サヽゲ。　タデ。　リンゴ。　モヽ。　シトミ。　ウリ。　トウフ。　カチクリ。</ab>
+<ab xml:id="c042R07" type="column" n="R07">ナマクリ。　ノリ。　オゴ。　コフ。　ミカン。　カウジ。　ユカウ。　アリノミ。</ab>
+<ab xml:id="c042L01" type="column" n="L01">キリ麦<hi rend="small">ムキ</hi>。　ミル。　トサカ。　コ子リ。　木<hi rend="small">キ</hi>サハシ。　サハシカキ。　カヤノミ。<hi rend="small">子ツ｜シ候</hi></ab>
+<ab xml:id="c042L02" type="column" n="L02"><hi rend="small">ハヾ｜ム用</hi>　クシカキ。　アチノヒ魚<hi rend="small">ウヲ</hi>。　コチノヒ魚<hi rend="small">ウヲ</hi>。　コヒ。<hi rend="small">但ナツ半｜ハ無用</hi>　フナ。<hi rend="small">ヨクヤ｜キテ</hi></ab>
+<ab xml:id="c042L03" type="column" n="L03">サイ。　サケ。　タヒ。　貝附。　カツヲブシ。　スルメ。　タコ。　イワシ。</ab>
+<ab xml:id="c042L04" type="column" n="L04">アユ。　ヒラメ。　ノシ。　アハビ。<hi rend="small">ヨコリサメ｜候ヘム用</hi></ab>
+<ab xml:id="c042L05" type="column" n="L05">○サンゴノカウ<hi rend="small">好</hi>物<hi rend="small">ツ</hi>。　カユ。　梅ボシ。　カウノ物<hi rend="small">モノ</hi>。　チヤ。　大コン。　ホ</ab>
+<ab xml:id="c042L06" type="column" n="L06">シナ。　ユズ。　クス。<hi rend="small">水｜ユ</hi>　サヽゲ。　タデ。　ウリ。　リンコ。　ス。　キリ麦<hi rend="small">ムキ</hi>。</ab>
+<ab xml:id="c042L07" type="column" n="L07">アンズ。　ノリ。　オゴ。　コフ。　スルメ。　カツヲブシ。　コチノヒ魚<hi rend="small">ウヲ</hi>。　ア</ab>
+<pb n="043" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/42"/>
+<ab xml:id="c043R01" type="column" n="R01">ヂノヒ魚<hi rend="small">ウヲ</hi>。　シホ引<hi rend="small">ヒキ</hi>。　如<hi rend="small">レ</hi>此<hi rend="small">コトクカク</hi>魚<hi rend="small">ウヲ</hi>ヲバ先<hi rend="small">マヅ〱</hi>々少<hi rend="small">スコシ</hi>ヅヽ用サセラレ。其<hi rend="small">ソノ</hi>後<hi rend="small">ノチ</hi>日<hi rend="small">ヒ</hi></ab>
+<ab xml:id="c043R02" type="column" n="R02">カズヘテ煩<hi rend="small">ワヅラヒ</hi>モナク子ツキモサメ候ハヾ。タヒ。貝附。サイ。フナ。其<hi rend="small">ソノ</hi>外<hi rend="small">ホカ</hi></ab>
+<ab xml:id="c043R03" type="column" n="R03">ヲモ少<hi rend="small">スコシ</hi>ヅヽ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。トリルイ三十日ノ中<hi rend="small">ウチ</hi>ハ何<hi rend="small">ナニ</hi>ニテモ御<hi rend="small">ゴ</hi>無<hi rend="small">ム</hi>用<hi rend="small">ヨウ</hi>。三十日</ab>
+<ab xml:id="c043R04" type="column" n="R04">後<hi rend="small">ノチ</hi>オコリサメムクミヤキケナト候ハヽ不<hi rend="small">ズレ</hi>可<hi rend="small">ベカラレ</hi>用<hi rend="small">モチユ</hi>候。サンゴニハアリノミ</ab>
+<ab xml:id="c043R05" type="column" n="R05">不<hi rend="small">ズレ</hi>可<hi rend="small">ベカラレ</hi>用<hi rend="small">モチユ</hi>候</ab>
+<ab xml:id="c043R06" type="column" n="R06">○唐<hi rend="small">カラ</hi>瘡<hi rend="small">ヤウ</hi>ノ事<hi rend="small">コト</hi>。オコリサメニハヤクビキウ圓<hi rend="small">ヱン</hi>ヲ用候ハヾツノル事モ有<hi rend="small">アル</hi></ab>
+<ab xml:id="c043R07" type="column" n="R07">マシク候。唐瘡ノ餘<hi rend="small">ヨ</hi>氣<hi rend="small">キ</hi>ニテ頭<hi rend="small">ヅ</hi>風<hi rend="small">フウ</hi>ワヅラヒ候ハヾ。ビキウ圓<hi rend="small">ヱン</hi>ニ相<hi rend="small">サウ</hi>當</ab>
+<ab xml:id="c043L01" type="column" n="L01">候ヘドモ。熱氣<hi rend="small">子ツキ</hi>ツモル人ハクソヨキノ頭風<hi rend="small">ヅフウ</hi>ニモビキウ圓<hi rend="small">ヱン</hi>サウタウイタ</ab>
+<ab xml:id="c043L02" type="column" n="L02">シ候。ビキウ圓サウタウナキニハシロ<hi rend="small">輕粉</hi>物<hi rend="small">モノ</hi>藥。何ニモマシ申ベク候</ab>
+<ab xml:id="c043L03" type="column" n="L03">頭風<hi rend="small">ヅフウ</hi>ノ藥。　通關散　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">三兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">コン</hi><hi rend="small">二兩</hi>　枳實<hi rend="small">三分</hi>　大<hi rend="small">タイ</hi>黃<hi rend="small">ワウ</hi></ab>
+<ab xml:id="c043L04" type="column" n="L04"><hi rend="small">三兩</hi>　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi><hi rend="small">二分</hi>　石膏<hi rend="small">二分</hi>　ハンカ<hi rend="small">半夏</hi><hi rend="small">二分</hi>　門冬<hi rend="small">三分</hi>　竹茹<hi rend="small">二分</hi>　甘草<hi rend="small">少</hi></ab>
+<ab xml:id="c043L05" type="column" n="L05">右此クスリノ間ニハ三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸ビキウ圓<hi rend="small">ヱン</hi>ヲサイサイシカルベク候</ab>
+<ab xml:id="c043L06" type="column" n="L06">○頭<hi rend="small">カシラ</hi>ツヨクイタミマユ<hi rend="small">眉</hi>ノ間ツヨクイタムニハ。ヒハツ<hi rend="small">草撥</hi>ヲコニシテ<hi rend="small">粉</hi>ハナ<hi rend="small">鼻</hi>ヘ</ab>
+<ab xml:id="c043L07" type="column" n="L07">カウ<hi rend="small">紙捻</hi>ヨリニテツケテマユルヨキナリ。左<hi rend="small">サ</hi>様<hi rend="small">ヤウ</hi>候ヘバサイサイハナオシ</ab>
+<pb n="044" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/43"/>
+<ab xml:id="c044R01" type="column" n="R01">ミ候ヘバイタミヤムナリ。マタ大コンノシルヲハナ<hi rend="small">鼻</hi>ヘ入<hi rend="small">イル</hi>ルモ能<hi rend="small">ヨク</hi>候何<hi rend="small">イヅレ</hi>モ</ab>
+<ab xml:id="c044R02" type="column" n="R02">ハナヲヒルクスリアマタ有<hi rend="small">アリ</hi>。タヾハナヲサイサイシニ候ヘバハナモ</ab>
+<ab xml:id="c044R03" type="column" n="R03">出<hi rend="small">イヅ</hi>ル泪<hi rend="small">ナミタ</hi>モ出カシラヒタヒノ子ツサメ候イタミモヤムナリ又<hi rend="small">マタ</hi>ハナヂ<hi rend="small">鼻血</hi></ab>
+<ab xml:id="c044R04" type="column" n="R04">ヲ取モヨキナリ。ツ子ノ頭ホトホリ上熱ノ人ハ頭<hi rend="small">カシラ</hi>ヨリチヲトリ候</ab>
+<ab xml:id="c044R05" type="column" n="R05">ヨク候。カシラノヒヘテツフウ<hi rend="small">頭風</hi>オコリ候ニハ灸<hi rend="small">キウ</hi>所<hi rend="small">シヨ</hi>可<hi rend="small">レ</hi>然候。オヘシテイタ</ab>
+<ab xml:id="c044R06" type="column" n="R06">ミ候所又ハ百<hi rend="small">ヒヤク</hi>エ<hi rend="small">百會</hi>ナド可<hi rend="small">レ</hi>然候。ヅフウ<hi rend="small">頭風</hi>ノ脈ハ上部<hi rend="small">ウハベ</hi>ニウキ少<hi rend="small">スコシ</hi>ノチカラ</ab>
+<ab xml:id="c044R07" type="column" n="R07">有<hi rend="small">アル</hi>ナリドシユノ有ヲバ猶<hi rend="small">ナヲ〱</hi>々ハヤクビ急<hi rend="small">キウ</hi>圓<hi rend="small">ヱン</hi>ニテサマシ尤ニ候頭風<hi rend="small">ヅフウ</hi>ノ</ab>
+<ab xml:id="c044L01" type="column" n="L01">クスリ。上清丸<hi rend="small">ツ子〱ヨキ｜クスリ</hi>　黃芩<hi rend="small">三兩</hi>　黃<hi rend="small">ワウ</hi>連<hi rend="small">レン</hi><hi rend="small">三兩</hi>　石膏<hi rend="small">一兩</hi>　大黃<hi rend="small">三兩</hi></ab>
+<ab xml:id="c044L02" type="column" n="L02">芒<hi rend="small">バウ</hi>消<hi rend="small">セウ</hi><hi rend="small">一兩</hi>　ハオシロイ<hi rend="small">少</hi>　是<hi rend="small">コレ</hi>ハ唐<hi rend="small">タウ</hi>瘡<hi rend="small">サウ</hi>ノ餘氣ニテツフウヲ煩候者ニ</ab>
+<ab xml:id="c044L03" type="column" n="L03">モ無上ノクスリタヾノヅフウニハ申ニ及バズ候也</ab>
+<ab xml:id="c044L04" type="column" n="L04">○ヅフウノカウ物。　カラシ。　フキ。　チヤ。　大コン。　菜<hi rend="small">ナ</hi>。　梅ボシ。</ab>
+<ab xml:id="c044L05" type="column" n="L05">カウノ物<hi rend="small">モノ</hi>。　アハ。　アツキ。　竹ノ子。　タデ。　ス。　ユス。　ノリ。　オコ。</ab>
+<ab xml:id="c044L06" type="column" n="L06">コフ。　ヒシキ。　三ル。　トサカ。　ウリ。　ツノマタ。　アシホツ。　クズ</ab>
+<ab xml:id="c044L07" type="column" n="L07"><hi rend="small">水<hi rend="small">ミヅ</hi>｜ユ</hi>。　ウコキ。　茄。　トウクハ。　リンゴ。　アリノミ。　ミカン。　カウジ。</ab>
+<pb n="045" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/44"/>
+<ab xml:id="c045R01" type="column" n="R01">ユカウ。　コ子リ。　木<hi rend="small">キ</hi>サハシ。　アンズ。　ナマワカメ。　トウフ。　シヤクロ。</ab>
+<ab xml:id="c045R02" type="column" n="R02">キリムキ。　メシス。<hi rend="small">イカニモ｜ヒヤシ</hi>　コチ。　サイ。　フナ。　貝附。　カツヲフシ。</ab>
+<ab xml:id="c045R03" type="column" n="R03">スヽキ。　アヂノヒ魚。　ナマタヒ。　スルメ。　サケ<hi rend="small">シホツケ｜ヨシ</hi>　エビ。　ナマコ。</ab>
+<ab xml:id="c045R04" type="column" n="R04">タコ<hi rend="small">ナマナ｜ルヲ</hi>　ハマグリ。　以上トリルイハ。ツフウオコリ申内ハム<hi rend="small">無</hi>用ニテ候</ab>
+<ab xml:id="c045R05" type="column" n="R05">ヨク成候ハヾノヽチ。薪カシ。ウツラ。ヒハリナドハ少<hi rend="small">スコシ</hi>ヅヽ不<hi rend="small">レ</hi>苦候</ab>
+<ab xml:id="c045R06" type="label" n="R06">上卷之終</ab>
+<ab xml:id="c045L01" type="byline" n="L01">三<unclear>好</unclear>殿</ab>
+<ab xml:id="c045L02" type="byline" n="L02">天文十八年己酉十一月吉日　昌純</ab>
+<ab xml:id="c045L03" type="byline" n="L03"><unclear>茂呂</unclear>殿</ab>
+<ab xml:id="c045L04" type="byline" n="L04"><unclear>道</unclear><gap reason="illegible"/></ab>
+<pb n="046" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/45"/>
+<ab xml:id="c046L01" type="label" n="L01">下卷之始</ab>
+<ab xml:id="c046L02" type="column" n="L02">○チウブ<hi rend="small">中風</hi>ノ事。チウブトイフハヒツキヤウ熱氣<hi rend="small">子ツキ</hi>ヨリオコリ申ナリ。然<hi rend="small">シカル</hi></ab>
+<ab xml:id="c046L03" type="column" n="L03">間。シハス<hi rend="small">十二月</hi>ノ時分春夏指出<hi rend="small">サシイヅル</hi>ナリ。シモツキ<hi rend="small">霜月</hi>ヨリヤウキ<hi rend="small">陽氣</hi>生<hi rend="small">シヤウ</hi>スルユヘニヨリ是<hi rend="small">コレ</hi></ab>
+<ab xml:id="c046L04" type="column" n="L04">ニテ熱氣ヨリオコリタル事ト心得可<hi rend="small">レ</hi>有ナリ。十人ニ八九人ハ春夏</ab>
+<ab xml:id="c046L05" type="column" n="L05">中風<hi rend="small">チウフウ</hi>イタスナリ。冬<hi rend="small">フユ</hi>中風イタス者ハマレナル事<hi rend="small">コト</hi>ニ候ベク候前々ノ</ab>
+<ab xml:id="c046L06" type="column" n="L06">療治ニハ。先<hi rend="small">マヅ〱</hi>々フウヤクヲ久シク用サセ廿日三十日ノチ三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸ヲ</ab>
+<ab xml:id="c046L07" type="column" n="L07">バ用サセ申候ツル然間中風ノスミヤカニ治<hi rend="small">ヂ</hi>シタル事候ハズ只今</ab>
+<pb n="047" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/46"/>
+<ab xml:id="c047R01" type="column" n="R01">ヨク日ヨリサマスヤウ生肝要ニ候。中風イタシ候ヘバ必々リ<hi rend="small">大便</hi>ツカ</ab>
+<ab xml:id="c047R02" type="column" n="R02">エ候クダリ候者ハマレニモ有<hi rend="small">アル</hi>マジク候。ハヤハヤ三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸ヲ其<hi rend="small">ソノ</hi>日ヨリ</ab>
+<ab xml:id="c047R03" type="column" n="R03">モ用サセベシ。中<hi rend="small">チウ</hi>風<hi rend="small">フ</hi>ハニハカニイタスモノニテ候。中風イタシ候ハントテ</ab>
+<ab xml:id="c047R04" type="column" n="R04">ハカナラズ食事<hi rend="small">シヨクジ</hi>スヽミ候。夜<hi rend="small">ヨル</hi>トモニ食シテモヒダルガル事ヤマズ但<hi rend="small">タヾシ</hi></ab>
+<ab xml:id="c047R05" type="column" n="R05">唐<hi rend="small">タウ</hi>瘡<hi rend="small">サウ</hi>ヨリチウブイタスモノニハ夫<hi rend="small">ソレ</hi>ホドノ食事<hi rend="small">シヨクジ</hi>ノスヽムハマレニテ候。俄</ab>
+<ab xml:id="c047R06" type="column" n="R06">ニ無性ニ成モノヲモオホエズ氣<hi rend="small">キ</hi>ヲウシナヒ候モ何レニモ先<hi rend="small">マヅ〱</hi>々清<hi rend="small">セイ</hi>心<hi rend="small">シン</hi></ab>
+<ab xml:id="c047R07" type="column" n="R07">圓<hi rend="small">ヱン</hi>ソカウ<hi rend="small">蘇合香</hi>圓<hi rend="small">ヱン</hi>ナドスコシヅヽクチ<hi rend="small">口</hi>ニ入水ニテクチヲウルホシ候ハヾ。クス</ab>
+<ab xml:id="c047L01" type="column" n="L01">リスコシヅヽモノドヘ可<hi rend="small">ベクレ</hi>入<hi rend="small">イル</hi>候。タトヘ中風<hi rend="small">チウブ</hi>ノヤウニ候トモ片<hi rend="small">カタ</hi>身<hi rend="small">ミ</hi>ナヘスソ</ab>
+<ab xml:id="c047L02" type="column" n="L02">マズハ中<hi rend="small">チウ</hi>風<hi rend="small">ブ</hi>ニテハ有マジク候。夫ヲバ中<hi rend="small">チウ</hi>氣<hi rend="small">キ</hi>ト申ナリ。ヤウダイニヨリ</ab>
+<ab xml:id="c047L03" type="column" n="L03">中風<hi rend="small">チウブ</hi>ノヤウ生<hi rend="small">ジヤウ</hi>可<hi rend="small">レ</hi>然候。中風<hi rend="small">チウブ</hi>ノサイシヨニ用ベキ藥<hi rend="small">クスリ</hi>。　驅風湯。</ab>
+<ab xml:id="c047L04" type="column" n="L04">柴<hi rend="small">サイ</hi>胡<hi rend="small">三兩</hi>　ハンカ<hi rend="small">半夏</hi><hi rend="small">二分</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">二兩</hi>　葛根<hi rend="small">カツコン</hi><hi rend="small">一兩</hi>　竹茹<hi rend="small">二分</hi>　枳實<hi rend="small">一兩</hi></ab>
+<ab xml:id="c047L05" type="column" n="L05">甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi><hi rend="small">少</hi>。　如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>調合<hi rend="small">テウカウ</hi>シテサイサイ用其<hi rend="small">ソノ</hi>間ニハ三ワウ丸ヲサイサイ</ab>
+<ab xml:id="c047L06" type="column" n="L06">用。リ<hi rend="small">大便</hi>モ通<hi rend="small">ツウ</hi>シ候ヤウニヤウ生<hi rend="small">ジヤウ</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候二三日モ此<hi rend="small">コノ</hi>センヤクヲ用是ニテ</ab>
+<ab xml:id="c047L07" type="column" n="L07">モ熱<hi rend="small">子ツ</hi>シ候ハヾ。大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi>ヲ二兩モ三兩モクハヘ用サセシキリニサマスベシ。其<hi rend="small">ソノ</hi></ab>
+<pb n="048" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/47"/>
+<ab xml:id="c048R01" type="column" n="R01">上<hi rend="small">ウヘ</hi>モ熱<hi rend="small">子ツ</hi>シリモ通ジカ子候ハヾビキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候コトサラ唐瘡ヨリ</ab>
+<ab xml:id="c048R02" type="column" n="R02">オコリタル中風<hi rend="small">チウブ</hi>ニナホナホビキウ圓<hi rend="small">ヱン</hi>肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニ候。シタ<hi rend="small">舌</hi>不<hi rend="small">フ</hi>自<hi rend="small">ジ</hi>由<hi rend="small">ユウ</hi>ニテモノ</ab>
+<ab xml:id="c048R03" type="column" n="R03">イフ事<hi rend="small">コト</hi>カナハザルニイヨ〱ビキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候。上<hi rend="small">シヤウ</hi>實<hi rend="small">ジツ</hi>ニ　テ舌<hi rend="small">シタ</hi>モ不<hi rend="small">フ</hi>自<hi rend="small">ジ</hi></ab>
+<ab xml:id="c048R04" type="column" n="R04">由<hi rend="small">ユウ</hi>ニナリ申候。是モイシヨ<hi rend="small">醫書</hi>ノゴトクヤウ生<hi rend="small">シヤウ</hi>ヲイタシ候ヘハナホナホ舌<hi rend="small">シタ</hi></ab>
+<ab xml:id="c048R05" type="column" n="R05">不<hi rend="small">フ</hi>自<hi rend="small">ジ</hi>由<hi rend="small">ユウ</hi>ニ成可<hi rend="small">レ</hi>申候。　加減祛風湯。　是ハ中風<hi rend="small">チウブ</hi>ノ身シヒレホ子</ab>
+<ab xml:id="c048R06" type="column" n="R06">痛<hi rend="small">イタミ</hi>頭<hi rend="small">カシラ</hi>打<hi rend="small">ウチ</hi>オコリサメ熱<hi rend="small">子ツ</hi>シ候ニ用候テ能<hi rend="small">ヨク</hi>候。　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">三兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">三兩</hi></ab>
+<ab xml:id="c048R07" type="column" n="R07">枳實<hi rend="small">二兩</hi>　ハンカ<hi rend="small">半夏</hi><hi rend="small">二分</hi>　大黃<hi rend="small">二兩</hi>　石<hi rend="small">セキ</hi>膏<hi rend="small">カウ</hi><hi rend="small">三分</hi>　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi><hi rend="small">二分</hi>　滑石<hi rend="small">三分</hi></ab>
+<ab xml:id="c048L01" type="column" n="L01">甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi><hi rend="small">少</hi>。　口<hi rend="small">クチ</hi>ノ中<hi rend="small">ウチ</hi>ハツキ<hi rend="small">乾燥</hi>アツクリ<hi rend="small">大便</hi>モ下カ子ツヨク熱<hi rend="small">子ツ</hi>スルニハ芒消<hi rend="small">バウセウ</hi>ヲ一</ab>
+<ab xml:id="c048L02" type="column" n="L02">兩クハヘヨク候。三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸ヲバフダン用サセラレ五日十日バカリヅヽ間</ab>
+<ab xml:id="c048L03" type="column" n="L03">ヲオキビキウ圓可<hi rend="small">レ</hi>然候。カヤウニ打<hi rend="small">ウチ</hi>ツヾキヤウ<hi rend="small">養</hi>生<hi rend="small">ジヤウ</hi>イタシ驗<hi rend="small">ゲン</hi>氣<hi rend="small">キ</hi>ヲ</ab>
+<ab xml:id="c048L04" type="column" n="L04">得<hi rend="small">エ</hi>候テ。後<hi rend="small">ノチ</hi>スコシ骨<hi rend="small">ホ子</hi>ナド痛<hi rend="small">イタミ</hi>候ハヾスコシヅヽ灸<hi rend="small">キウ</hi>所<hi rend="small">シヨ</hi>尤<hi rend="small">モツトモ</hi>ニ候ベク候</ab>
+<ab xml:id="c048L05" type="column" n="L05">七<hi rend="small">シチ</hi>十一ハカリヅヽ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。ツボハ不<hi rend="small">レ</hi>入候オシテツウジ<hi rend="small">阿是セ也</hi>候所ラス</ab>
+<ab xml:id="c048L06" type="column" n="L06">コシヅヽ灸<hi rend="small">キウ</hi>治<hi rend="small">ヂ</hi>ヨキナリ。シハウ<hi rend="small">至宝丹</hi>丹<hi rend="small">タン</hi>又<hi rend="small">マタ</hi>セイシン<hi rend="small">清心圓</hi>圓<hi rend="small">ヱン</hi>ハ中風<hi rend="small">チウブ</hi>ノクスリニ候ヘ</ab>
+<ab xml:id="c048L07" type="column" n="L07">ドモサイサイ用候ヘバアシク候。モシヒサシキ中風<hi rend="small">チウブ</hi>ニテ子ツモカイ</ab>
+<pb n="049" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/48"/>
+<ab xml:id="c049R01" type="column" n="R01">ナク。リ<hi rend="small">大便</hi>モクダリヤスキニハ用候テ可<hi rend="small">レ</hi>然候。シハウタン<hi rend="small">至宝丹</hi>ハセイシンヱン<hi rend="small">清心圓</hi></ab>
+<ab xml:id="c049R02" type="column" n="R02">ヨリハ子ツスマジク候。ムカシノ中風<hi rend="small">チウブ</hi>ニハクスリヲ用候テ。後<hi rend="small">ノチ</hi>湯<hi rend="small">タウ</hi>治<hi rend="small">ヂ</hi></ab>
+<ab xml:id="c049R03" type="column" n="R03">イタシ候ヘバ能<hi rend="small">ヨク</hi>候ツル。近<hi rend="small">キン</hi>年<hi rend="small">子ン</hi>ノ中風<hi rend="small">チウブ</hi>ハ唐<hi rend="small">タウ</hi>瘡<hi rend="small">サウ</hi>ヨリオコリ候ホド</ab>
+<ab xml:id="c049R04" type="column" n="R04">ニ。湯<hi rend="small">タウ</hi>治<hi rend="small">ヂ</hi>ハ相<hi rend="small">サウ</hi>當<hi rend="small">タウ</hi>ナク候。スコシナド能<hi rend="small">ヨキ</hi>事<hi rend="small">コト</hi>モ候。唐<hi rend="small">タウ</hi>瘡<hi rend="small">サウ</hi>ニ候上ウサイ</ab>
+<ab xml:id="c049R05" type="column" n="R05">サイ湯治<hi rend="small">タウジ</hi>イタシ候ハヾ必<hi rend="small">カナラズ</hi>色<hi rend="small">イロ〱</hi>々ノ煩<hi rend="small">ワヅラヒ</hi>出來可<hi rend="small">ベクレ</hi>申候。シホ原<hi rend="small">ハラ</hi>ノ湯<hi rend="small">タウ</hi>治<hi rend="small">ヂ</hi></ab>
+<ab xml:id="c049R06" type="column" n="R06">ナドハイヨイヨアシク候ナス<hi rend="small">那須</hi>イカハナドヘ一七日バカリソト入<hi rend="small">イリ</hi>候ハヽ。</ab>
+<ab xml:id="c049R07" type="column" n="R07">可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候相<hi rend="small">サウ</hi>當<hi rend="small">タウ</hi>ニ候トテ日<hi rend="small">ヒ</hi>カズヲ入候ハヾ相當ノヤウニテカヘリタル後<hi rend="small">ノチ</hi></ab>
+<ab xml:id="c049L01" type="column" n="L01">煩<hi rend="small">ワヅラヒ</hi>可<hi rend="small">ベクレ</hi>申候。此コヽロエ肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニテ候。</ab>
+<ab xml:id="c049L02" type="column" n="L02">○唐<hi rend="small">タウ</hi>瘡<hi rend="small">サウ</hi>ヨリ出<hi rend="small">イデ</hi>タル中風<hi rend="small">チウブ</hi>ニハ可<hi rend="small">ベキレ</hi>用<hi rend="small">モチユ</hi>　丸藥。　大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi><hi rend="small">三兩</hi>　芒<hi rend="small">バウ</hi>消<hi rend="small">セウ</hi><hi rend="small">一兩</hi></ab>
+<ab xml:id="c049L03" type="column" n="L03">黃<hi rend="small">ワウ</hi>連<hi rend="small">レン</hi><hi rend="small">二兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">三兩</hi>　シロキ物<hi rend="small">モノ</hi><hi rend="small">一サウ</hi>。　此<hi rend="small">コノ</hi>クスリ何ニモマシ可<hi rend="small">ベクレ</hi>申候。</ab>
+<ab xml:id="c049L04" type="column" n="L04">五十リウヅヽアサゴトマタ子<hi rend="small">寢</hi>サマニヌルユニテモ。温<hi rend="small">ウン</hi>氣<hi rend="small">キ</hi>ノ時<hi rend="small">ジ</hi>分<hi rend="small">ブン</hi>ハ水<hi rend="small">ミヅ</hi></ab>
+<ab xml:id="c049L05" type="column" n="L05">ニテモ可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c049L06" type="column" n="L06">○熱<hi rend="small">子ツ</hi>モウスククダリヤスキ中風<hi rend="small">チウブ</hi>ニハサイシヨノ驅風湯ニ犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi>ヲ</ab>
+<ab xml:id="c049L07" type="column" n="L07">クハヘ候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。サシキライモ可然候</ab>
+<pb n="050" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/49"/>
+<ab xml:id="c050R01" type="column" n="R01">○中風<hi rend="small">チウブ</hi>ノカウ物<hi rend="small">ブツ</hi>。　クスリユ。　クスリ水。　チヤ。　梅干。　カウノモノ。</ab>
+<ab xml:id="c050R02" type="column" n="R02">アハ。　アツキ。　フキ。　ウコキ。　大<hi rend="small">ダイ</hi>コン。　ナス。　ユス。　タテ。　カ</ab>
+<ab xml:id="c050R03" type="column" n="R03">ウシ。　リンゴ。　トウグハ。　フ。　アンズ。　シトミ。　トウフ　松<hi rend="small">マツ</hi>ヅケ。</ab>
+<ab xml:id="c050R04" type="column" n="R04">オゴ。　ノリ。　ミル。　クロマメ。　ワカメ。　セリ。　竹<hi rend="small">タケ</hi>ノコ。　コ子リ。</ab>
+<ab xml:id="c050R05" type="column" n="R05">木<hi rend="small">キ</hi>サハシ　サハシカキ。　コチ。　アチ。　カツヲフシ。　スルメ。　タヒ。</ab>
+<ab xml:id="c050R06" type="column" n="R06">フナ。　サイ。　貝附。　ナマコ。　エヒ。　タコ。　サケ。　ガン。　ウヅラ。</ab>
+<ab xml:id="c050R07" type="column" n="R07">是<hi rend="small">コレ</hi>ハゲンキヲ得<hi rend="small">エ</hi>テ熱<hi rend="small">子ツ</hi>モサメ候時分<hi rend="small">ジブン</hi>ノカウ物<hi rend="small">ブツ</hi>ナリ。サイシヨ</ab>
+<ab xml:id="c050L01" type="column" n="L01">ニハ魚<hi rend="small">ウヲ</hi>ルイアシク候。トリ<hi rend="small">鳥</hi>ハ不<hi rend="small">ズレ</hi>及<hi rend="small">ヲヨバレ</hi>申<hi rend="small">ニ</hi>候。ゲンキノ上<hi rend="small">ウヘ</hi>ニモ鳥<hi rend="small">トリ</hi>ルイハシバラ</ab>
+<ab xml:id="c050L02" type="column" n="L02">クアシク候。カヘスカヘス中風<hi rend="small">チウブ</hi>ニビキウ圓<hi rend="small">ヱン</hi>カンエウニテ候</ab>
+<ab xml:id="c050L03" type="column" n="L03">○ムクミ<hi rend="small">浮腫</hi>ヤキノ事。水<hi rend="small">スイ</hi>氣<hi rend="small">キ</hi>トモ申浮<hi rend="small">フ</hi>腫<hi rend="small">シユ</hi>トモ申ニハカニムクミヤキ出來候</ab>
+<ab xml:id="c050L04" type="column" n="L04">ニハ。ナホナホヒキウ圓<hi rend="small">ヱン</hi>カンエウニ候。久<hi rend="small">ヒサ</hi>シク煩<hi rend="small">ワヅラヒ</hi>ニハムクミヤキ出キ候</ab>
+<ab xml:id="c050L05" type="column" n="L05">ニモ子ツシ候ヘバビキウ圓スコシヅヽ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。マタリ<hi rend="small">大便</hi>モクダリコヽロニハク</ab>
+<ab xml:id="c050L06" type="column" n="L06">ヤギ候ニハ小<hi rend="small">セウ</hi>便<hi rend="small">ベン</hi>ヲシゲク通<hi rend="small">ツウ</hi>ジ候クスリヲ用候ヘバ。ムクミヤキモ消<hi rend="small">セウ</hi>シ</ab>
+<ab xml:id="c050L07" type="column" n="L07">候マタ水<hi rend="small">スイ</hi>氣<hi rend="small">キ</hi>ノサイシヨニ用候クスリ。　通<hi rend="small">ツウ</hi>氣<hi rend="small">キ</hi>飲<hi rend="small">イン</hi>。　枳實<hi rend="small">三分</hi></ab>
+<pb n="051" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/50"/>
+<ab xml:id="c051R01" type="column" n="R01">ハンカ<hi rend="small">二分</hi>　滑石<hi rend="small">一兩</hi>　大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi><hi rend="small">一兩半</hi>　桔<hi rend="small">キ</hi>梗<hi rend="small">キヤウ</hi><hi rend="small">二分</hi>　門冬<hi rend="small">モンドウ</hi><hi rend="small">一兩</hi>　豬苓<hi rend="small">三分</hi></ab>
+<ab xml:id="c051R02" type="column" n="R02">柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">二兩</hi>　木通<hi rend="small">一兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">三兩</hi>　甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi><hi rend="small">少</hi>　如<hi rend="small">レ</hi>此<hi rend="small">ゴトクカク</hi>調合<hi rend="small">テウカウ</hi>シサイサイ用</ab>
+<ab xml:id="c051R03" type="column" n="R03">サセ子ツシ候ハヾ。三ワウ丸サイサイ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候其<hi rend="small">ソノ</hi>間ニハビキウ圓</ab>
+<ab xml:id="c051R04" type="column" n="R04">カンエウニ候用サセラレ候中<hi rend="small">ウチ</hi>モ此<hi rend="small">コノ</hi>センヤクヲ用サセ候ハヾ裏<hi rend="small">リ</hi>モ</ab>
+<ab xml:id="c051R05" type="column" n="R05">能<hi rend="small">ヨク</hi>ツウジ小<hi rend="small">セウ</hi>便<hi rend="small">ベン</hi>モヨクツウジ可<hi rend="small">ベクレ</hi>申候。　加<hi rend="small">カ</hi>減<hi rend="small">ゲン</hi>消<hi rend="small">セウ</hi>腫<hi rend="small">シユ</hi>湯<hi rend="small">タウ</hi>。　是ハム</ab>
+<ab xml:id="c051R06" type="column" n="R06">クミヤキツヨキ時<hi rend="small">トキ</hi>。　滑石<hi rend="small">三兩</hi>　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">二兩</hi>　豬苓<hi rend="small">一兩</hi>　ハンカ<hi rend="small">半夏</hi><hi rend="small">二分</hi></ab>
+<ab xml:id="c051R07" type="column" n="R07">桑<hi rend="small">サウ</hi>白<hi rend="small">ハク</hi>皮<hi rend="small">ヒ</hi><hi rend="small">二兩</hi>　牽<hi rend="small">ケン</hi>牛<hi rend="small">ゴ</hi>子<hi rend="small">シ</hi><hi rend="small">二兩</hi>　車前子<hi rend="small">シヤセンシ</hi><hi rend="small">一兩</hi>　連<hi rend="small">レン</hi>翹<hi rend="small">ギヤウ</hi><hi rend="small">三分</hi>　門冬<hi rend="small">モンドウ</hi><hi rend="small">一兩</hi></ab>
+<ab xml:id="c051L01" type="column" n="L01">檳<hi rend="small">ヒン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">シ</hi><hi rend="small">一兩</hi>　杏<hi rend="small">キヤウ</hi>仁<hi rend="small">ニン</hi><hi rend="small">三分</hi>　大黃<hi rend="small">リクタリ候ニハ｜スコシヅヽ使フ</hi>　枳實<hi rend="small">三分</hi>　桔梗<hi rend="small">三分</hi></ab>
+<ab xml:id="c051L02" type="column" n="L02">甘草<hi rend="small">少</hi>　如<hi rend="small">レ</hi>此<hi rend="small">コトクカク</hi>合<hi rend="small">アハセ</hi>テサイサイ用候ヘバ。大小用能<hi rend="small">ヨク</hi>通<hi rend="small">ツウ</hi>ジテムクミヤギモ</ab>
+<ab xml:id="c051L03" type="column" n="L03">消シ申ナリ。水氣ニハシハブキ出候サイシヨニハ出ヌモアリ。ムクミヤギマ</ab>
+<ab xml:id="c051L04" type="column" n="L04">シ候ヘバシハブキ出ルナリシハフキツヨク有ハムクミヤギマスナリ。是ニハ</ab>
+<ab xml:id="c051L05" type="column" n="L05">イヨイヨ備<hi rend="small">ビ</hi>急<hi rend="small">キウ</hi>圓<hi rend="small">ヱン</hi>カンエウニ候ナリ。備<hi rend="small">ヒ</hi>急<hi rend="small">キウ</hi>圓<hi rend="small">ヱン</hi>ヲサイサイ用候テモ</ab>
+<ab xml:id="c051L06" type="column" n="L06">ムクミヤキ<hi rend="small">浮腫</hi>スイヅハタイセツニ候又スコシヅヽ用候テムクミヤキ消<hi rend="small">セウ</hi>シ候ハヾ</ab>
+<ab xml:id="c051L07" type="column" n="L07">ヲバ。間ヲトホクヲキ候テ一度ニ多<hi rend="small">ヲヽ</hi>ク用候ハ消シ申ナリソレニテモ消</ab>
+<pb n="052" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/51"/>
+<ab xml:id="c052R01" type="column" n="R01">シカ子候ニハセンヤク用候時。クハツセキヲコ<hi rend="small">粉</hi>ニシテサイサイ用アハ<hi rend="small">粟</hi></ab>
+<ab xml:id="c052R02" type="column" n="R02">カユ<hi rend="small">粥</hi>。シラカユ<hi rend="small">白粥</hi>ヲウスウストシテ少ヅヽモシゲク用候ヘバ消<hi rend="small">セウ</hi>シ申ナ</ab>
+<ab xml:id="c052R03" type="column" n="R03">リ。カヤウニヤウ生<hi rend="small">ジヤウ</hi>イタシ候テアマタナホリ申ナリ。リ<hi rend="small">大便</hi>ハクダリ候テム</ab>
+<ab xml:id="c052R04" type="column" n="R04">クミヤキ消<hi rend="small">セウ</hi>シカ子候ニハ此<hi rend="small">コノ</hi>クスリ可<hi rend="small">レ</hi>然候。　加<hi rend="small">カ</hi>減<hi rend="small">ゲン</hi>實<hi rend="small">シツ</hi>脾<hi rend="small">ヒ</hi>湯<hi rend="small">タウ</hi>。　是<hi rend="small">コレ</hi>ハリ</ab>
+<ab xml:id="c052R05" type="column" n="R05">クダリ候テムクミヤクニ能<hi rend="small">ヨク</hi>候。　白茯<hi rend="small">ブク</hi>苓<hi rend="small">レウ</hi><hi rend="small">二兩</hi>　滑石<hi rend="small">クハツセキ</hi><hi rend="small">二兩</hi>　豬苓<hi rend="small">一兩</hi></ab>
+<ab xml:id="c052R06" type="column" n="R06">檳<hi rend="small">ヒン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">ジ</hi><hi rend="small">二兩</hi>　木香<hi rend="small">二分</hi>　枳實<hi rend="small">三分</hi>　半<hi rend="small">ハン</hi>夏<hi rend="small">ゲ</hi><hi rend="small">二分</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">三分</hi>　陳皮<hi rend="small">ヒ</hi></ab>
+<ab xml:id="c052R07" type="column" n="R07"><hi rend="small">二分</hi>　桔<hi rend="small">キ</hi>梗<hi rend="small">キヤウ</hi><hi rend="small">三分</hi>　桑白皮<hi rend="small">三分</hi>　甘草<hi rend="small">少</hi>　又是<hi rend="small">コレ</hi>モリ<hi rend="small">大便</hi>クダリムクミヤギ</ab>
+<ab xml:id="c052L01" type="column" n="L01">ツヨク候ニツカヒ用候。　大<hi rend="small">タイ</hi>白<hi rend="small">ハク</hi>散<hi rend="small">サン</hi>。　滑石<hi rend="small">三兩</hi>　白<hi rend="small">ビヤク</hi>茯<hi rend="small">ブク</hi>苓<hi rend="small">レウ</hi><hi rend="small">三兩</hi>　赤</ab>
+<ab xml:id="c052L02" type="column" n="L02">小豆<hi rend="small">三兩</hi><hi rend="small">是ハワセアヅキヲナマニテヨク｜マツシテフルヒ候テソヘベシ</hi>是<hi rend="small">コレ</hi>ハコナスリニイタシセンヤクニ</ab>
+<ab xml:id="c052L03" type="column" n="L03">テ用申候ヘバ小<hi rend="small">セウ</hi>用<hi rend="small">ヨウ</hi>ヨク通ジ。リ<hi rend="small">大便</hi>ハヨキコロニナリ候テムクミヤキ消<hi rend="small">セウ</hi>シ</ab>
+<ab xml:id="c052L04" type="column" n="L04">申候。何<hi rend="small">イヅレ</hi>モ無<hi rend="small">ム</hi>上<hi rend="small">シヤウ</hi>ノクスリニテ候。又リ<hi rend="small">大便</hi>モトホク候テ子ツスル時<hi rend="small">トキ</hi>ハ。ビ</ab>
+<ab xml:id="c052L05" type="column" n="L05">キウ圓<hi rend="small">ヱン</hi>スコシヅヽ用申候ヘバイヨイヨハレ氣<hi rend="small">ケ</hi>モ消<hi rend="small">セウ</hi>シ申ナリ。</ab>
+<ab xml:id="c052L06" type="column" n="L06">然間ヒキウ圓ニマシタルクスリハ有<hi rend="small">アル</hi>マシク候。サリナガラリハクダリ</ab>
+<ab xml:id="c052L07" type="column" n="L07">候テチカラモ落<hi rend="small">オチ</hi>レウケンナキニハ。此<hi rend="small">コノ</hi>クスリ可<hi rend="small">レ</hi>然候又シホノカラ</ab>
+<pb n="053" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/52"/>
+<ab xml:id="c053R01" type="column" n="R01">キ物以外<hi rend="small">モツテホカ</hi>アシク候</ab>
+<ab xml:id="c053R02" type="column" n="R02">○ムクミヤキノカ<hi rend="small">好</hi>ウ物<hi rend="small">ブツ</hi>。　アハカユ。　白カユ。　大コン。　トウクハ。　<unclear>セ</unclear>リ。</ab>
+<ab xml:id="c053R03" type="column" n="R03">ナス。　梅ホシ。　クズ水。　クズユ。　カウノ物<hi rend="small">モノ</hi>。　チヤ。　ナ。　アツキ。</ab>
+<ab xml:id="c053R04" type="column" n="R04">フキ。　タカホ<hi rend="small">ユフ</hi>。　ス。　ユス。　トウフ。　青<hi rend="small">アヲ</hi>大豆<hi rend="small">マメ</hi>。　タテ　キリムギ。</ab>
+<ab xml:id="c053R05" type="column" n="R05">アリノミ。　ミカン。　コ子リ。　木サハシ。　サハシカキ。　ノリ。　オゴ。</ab>
+<ab xml:id="c053R06" type="column" n="R06">ゴブ。　ウコキ。　シトミ。　麦<hi rend="small">ムギ</hi>飯<hi rend="small">メシ</hi>。　松タケ。　タケノコ。　カラシ。　コ</ab>
+<ab xml:id="c053R07" type="column" n="R07">チノヒ魚。　カツヲフシ。　アヂ。　スルメ。　タヒ。　フナ。　サイ。　貝附。</ab>
+<ab xml:id="c053L01" type="column" n="L01">エビ。　右<hi rend="small">ミギ</hi>鳥<hi rend="small">トリ</hi>ルイハアシク候。魚ニテモサイシヨニハ用候テアシク候</ab>
+<ab xml:id="c053L02" type="column" n="L02">熱氣モサメヤウヤクムクミヤキモ消<hi rend="small">セウ</hi>シ候ヘハ我<hi rend="small">ワレ</hi>モ不<hi rend="small">ザルレ</hi>知<hi rend="small">シラ</hi>煩<hi rend="small">ワヅラヒ</hi>出<hi rend="small">イデ</hi>申候。シ</ab>
+<ab xml:id="c053L03" type="column" n="L03">ヤリナド出<hi rend="small">イデ</hi>申候ハヾ灸<hi rend="small">キウ</hi>所<hi rend="small">シヨ</hi>モ可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c053L04" type="column" n="L04">○トンシ<hi rend="small">頓死</hi>ノ事。是<hi rend="small">コレ</hi>ハイカントモ不<hi rend="small">ズレ</hi>及<hi rend="small">ヲヨバ</hi>料<hi rend="small">レウ</hi>簡<hi rend="small">ケン</hi>候。タイガイハジセツタウ</ab>
+<ab xml:id="c053L05" type="column" n="L05">ライニ候。中風<hi rend="small">チウフ</hi>ナドニテトンシスル者<hi rend="small">モノ</hi>モアリ。ソレハ兼日<hi rend="small">ケンジツ</hi>中風<hi rend="small">チウブ</hi>ノミヤク有</ab>
+<ab xml:id="c053L06" type="column" n="L06">テツ子ヅ子上實<hi rend="small">シヤウジツ</hi>ノ人ハトンシスル事モ有<hi rend="small">アリ</hi>。ソレヲバ兼日サマスヤウ</ab>
+<ab xml:id="c053L07" type="column" n="L07">生<hi rend="small">ジヤウ</hi>ナトニハビキウ圓<hi rend="small">ヱン</hi>ナドサイサイ用候ハヾトンシイタサザル事<hi rend="small">コト</hi>モ</ab>
+<pb n="054" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/53"/>
+<ab xml:id="c054R01" type="column" n="R01">可<hi rend="small">ベクレ</hi>有<hi rend="small">アル</hi>候。タヾシジセツ到來<hi rend="small">タウライ</hi>ニテトンシイタシ候ハクスリキウ所<hi rend="small">シヨ</hi>モカナ</ab>
+<ab xml:id="c054R02" type="column" n="R02">ハズ候。不<hi rend="small">レ</hi>及マデモヤウ生<hi rend="small">ジヤウ</hi>イタスベキニハ。ハヤクオビヲクツロゲソカウ<hi rend="small">蘇合香</hi></ab>
+<ab xml:id="c054R03" type="column" n="R03">圓<hi rend="small">ヱン</hi>セイシン<hi rend="small">清心</hi>圓シハウタン<hi rend="small">至宝丹</hi>ナトヲ水ニトキテ口ヘ入<hi rend="small">イレ</hi>候ハヽウルイ可<hi rend="small">レ</hi>申候</ab>
+<ab xml:id="c054R04" type="column" n="R04">又頭<hi rend="small">カシラ</hi>ノ百<hi rend="small">ヒヤク</hi>會<hi rend="small">エ</hi>ヲ七丁<hi rend="small">壮</hi>ハカリキウ所<hi rend="small">シヨ</hi>シ又<hi rend="small">マタ</hi>乳<hi rend="small">チ</hi>二ツノ間ヲダンチウ<hi rend="small">膻中</hi>ト申</ab>
+<ab xml:id="c054R05" type="column" n="R05">ナリ。是<hi rend="small">コレ</hi>ヲモキウヂ<hi rend="small">灸治</hi>申イキタエ候テモ脈ノコリ候ハヾ。ヤウ生<hi rend="small">シヤウ</hi>候</ab>
+<ab xml:id="c054R06" type="column" n="R06">テ可<hi rend="small">ベクレ</hi>見<hi rend="small">ミ</hi>候脈<hi rend="small">ミヤク</hi>モイキモタエ候ハヾカナフマジク候。又サイカチヲコ</ab>
+<ab xml:id="c054R07" type="column" n="R07">ニシテハナ<hi rend="small">鼻</hi>ヘフキ<hi rend="small">吹</hi>入<hi rend="small">イレ</hi>候ヘバ氣<hi rend="small">キ</hi>ヲフキ出事<hi rend="small">イダスコト</hi>モ候。中風ニテモクハクラン</ab>
+<ab xml:id="c054L01" type="column" n="L01">ニテモイキノ絶<hi rend="small">タエ</hi>候ニハ先<hi rend="small">マヅ〱</hi>々此<hi rend="small">コノ</hi>ヤウ生<hi rend="small">シヤウ</hi>肝要<hi rend="small">カンエウ</hi>ニ候サイカチモ犬<hi rend="small">イヌ</hi>サ</ab>
+<ab xml:id="c054L02" type="column" n="L02">イカチハアシク候本サイカチヲ用肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニ候</ab>
+<ab xml:id="c054L03" type="column" n="L03">○上熱下冷之事カミノ子ツシ候ヲ上子ツト云。シモノヒエ候ハ下</ab>
+<ab xml:id="c054L04" type="column" n="L04">レイトイフ是<hi rend="small">コレ</hi>モタヾ子ツシ候ユヘ下<hi rend="small">ゲ</hi>部<hi rend="small">ブ</hi>モヒエ候。夫ヲハ腎ノキヨ</ab>
+<ab xml:id="c054L05" type="column" n="L05">ナドヽ心得アタヽメ候ハヽイヨイヨ下部ヒエマシ可<hi rend="small">レ</hi>申候。タヾサ</ab>
+<ab xml:id="c054L06" type="column" n="L06">マスヤウ生<hi rend="small">ジヤウ</hi>肝<hi rend="small">カン</hi>要ナリ。リ<hi rend="small">大便</hi>モ下<hi rend="small">クダ</hi>リ下<hi rend="small">ゲ</hi>部<hi rend="small">ブ</hi>ヒエ<hi rend="small">寒</hi>候ヲバサノミサマスベ</ab>
+<ab xml:id="c054L07" type="column" n="L07">カラズ。　加<hi rend="small">カ</hi>減<hi rend="small">ゲン</hi>凉<hi rend="small">レウ</hi>心<hi rend="small">シン</hi>湯<hi rend="small">タウ</hi>。　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">三兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">三兩</hi>　枳實<hi rend="small">一兩</hi>　ハン</ab>
+<pb n="055" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/54"/>
+<ab xml:id="c055R01" type="column" n="R01">カ<hi rend="small">二分</hi>　知母<hi rend="small">三分</hi>　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi><hi rend="small">二分</hi>　大黃<hi rend="small">リニヨリ｜入ルベシ</hi>　竹茹<hi rend="small">二分</hi>　甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi><hi rend="small">少</hi></ab>
+<ab xml:id="c055R02" type="column" n="R02">コノセンヤクノ間ニハ三ワウ丸サイサイ用候テ可<hi rend="small">レ</hi>然候。夫<hi rend="small">ソレ</hi>ニテモ</ab>
+<ab xml:id="c055R03" type="column" n="R03">サメカ子候ハヾヒキウ圓<hi rend="small">ヱン</hi>スコシヅヽ可<hi rend="small">レ</hi>然候。　三<hi rend="small">サン</hi>才<hi rend="small">サイ</hi>丸。　大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi><hi rend="small">三兩</hi></ab>
+<ab xml:id="c055R04" type="column" n="R04">黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">三兩</hi>　黃<hi rend="small">ワウ</hi>連<hi rend="small">レウ</hi><hi rend="small">三兩</hi>　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi><hi rend="small">一兩</hi>　門冬<hi rend="small">一兩</hi>　是<hi rend="small">コレ</hi>モサイサイ</ab>
+<ab xml:id="c055R05" type="column" n="R05">用ベシリツカエ候時ハ三黃丸可<hi rend="small">レ</hi>然候ツヨクツカエ候時<hi rend="small">トキ</hi>ハ。ヒキウ</ab>
+<ab xml:id="c055R06" type="column" n="R06">圓<hi rend="small">ヱン</hi>スコシヅヽ三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸ニクハヘ夜<hi rend="small">ヨル</hi>ナド用候ハヾ。腹中<hi rend="small">フクチウ</hi>ニハアタラズ子ツ</ab>
+<ab xml:id="c055R07" type="column" n="R07">キサメ候ハヾ上子ツ下<hi rend="small">ゲ</hi>レイモヨク可<hi rend="small">ベクレ</hi>有<hi rend="small">アル</hi>候</ab>
+<ab xml:id="c055L01" type="column" n="L01">○同カウ物<hi rend="small">ブツ</hi>。　アハ。　クズユ。　クズ水。　チヤ。　ウコキ　フキ。</ab>
+<ab xml:id="c055L02" type="column" n="L02">大コン。　梅干。　ナ　アツキ。　ナス。　タテ。　ス。　ユス。　ミカン。</ab>
+<ab xml:id="c055L03" type="column" n="L03">オコ。　ミル。　ワカメ。　コフ。　トコロ。　サヽキ。　タガホ。　カラシ。　キ</ab>
+<ab xml:id="c055L04" type="column" n="L04">リムギ。　メシス。　イモ<hi rend="small">是ハ冬｜ハカリ</hi>　コチ。　アヂ。　カツヲフシ。　スルメ。</ab>
+<ab xml:id="c055L05" type="column" n="L05">タヒ。　貝附。　サイ。　鮒<hi rend="small">フナ</hi>。　アユ。　タコ。　ホヤ。　アンカウ。</ab>
+<ab xml:id="c055L06" type="column" n="L06">此<hi rend="small">コノ</hi>外<hi rend="small">ホカ</hi>ハ禁<hi rend="small">キン</hi>物<hi rend="small">モツ</hi>タルベシ。此<hi rend="small">コノ</hi>内<hi rend="small">ウチ</hi>モアタリ又ノゾミナキ物<hi rend="small">モノ</hi>ハ無<hi rend="small">ム</hi>用<hi rend="small">ヨウ</hi>ニテ候</ab>
+<ab xml:id="c055L07" type="column" n="L07">○シヤクジユ<hi rend="small">積聚</hi>ノ事<hi rend="small">コト</hi>。先<hi rend="small">マヅ〱</hi>々センヤクヲアタヘベシ　加<hi rend="small">カ</hi>減<hi rend="small">ゲン</hi>散聚湯<hi rend="small">サンジユタウ</hi></ab>
+<pb n="056" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/55"/>
+<ab xml:id="c056R01" type="column" n="R01">柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">二兩</hi>　枳實<hi rend="small">三分</hi>　ハンカ<hi rend="small">二分</hi>　檳<hi rend="small">ヒン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">ジ</hi><hi rend="small">三分</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">二兩</hi>　三稜</ab>
+<ab xml:id="c056R02" type="column" n="R02"><hi rend="small">三分</hi><hi rend="small">是ハ山スゲノ｜子ノコトナリ</hi>　大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi><hi rend="small">二兩</hi>　門冬<hi rend="small">モントウ</hi><hi rend="small">一兩</hi>　桔<hi rend="small">キ</hi>梗<hi rend="small">キヤウ</hi><hi rend="small">二兩</hi>　甘<hi rend="small">カン</hi>草<hi rend="small">サウ</hi><hi rend="small">少</hi>　滑石<hi rend="small">クハツセキ</hi><hi rend="small">二兩</hi></ab>
+<ab xml:id="c056R03" type="column" n="R03">シヤクニハナホナホヒキウ圓<hi rend="small">ヱン</hi>肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニ候。五サウノシヤクニハ何<hi rend="small">イヅレ</hi>モ</ab>
+<ab xml:id="c056R04" type="column" n="R04">巴豆ノ入<hi rend="small">イリ</hi>候クスリ肝<hi rend="small">カン</hi>要ニ候マタ灸<hi rend="small">キウ</hi>所<hi rend="small">シヨ</hi>モ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候ヘドモ。先<hi rend="small">マヅ〱</hi>々シヤ<hi rend="small">浮</hi></ab>
+<ab xml:id="c056R05" type="column" n="R05">ヤク<hi rend="small">藥</hi>ヲシゲク用テ後<hi rend="small">ノチ</hi>灸<hi rend="small">キウ</hi>所<hi rend="small">シヨ</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。ビキウ圓<hi rend="small">ヱン</hi>バカリニテシヤク</ab>
+<ab xml:id="c056R06" type="column" n="R06">ジユ腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>消<hi rend="small">セウ</hi>シ候アマタ見申候。　磨<hi rend="small">マ</hi>積<hi rend="small">シヤク</hi>圓<hi rend="small">ヱン</hi>。　檳<hi rend="small">ヒン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">シ</hi><hi rend="small">三兩</hi></ab>
+<ab xml:id="c056R07" type="column" n="R07">黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">二兩</hi>　燕麦仁<hi rend="small">二兩</hi>　大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi><hi rend="small">三兩</hi>　木<hi rend="small">モク</hi>香<hi rend="small">カウ</hi><hi rend="small">三分</hi>　全蝎<hi rend="small">虫<hi rend="small">ムシ</hi>ニテ候シ｜ホツケニイタ</hi></ab>
+<ab xml:id="c056L01" type="column" n="L01"><hi rend="small">シ候ヲ水ニテシホヲ二三度アラヒ｜ホシテアブリテコニシテ用ルナリ</hi>是<hi rend="small">コレ</hi>ヲ朝<hi rend="small">アサ</hi>トク又子サマニ用候ヘバ必<hi rend="small">カナラズ</hi>シヤク消<hi rend="small">セウ</hi>シ</ab>
+<ab xml:id="c056L02" type="column" n="L02">申候。其<hi rend="small">ソノ</hi>上<hi rend="small">ウヘ</hi>彼<hi rend="small">カノ</hi>センヤクヲ用マタリ<hi rend="small">大便</hi>シブリ候ハヾ三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸サイサイ用</ab>
+<ab xml:id="c056L03" type="column" n="L03">ソレニテモ熱<hi rend="small">子ツ</hi>シ候ハヾビキウ圓<hi rend="small">ヱン</hi>肝要ニ候オコリサメ有<hi rend="small">アル</hi>ニイヨイヨ此<hi rend="small">コノ</hi></ab>
+<ab xml:id="c056L04" type="column" n="L04">クスリトモ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。シヤクニハオコリサメ定<hi rend="small">サダメ</hi>テアルモノニテ候。磨<hi rend="small">マ</hi>積<hi rend="small">シヤク</hi></ab>
+<ab xml:id="c056L05" type="column" n="L05">圓<hi rend="small">ヱン</hi>ニ全蝎ヲ入<hi rend="small">イレ</hi>候事<hi rend="small">コト</hi>秘<hi rend="small">ヒ</hi>事<hi rend="small">ジ</hi>ニテ候。是<hi rend="small">コレ</hi>ヲソヘ候ハズハ相<hi rend="small">サウ</hi>當ウスク可<hi rend="small">ベク</hi></ab>
+<ab xml:id="c056L06" type="column" n="L06">有<hi rend="small">アル</hi>之<hi rend="small">コレ</hi>候全蝎少<hi rend="small">スコシ</hi>モソヘ候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。アンチウ丸ヒレヤク圓<hi rend="small">ヱン</hi>モ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候</ab>
+<ab xml:id="c056L07" type="column" n="L07">○同カ<hi rend="small">好</hi>ウ物<hi rend="small">ブツ</hi>ノ事<hi rend="small">コト</hi>。　アハ。　ナス。　大<hi rend="small">タイ</hi>コン。　ホシナ。　ス。　ユス　梅</ab>
+<pb n="057" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/56"/>
+<ab xml:id="c057R01" type="column" n="R01">干。　トウグハ。　チヤ。　クス水<hi rend="small">ミヅ</hi>。　クズユ。　フキ。　タテ。　ウコキ。　カ</ab>
+<ab xml:id="c057R02" type="column" n="R02">ラシ。　オコ。　ミル。　コフ。　ウリ。　アンズ。　リンコ。　シヤクロ。　竹<hi rend="small">タケ</hi>ノコ</ab>
+<ab xml:id="c057R03" type="column" n="R03">松<hi rend="small">マツ</hi>タケ。　イハタケ。　カハヲフシ。　コチ。　アチ。　タヒ。　貝附。　スルメ。</ab>
+<ab xml:id="c057R04" type="column" n="R04">タコ。　サイ。　フナ。　サケ。　ナマコ。　ホヤ。　アユ。　ホシアハビ。　ウツラ。</ab>
+<ab xml:id="c057R05" type="column" n="R05">ヒバリ。　ガン　山<hi rend="small">ヤマ</hi>トリ。　如<hi rend="small">レ</hi>此<hi rend="small">コトクカク</hi>カキシルシ申候ヘトモ。近<hi rend="small">キン</hi>日<hi rend="small">ジツ</hi>煩<hi rend="small">ワヅラヒ</hi>候シヤク</ab>
+<ab xml:id="c057R06" type="column" n="R06">ニハナマウヲトリルイアシク候。此<hi rend="small">コノ</hi>カウ物<hi rend="small">ブツ</hi>ヒサシキシヤクニ可<hi rend="small">ベクレ</hi>用候</ab>
+<ab xml:id="c057R07" type="column" n="R07">○小兒<hi rend="small">セウニ</hi>腹<hi rend="small">ハラ</hi>ノ物ノ事。腹ノ物サシ出<hi rend="small">イデ</hi>オコリサメアルニ用候センヤク。</ab>
+<ab xml:id="c057L01" type="column" n="L01">加<hi rend="small">カ</hi>減<hi rend="small">ゲン</hi>消<hi rend="small">セウ</hi>疳<hi rend="small">カン</hi>湯<hi rend="small">タウ</hi>。　柴胡<hi rend="small">二兩</hi>　枳實<hi rend="small">三分</hi>　ハンカ<hi rend="small">二分</hi>　檳<hi rend="small">ヒン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">シ</hi><hi rend="small">二兩</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">コン</hi><hi rend="small">二兩</hi></ab>
+<ab xml:id="c057L02" type="column" n="L02">知母<hi rend="small">三兩</hi>　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi><hi rend="small">二分</hi>　甘<hi rend="small">カン</hi>草<hi rend="small">サウ</hi><hi rend="small">少</hi>　大<hi rend="small">タイ</hi>黃<hi rend="small">ワウ</hi>是<hi rend="small">コレ</hi>ヲハ。リ<hi rend="small">大便</hi>ニヨリテツカヒ申候リ</ab>
+<ab xml:id="c057L03" type="column" n="L03">ツカヘ候ニハ一兩モ二兩モ使<hi rend="small">ツカ</hi>ヒ申ナリ。但<hi rend="small">タヾシ</hi>ニガク候テノミ候事<hi rend="small">コト</hi>ヲイヤ</ab>
+<ab xml:id="c057L04" type="column" n="L04">カリ候ハヾ。大<hi rend="small">タイ</hi>黃<hi rend="small">ワウ</hi>ヲヒカヘワウゴンバカリツカヒ三ワウ丸ヒキウ圓<hi rend="small">ヱン</hi>ヲ用</ab>
+<ab xml:id="c057L05" type="column" n="L05">候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。ヒキウ圓<hi rend="small">ヱン</hi>一度<hi rend="small">ド</hi>ニ多ク用候テハ彌<hi rend="small">イヨ〱</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。サイサイ</ab>
+<ab xml:id="c057L06" type="column" n="L06">用候ハヾスコシヅヽモ夜<hi rend="small">ヨル〱</hi>々用候ヘバ。オノヅカラハラノ物<hi rend="small">モノ</hi>消<hi rend="small">セウ</hi>シオコリサ</ab>
+<ab xml:id="c057L07" type="column" n="L07">メモヤミ可<hi rend="small">ベクレ</hi>申候。三ワウ丸ナド用候ハ子トモリ<hi rend="small">大便</hi>下<hi rend="small">クダ</hi>リヤスク候ニハキウ</ab>
+<pb n="058" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/57"/>
+<ab xml:id="c058R01" type="column" n="R01">所<hi rend="small">シヨ</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候腹<hi rend="small">ハラ</hi>ノ物<hi rend="small">モノ</hi>又<hi rend="small">マタ</hi>虫<hi rend="small">ムシ</hi>ニサイ上<hi rend="small">シヤウ</hi>ノクスリ。　五<hi rend="small">コ</hi>疳<hi rend="small">カン</hi>保童<hi rend="small">ホウトウ</hi>圓<hi rend="small">ヱン</hi>。　黃<hi rend="small">ワウ</hi>連<hi rend="small">レン</hi></ab>
+<ab xml:id="c058R02" type="column" n="R02"><hi rend="small">三兩</hi>　檳<hi rend="small">ヒン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">ジ</hi><hi rend="small">三兩</hi>　陳<hi rend="small">チン</hi>皮<hi rend="small">ヒ</hi><hi rend="small">一兩</hi><hi rend="small">是ハ三年ヨリ｜内ノハアシク候</hi>　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">二兩</hi>　青黛<hi rend="small">二兩</hi>　文蛤</ab>
+<ab xml:id="c058R03" type="column" n="R03"><hi rend="small">二兩</hi><hi rend="small">是ハミヽ｜ブシノコト</hi>　龍<hi rend="small">リウ</hi>膽<hi rend="small">タン</hi><hi rend="small">二兩半</hi><hi rend="small">是ハリンダウノ｜子ノ事ニテ候</hi>　レンコシヒ<hi rend="small">一兩</hi><hi rend="small">是ハヲテケホノ根ノ事ナリ。イカニモ｜クロミヲヨクコソゲテ一夜白水ニヒ</hi></ab>
+<ab xml:id="c058R04" type="column" n="R04"><hi rend="small">タシイカニモマツ｜シテツカフナリ</hi>　蟬蛻<hi rend="small">二兩</hi><hi rend="small">是ハセミノモヌケノ事ニ候ソツトイリ候テイカニモ｜ヨクマツシテツカフベシ。是ハハウサウハシカナドニ無上ニテ候</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">二兩</hi></ab>
+<ab xml:id="c058R05" type="column" n="R05">雷<hi rend="small">ライ</hi>丸<hi rend="small">一兩</hi>。ツヨク<hi rend="small">強</hi>子ツ<hi rend="small">熱</hi>シリ<hi rend="small">大便</hi>モツカエ候ニハ。大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi>三兩バカリクハヘ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi></ab>
+<ab xml:id="c058R06" type="column" n="R06">候。又<hi rend="small">マタ</hi>ガマト申候ヒキカヘルヲクロヤキニシテソヘ候ヘバナホナホ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi></ab>
+<ab xml:id="c058R07" type="column" n="R07">候。ワザトコロシ候ヘバキヽ候ハス候。テンチシ人<hi rend="small">ヒト</hi>ノウチコロシ候ハイヨ</ab>
+<ab xml:id="c058L01" type="column" n="L01">イヨ相<hi rend="small">サウ</hi>當<hi rend="small">タウ</hi>カギリナク候。此<hi rend="small">コノ</hi>保童圓<hi rend="small">ホウトウヱン</hi>秘<hi rend="small">ヒ</hi>事<hi rend="small">ジ</hi>ニテ候ヘドモカキシルシ申</ab>
+<ab xml:id="c058L02" type="column" n="L02">候。タヾヒキウ圓<hi rend="small">ヱン</hi>肝<hi rend="small">カン</hi>要ニ候</ab>
+<ab xml:id="c058L03" type="column" n="L03">○腹<hi rend="small">ハラ</hi>ノ物カウ<hi rend="small">好</hi>物<hi rend="small">ブツ</hi>。　梅干。　カウノ物。　アハ。　ユツケ。　水ツケ。　チヤ。</ab>
+<ab xml:id="c058L04" type="column" n="L04">クス<hi rend="small">水｜ユ</hi>。　大コン。　ナ。　ホシナ。　ス。　ユス。　リンコ。　シトミ。　ナス。</ab>
+<ab xml:id="c058L05" type="column" n="L05">ウリ。　トウグハ。　アツキ。　タテ。　シヤクロ。　フユキ。　ウコキ。　コ子リ</ab>
+<ab xml:id="c058L06" type="column" n="L06">サハシカキ。　ジユクシ。少シヅヽ　トウフ。　クリ。　カヤノミ。　カツヲフシ。　コ</ab>
+<ab xml:id="c058L07" type="column" n="L07">チ。　スルメ　貝附。<hi rend="small">スミテ</hi>　タヒ。　サケ。　カト。　アヂ。　アハビ。　タラ</ab>
+<pb n="059" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/58"/>
+<ab xml:id="c059R01" type="column" n="R01"><hi rend="small">ヒタルヲ</hi>　サイ。<hi rend="small">シホツケ｜ヨク候</hi>　右<hi rend="small">ミギ</hi>トリルイハアシク候ウヲモ少<hi rend="small">セウ〱</hi>々ヅヽ用井候<unclear>ホ</unclear></ab>
+<ab xml:id="c059R02" type="column" n="R02">ハクルシカラズ。タヒイカニモヨクヤキテ用候ヘバヨク候。總<hi rend="small">ソウ</hi>別<hi rend="small">ベツ</hi>小兒<hi rend="small">セウニ</hi>ハ<unclear>ケ</unclear></ab>
+<ab xml:id="c059R03" type="column" n="R03">ツキフカキモノニテ候。ウヲトリ多ク用候ヘバ煩<hi rend="small">ワツラヒ</hi>出<hi rend="small">イデ</hi>可<hi rend="small">ベクレ</hi>申候。此<hi rend="small">コノ</hi>儀<hi rend="small">ギ</hi>肝<hi rend="small">カン</hi></ab>
+<ab xml:id="c059R04" type="column" n="R04">要ニ候</ab>
+<ab xml:id="c059R05" type="column" n="R05">○小兒<hi rend="small">セウニ</hi>アケヨノ事<hi rend="small">コト</hi>此<hi rend="small">コノ</hi>クスリ　清膈湯　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">一兩</hi>　枳實<hi rend="small">二分</hi>　ハン</ab>
+<ab xml:id="c059R06" type="column" n="R06">カ<hi rend="small">一分</hi>　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">二分</hi>　人参<hi rend="small">シンジン</hi><hi rend="small">一分</hi>　甘<hi rend="small">カン</hi>草<hi rend="small">サウ</hi><hi rend="small">少</hi>　門冬<hi rend="small">モントウ</hi><hi rend="small">二分</hi>　右アケヨハタイガ<hi rend="small">大概</hi></ab>
+<ab xml:id="c059R07" type="column" n="R07">イク<hi rend="small">霍</hi>ハクラン<hi rend="small">乱</hi>ノコヽロニ候。先<hi rend="small">マヅ〱</hi>々。クスリヲハ用候ハヌガ能<hi rend="small">ヨク</hi>候トキヤ</ab>
+<ab xml:id="c059L01" type="column" n="L01">クモトホク成<hi rend="small">ナリ</hi>候時<hi rend="small">ジ</hi>分<hi rend="small">ブン</hi>此<hi rend="small">コノ</hi>クスリヲスコシヅヽ水ナドニウメテ用サセラ</ab>
+<ab xml:id="c059L02" type="column" n="L02">レ候テ可<hi rend="small">レ</hi>然候。イトケナキ兒ニハ乳<hi rend="small">チ</hi>ノミセ候モノニ用サセソノ乳ヲ</ab>
+<ab xml:id="c059L03" type="column" n="L03">ノマセ候ヘバ能<hi rend="small">ヨク</hi>候。何<hi rend="small">イヅレ</hi>モキツクヤウ生<hi rend="small">ジヤウ</hi>アシク候。吐<hi rend="small">ト</hi>逆<hi rend="small">キヤク</hi>モクダリ<hi rend="small">瀉</hi>モト</ab>
+<ab xml:id="c059L04" type="column" n="L04">ホク成候時<hi rend="small">ジ</hi>分<hi rend="small">ブン</hi>ソツソツトサマスヤウ生<hi rend="small">ジヤウ</hi>可<hi rend="small">レ</hi>然候。其<hi rend="small">ソノ</hi>時<hi rend="small">トキ</hi>ハ人参ヲ</ab>
+<ab xml:id="c059L05" type="column" n="L05">ヒカヘ柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi>黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi>チト多クツカヒ用サセ候テノ可<hi rend="small">レ</hi>然候。夫<hi rend="small">ソレ</hi>ニテモ</ab>
+<ab xml:id="c059L06" type="column" n="L06">子ツシ候ハヾ三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸可<hi rend="small">レ</hi>然候。其<hi rend="small">ソノ</hi>上<hi rend="small">ウヘ</hi>モオコリサメ出來候ハヾビ<unclear>キ</unclear></ab>
+<ab xml:id="c059L07" type="column" n="L07">ウ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候。又センヤクニ大<hi rend="small">タイ</hi>黃<hi rend="small">ワウ</hi>芒<hi rend="small">バウ</hi>消<hi rend="small">セウ</hi>ナドヲ入候テ可<hi rend="small">レ</hi>然候</ab>
+<pb n="060" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/59"/>
+<ab xml:id="c060R01" type="column" n="R01">清<hi rend="small">セイ</hi>凉<hi rend="small">レウ</hi>丸<hi rend="small">グワン</hi>。　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi><hi rend="small">二兩</hi>　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">二兩</hi>　黃連<hi rend="small">二兩</hi>　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi><hi rend="small">二分</hi>　枳實<hi rend="small">一兩</hi></ab>
+<ab xml:id="c060R02" type="column" n="R02">滑石<hi rend="small">クハツセキ</hi><hi rend="small">一兩</hi>　門<hi rend="small">モン</hi>冬<hi rend="small">トウ</hi><hi rend="small">二兩</hi><hi rend="small">ナマシキヲシンヲトリイカニモ｜ヨクノリニスリ入候テアタフ</hi>　是<hi rend="small">コレ</hi>ヲアンチウ丸<hi rend="small">安虫丸</hi><hi rend="small">グワン</hi>ハウ<unclear>ドウ</unclear>圓<hi rend="small">保童</hi><hi rend="small">ヱン</hi></ab>
+<ab xml:id="c060R03" type="column" n="R03">ホドニマロメスコシヅヽ用候テ可<hi rend="small">レ</hi>然候ノミ得<hi rend="small">エ</hi>ヌワランベニハ乳<hi rend="small">チ</hi>ノマ</ab>
+<ab xml:id="c060R04" type="column" n="R04">セ候人<hi rend="small">ヒト</hi>ニ用サセ可<hi rend="small">レ</hi>然候。アケヨハキブクヤウ生<hi rend="small">ジヤウ</hi>アシク候。日カズヲ</ab>
+<ab xml:id="c060R05" type="column" n="R05">ヘテオコリサメ候テツヨク子ツ<hi rend="small">熱</hi>シリ<hi rend="small">大便</hi>モツカヘ候ハヾ。キツクサマシ候</ab>
+<ab xml:id="c060R06" type="column" n="R06">テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候</ab>
+<ab xml:id="c060R07" type="column" n="R07">○アケヨノカウ<hi rend="small">好</hi>物<hi rend="small">ブツ</hi>。　アハカユ。　白<hi rend="small">シラ</hi>カユ。　梅干。　カウノ物<hi rend="small">モノ</hi>。　大コン。</ab>
+<ab xml:id="c060L01" type="column" n="L01">ナ。　チヤ。　クス<hi rend="small">水｜ユ</hi>　フキ。　ウコキ。　ウリ。<hi rend="small">カイセ<gap reason="illegible"/>ニ｜ム用ニテ<unclear>候</unclear></hi>　リンコ。　アンス。</ab>
+<ab xml:id="c060L02" type="column" n="L02">ユス。　カウシ<hi rend="small">子ツスル時｜分ハヨク候</hi>　コ子リ。　サハシカキ。　此八分可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c060L03" type="column" n="L03">クダリ候物ヲバ御<hi rend="small">ゴ</hi>無<hi rend="small">ム</hi>用ニテ候。不<hi rend="small">ズレ</hi>及<hi rend="small">ヲヨバレ</hi>申魚鳥<hi rend="small">ギヨチヤウ</hi>一向<hi rend="small">イツカウニ</hi>御無用ニテ候</ab>
+<ab xml:id="c060L04" type="column" n="L04">○シハブキノ事<hi rend="small">コト</hi>。風<hi rend="small">カセ</hi>ヲ近<hi rend="small">チカ</hi>クヒキ候テシハフキ出候ニハ此<hi rend="small">コノ</hi>藥<hi rend="small">クスリ</hi></ab>
+<ab xml:id="c060L05" type="column" n="L05">清<hi rend="small">セイ</hi>解<hi rend="small">ゲ</hi>散<hi rend="small">サン</hi>。　葛<hi rend="small">カツ</hi>根<hi rend="small">コン</hi><hi rend="small">二兩</hi>　前胡<hi rend="small">一兩</hi>　香附子<hi rend="small">カウブシ</hi><hi rend="small">一兩</hi>　枳實<hi rend="small">三分</hi>　ハン</ab>
+<ab xml:id="c060L06" type="column" n="L06">カ<hi rend="small">二分</hi>　柴<hi rend="small">サイ</hi>胡<hi rend="small">コ</hi><hi rend="small">三兩</hi>　桔<hi rend="small">キ</hi>梗<hi rend="small">キヤウ</hi><hi rend="small">一分</hi>　芍藥<hi rend="small">シヤクヤク</hi><hi rend="small">二分</hi>　甘草<hi rend="small">少</hi>　如<hi rend="small">レ</hi>此合用<unclear>サセ</unclear></ab>
+<ab xml:id="c060L07" type="column" n="L07">熱<hi rend="small">子ツ</hi>シ候ハヾ此<hi rend="small">コノ</hi>間<hi rend="small">アヒダ</hi>ニハ。三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸可<hi rend="small">レ</hi>然候。如<hi rend="small">レ</hi>此用候テモシハブキツヨ<unclear>ク</unclear></ab>
+<pb n="061" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/60"/>
+<ab xml:id="c061R01" type="column" n="R01">クルシク候テ食事モナリリ<hi rend="small">大便</hi>モツカエコヽロニ候ハヽ又別<hi rend="small">ベツ</hi>ノクスリヲ用</ab>
+<ab xml:id="c061R02" type="column" n="R02">其<hi rend="small">ソノ</hi>後<hi rend="small">ノチ</hi>ヒキウ圓<hi rend="small">ヱン</hi>ヲ用可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。又前ノクスリニ　テレ<unclear>バ</unclear>ギヤ<gap reason="illegible"/><unclear>候</unclear>。</ab>
+<ab xml:id="c061R03" type="column" n="R03">ハズハ此<hi rend="small">コノ</hi>クスリ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。　加減<hi rend="small">カゲン</hi>清<hi rend="small">セイ</hi>肺<hi rend="small">ハイ</hi>湯<hi rend="small">タウ</hi>。　柴胡<hi rend="small">サイコ</hi>三兩　枳實二兩</ab>
+<ab xml:id="c061R04" type="column" n="R04">ハンカ<hi rend="small">半夏</hi>二分　黃<hi rend="small">ワウ</hi>芩<hi rend="small">コン</hi>二兩　芍藥三分　桔梗<hi rend="small">キキヤウ</hi>一分　知母三分　甘草少</ab>
+<ab xml:id="c061R05" type="column" n="R05">又<hi rend="small">マタ</hi>リ<hi rend="small">大便</hi>モツカエ候ハヾ大黃<hi rend="small">ダイワウ</hi>一兩ハカリクハヘベシコレヲ用サセラレ此<hi rend="small">コノ</hi></ab>
+<ab xml:id="c061R06" type="column" n="R06">間ニハ三<hi rend="small">サン</hi>ワウ九サイサイ用可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。此クスリニテモ。シハブキツヨク</ab>
+<ab xml:id="c061R07" type="column" n="R07">候ハヾヒキウ圓<hi rend="small">ヱン</hi>肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニ候。シハブキ寒<hi rend="small">カン</hi>ニ候トテ<unclear>身</unclear>ヲモアタヽメ子ツ</ab>
+<ab xml:id="c061L01" type="column" n="L01">スルモノヲ食<hi rend="small">シヨク</hi>シ。冬<hi rend="small">フユ</hi>ハ火<hi rend="small">ヒ</hi>ニアタリアマツサヘイリ湯<hi rend="small">ユ</hi>ナトイタシ候</ab>
+<ab xml:id="c061L02" type="column" n="L02">ヘバ。イヨイヨ上<hi rend="small">シヤウ</hi>實<hi rend="small">シツ</hi>ニナリ肺<hi rend="small">ハイ</hi>ノ藏<hi rend="small">ザウ</hi>ニ子ツキオコリ。イヨイヨシバグ</ab>
+<ab xml:id="c061L03" type="column" n="L03">キツヨク成<hi rend="small">ナリ</hi>候。トニカクニヒキウ圓<hi rend="small">ヱン</hi>肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニテ候。熱シ候ヘトモツメタキ</ab>
+<ab xml:id="c061L04" type="column" n="L04">物<hi rend="small">モノ</hi>ヲ食<hi rend="small">シヨク</hi>シ候ヘバ。當<hi rend="small">タウ</hi>意<hi rend="small">イ</hi>ハシハブキニアタリ候ヲ寒<hi rend="small">カン</hi>ト心<hi rend="small">コヽロ</hi>得<hi rend="small">エ</hi>テアタ</ab>
+<ab xml:id="c061L05" type="column" n="L05">タメ候ハヾイヨイヨシハブキ出<hi rend="small">イデ</hi>マシ可<hi rend="small">レ</hi>申候。アタヽカナル物<hi rend="small">モノ</hi>食<hi rend="small">シヨク</hi>シ</ab>
+<ab xml:id="c061L06" type="column" n="L06">候テコヽロヨキニハ其<hi rend="small">ソノ</hi>儀<hi rend="small">ギ</hi>ニテマカセ内ヲサマス養生<hi rend="small">ヤウジヤウ</hi>肝要<hi rend="small">カンヨウ</hi>ニ候<unclear>然</unclear><gap reason="illegible"/></ab>
+<ab xml:id="c061L07" type="column" n="L07">モ能<hi rend="small">ヨク</hi>候ヘトモ。ヒキウ圓<hi rend="small">ヱン</hi>ニハオトリ候。又久シクシハブキ出<hi rend="small">イデ</hi>サクニ子ツ</ab>
+<pb n="062" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/61"/>
+<ab xml:id="c062R01" type="column" n="R01">シ候ハヌニ可<hi rend="small">レ</hi>用クスリ。　加減<hi rend="small">カゲン</hi>潤<hi rend="small">ジユン</hi>肺<hi rend="small">ハイ</hi>湯<hi rend="small">トウ</hi>。　芘胡三兩　枳實三分</ab>
+<ab xml:id="c062R02" type="column" n="R02">ハンカ<hi rend="small">半夏</hi>二分　桔梗<hi rend="small">キキヤウ</hi>二分　知母三分　桑白皮三分<hi rend="small">クハノ木ノ｜子ノカハナリ</hi>　貝母二分<hi rend="small">カラノ<gap reason="illegible"/>リ｜<gap reason="illegible"/></hi></ab>
+<ab xml:id="c062R03" type="column" n="R03">茯<hi rend="small">ブク</hi>苓<hi rend="small">レウ</hi>一兩　檳榔子<hi rend="small">ビンラウジ</hi>二分　芍<hi rend="small">シヤク</hi>藥<hi rend="small">ヤク</hi>二分　黃<hi rend="small">ワウ</hi>芩<hi rend="small">コン</hi>一兩　甘草少　右<hi rend="small">ミギ</hi>カヤ</ab>
+<ab xml:id="c062R04" type="column" n="R04">ウニ合<hi rend="small">アハセ</hi>用サセ子ツキアルヤウニ候ハヾ三<hi rend="small">サン</hi>ワウ丸食<hi rend="small">シヨク</hi>後<hi rend="small">ゴ</hi>ニ用可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。</ab>
+<ab xml:id="c062R05" type="column" n="R05">シホウタン<hi rend="small">至寶丹</hi>セイシン<hi rend="small">清心</hi>圓<hi rend="small">ヱン</hi>ナド用候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。酒ヲノム人ハリキ圓<hi rend="small">ヱン</hi></ab>
+<ab xml:id="c062R06" type="column" n="R06">リチウ圓<hi rend="small">ヱン</hi>ナド少<hi rend="small">スコシ</hi>ヅヽ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。夫<hi rend="small">ソレ</hi>モ多ク用候ハヾ子ツキニ成<hi rend="small">ナリ</hi>シハブ</ab>
+<ab xml:id="c062R07" type="column" n="R07">キヤミガタク候。コヽモトノ分<hi rend="small">フン</hi>別<hi rend="small">ベツ</hi>肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニ候。ヒキウ圓<hi rend="small">ヱン</hi>ニテナクバシハブ</ab>
+<ab xml:id="c062L01" type="column" n="L01">キヤミ申マシク候。取<hi rend="small">トリ</hi>分<hi rend="small">ワケ</hi>シハブキニハヒキウ圓<hi rend="small">ヱン</hi>肝<hi rend="small">カン</hi><unclear>要</unclear><hi rend="small"><unclear>エウ</unclear></hi>ニ候</ab>
+<ab xml:id="c062L02" type="column" n="L02">○シハブキニタンノ多ク出ハ肺ノ熱<hi rend="small">子ツ</hi>氣<hi rend="small">キ</hi>ニテ候。子ノツヨク苦<hi rend="small">クル</hi>シキニハ</ab>
+<ab xml:id="c062L03" type="column" n="L03">出<hi rend="small">イデ</hi>候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。久<hi rend="small">ヒサシ</hi>ク出<hi rend="small">イデ</hi>候ニハヒキウ圓<hi rend="small">ヱン</hi>尤ニ候。但<hi rend="small">タヾシ</hi>酒ヲノム人ハヒキウ</ab>
+<ab xml:id="c062L04" type="column" n="L04">圓ヲ用候テモスミヤカニナホリガタク候。是<hi rend="small">コレ</hi>ニモ前ノセイハイ湯</ab>
+<ab xml:id="c062L05" type="column" n="L05">可<hi rend="small">レ</hi>然候。カヒナク候テ出候ニハ。牛<hi rend="small">ゴ</hi>黃<hi rend="small">ワウ</hi>圓<hi rend="small">ヱン</hi>清<hi rend="small">セイ</hi>心<hi rend="small">シン</hi>ナド少ヅヽ可<hi rend="small">レ</hi>然候。</ab>
+<ab xml:id="c062L06" type="column" n="L06">リ<hi rend="small">大便</hi>ナドクダリシハブキ出候ニハソカウ圓<hi rend="small">ヱン</hi>モ可<hi rend="small">レ</hi>然候。酒ノム人ニハリ</ab>
+<ab xml:id="c062L07" type="column" n="L07">キ圓<hi rend="small">ヱン</hi>リチウ圓モスコシヅヽ能<hi rend="small">ヨク</hi>候。ソノ内ツヽキ用候ハヾ子ツキニ</ab>
+<pb n="063" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/62"/>
+<ab xml:id="c063R01" type="column" n="R01">ナリ候テ後<hi rend="small">ノチ</hi>ヤミガタク候。其<hi rend="small">ソノ</hi>時<hi rend="small">トキ</hi>ハ。リ<hi rend="small">大便</hi>ナドヨキコロニ候ハヽヒキ</ab>
+<ab xml:id="c063R02" type="column" n="R02">ウ圓可<hi rend="small">レ</hi>然候。カヒナク候テ一度<hi rend="small">ド</hi>ニカズヲ用候ハ<unclear>ア</unclear>タリ可<hi rend="small"><unclear>レ</unclear></hi>申</ab>
+<ab xml:id="c063R03" type="column" n="R03">候少ツヽ用候テ可<hi rend="small">レ</hi>然候。リクタリ腹<hi rend="small">フク</hi>中モカヒナクシハブキ出候ニハ</ab>
+<ab xml:id="c063R04" type="column" n="R04">コノスリ少<hi rend="small">スコシ</hi>ツヽ用候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。又<hi rend="small">マタ</hi>コクスリ。　茯<hi rend="small">ブク</hi>苓<hi rend="small">レウ</hi>　人參<hi rend="small">ニンジン</hi></ab>
+<ab xml:id="c063R05" type="column" n="R05">桔梗<hi rend="small">キキヤウ</hi>二兩半　良薑三分　甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi>三分　黃<hi rend="small">ワウ</hi>耆<hi rend="small">ギ</hi>一兩　木香二分　如<hi rend="small">ゴトシレ</hi>此<hi rend="small">カクノ</hi></ab>
+<ab xml:id="c063R06" type="column" n="R06">粉<hi rend="small">コ</hi>ニシテ後<hi rend="small">ノチ</hi>取<hi rend="small">トリ</hi>合<hi rend="small">アハ</hi>セ能<hi rend="small">ヨク〳〵</hi>々末<hi rend="small">マツ</hi>シ合<hi rend="small">アハ</hi>セアフミ少<hi rend="small">スクナ</hi>ク候ハヽ甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi>ヲ</ab>
+<ab xml:id="c063R07" type="column" n="R07">ナホナホソヘ候テ可<hi rend="small">レ</hi>然候。カラミスクナク候ハ<unclear>ヽ</unclear>良薑ヲクハヘ可</ab>
+<ab xml:id="c063L01" type="column" n="L01">然<hi rend="small">シカルレ</hi>候。是<hi rend="small">コレ</hi>モ日<hi rend="small">ヒ</hi>々ニ用候ハヾ子ツキニナリ可<hi rend="small">ベクレ</hi>申<unclear>候</unclear>。リ<hi rend="small">大便</hi>トホク上實</ab>
+<ab xml:id="c063L02" type="column" n="L02">ノヤウニテ候ハヽ此<hi rend="small">コノ</hi>クスリノ間ニハ三<hi rend="small">サン</hi>ワウ丸スコシヅヽ用候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi></ab>
+<ab xml:id="c063L03" type="column" n="L03">候<hi rend="small">。</hi>リ<hi rend="small">大便</hi>モトホク腹<hi rend="small">フク</hi>中<hi rend="small">チウ</hi>トヽノヒ候ヤウニテシハブキヤマス候ハヾ。ヒ</ab>
+<ab xml:id="c063L04" type="column" n="L04">キウ圓<hi rend="small">ヱン</hi>ヲ少<hi rend="small">スコシ</hi>ヅヽ子サマニ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。</ab>
+<ab xml:id="c063L05" type="column" n="L05">○シハブキノ好物<hi rend="small">カウブツ</hi>。　アハ。　梅干。　フキ。　ウコキ。　チヤ。　クズ水<hi rend="small">ミヅ</hi>。</ab>
+<ab xml:id="c063L06" type="column" n="L06">クズユ。　カウノ物<hi rend="small">モノ</hi>。　大<hi rend="small">ダイ</hi>コン。　ナ。　トウフ。　ノリ。　カユ。　コブ。</ab>
+<ab xml:id="c063L07" type="column" n="L07">タデ。　フ。　ツキヅケ。　湯<hi rend="small">ユ</hi>ツケ。　白<hi rend="small">シラ</hi>カユ。　栗<hi rend="small">クリ</hi>。　ス。　ユス。　コチ。</ab>
+<pb n="064" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/63"/>
+<ab xml:id="c064R01" type="column" n="R01">ヒアヂ。　タヒ。　フナ。　カツヲフシ。　サイ。　タコ。　サケ。　貝附。</ab>
+<ab xml:id="c064R02" type="column" n="R02">カト。　スルメ。　エビ。　ナマコ。　アンカウ。　カハスヽキ。　<unclear>カシ</unclear>。　ウヅラ。</ab>
+<ab xml:id="c064R03" type="column" n="R03">如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カクノ</hi>ハカキシルシ候ヘドモ近<hi rend="small">キン</hi>日<hi rend="small">ジツ</hi>シハブキ<hi rend="small">咳</hi>出<hi rend="small">イデ</hi>候ニハ魚<hi rend="small">ウヲ</hi>鳥<hi rend="small">トリ</hi>アシク候</ab>
+<ab xml:id="c064R04" type="column" n="R04">○トケツ<hi rend="small">吐血</hi>ノ事<hi rend="small">コト</hi>。是<hi rend="small">コレ</hi>ハノド<hi rend="small">咽</hi>ヨリチ<hi rend="small">血</hi>ヲハク<hi rend="small">吐</hi>事<hi rend="small">コト</hi>ナリ。何<hi rend="small">ナニ</hi>煩<hi rend="small">ワヅラヒ</hi>ニテモチ<hi rend="small">血</hi>ヲハ</ab>
+<ab xml:id="c064R05" type="column" n="R05">キ候ハヾ大<hi rend="small">ダイ</hi>セツニ候。シハブキ<hi rend="small">欬</hi>ナド久<hi rend="small">ヒサシ</hi>クイタシ候テ痰<hi rend="small">タン</hi>ノ出<hi rend="small">イデ</hi>候ニチ<hi rend="small">血</hi></ab>
+<ab xml:id="c064R06" type="column" n="R06">マジリ候ニ不<hi rend="small">ズレ</hi>苦候モアリチ<hi rend="small">血</hi>バカリノドヨリ出<hi rend="small">イデ</hi>候ニハカナラマジク</ab>
+<ab xml:id="c064R07" type="column" n="R07">候ザリナガラサイシヨ<hi rend="small">最初</hi>ニ候ハヾクスリ用候テ<unclear>コ</unclear>ヽロミ候ベク候。</ab>
+<ab xml:id="c064L01" type="column" n="L01">加減<hi rend="small">カゲン</hi>和<hi rend="small">ワ</hi>血<hi rend="small">ケツ</hi>湯<hi rend="small">タウ</hi>。<hi rend="small">トケツノ｜センヤク</hi>　柴胡二兩　黃芩一兩半　<unclear>枳</unclear>實三分　ハン<hi rend="small">半</hi></ab>
+<ab xml:id="c064L02" type="column" n="L02">カ<hi rend="small">夏</hi>二分　芍藥<hi rend="small">シヤクヤク</hi>二分　地<hi rend="small">チ</hi>黃<hi rend="small">ワウ</hi>三分　竹<hi rend="small">カタナ｜ニテキザミ</hi>門冬二分　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi>二分　甘<hi rend="small">カン</hi></ab>
+<ab xml:id="c064L03" type="column" n="L03">草<hi rend="small">ザウ</hi>少　如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カクノ</hi>合<hi rend="small">アハセ</hi>用サセ此<hi rend="small">コノ</hi>間ニハ三<hi rend="small">サン</hi>ワウ丸サイサイ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。ツヨク</ab>
+<ab xml:id="c064L04" type="column" n="L04">子ツシオコリサメナト候テリ<hi rend="small">大便</hi>モツカヘ候ハヾビキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候脉</ab>
+<ab xml:id="c064L05" type="column" n="L05">キビシクドシユ有<hi rend="small">アル</hi>ハ大<hi rend="small">ダイ</hi>セツニ候。シハブキ<hi rend="small">欬</hi>ツヨク出<hi rend="small">イデ</hi>タンニチ<hi rend="small">血</hi>ノソヒ候ニ</ab>
+<ab xml:id="c064L06" type="column" n="L06">モ此クスリ可<hi rend="small">レ</hi>然候。又<hi rend="small">マタ</hi>吐血<hi rend="small">トケツ</hi>ノ丸藥。　三<hi rend="small">サン</hi>奇<hi rend="small">キ</hi>丸　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi>三兩　滑<hi rend="small"><unclear>カツ</unclear></hi></ab>
+<ab xml:id="c064L07" type="column" n="L07">石<hi rend="small">セキ</hi>二兩　犀<hi rend="small">サイ</hi>角<hi rend="small">カク</hi>一兩　黃<hi rend="small">ワウ</hi>連<hi rend="small">レン</hi>三兩　青黛一兩　地<hi rend="small">ヂ</hi>黃<hi rend="small">ワウ</hi>一兩　門冬<hi rend="small">モントウ</hi>一兩</ab>
+<pb n="065" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/64"/>
+<ab xml:id="c065R01" type="column" n="R01">●是<hi rend="small">コレ</hi>ホドニ丸五十粒<hi rend="small">リウ</hi>百粒ヅヽアシタゴト子サマゴトニ可<hi rend="small">レ</hi>然ツヨク</ab>
+<ab xml:id="c065R02" type="column" n="R02">子ツシ候テトケツスルニハヒキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候</ab>
+<ab xml:id="c065R03" type="column" n="R03">○トケツノカウ<hi rend="small">好</hi>物<hi rend="small">ブツ</hi>。　アハ。　アヅキ。　ナ。　大コン。　梅ボシ　カウノモノ。</ab>
+<ab xml:id="c065R04" type="column" n="R04">チヤ。　クズ水。　クズユ。　サハシカキ。　ミカン。　カウジ。　ユカウ。　ユス。</ab>
+<ab xml:id="c065R05" type="column" n="R05">ス。　キリムキ。　トウフ。　ウリ。　ナス。　サヽギ。　トウグハ。　ユツケ。</ab>
+<ab xml:id="c065R06" type="column" n="R06">白<hi rend="small">シラ</hi>カユ。　タデ。　青<hi rend="small">アヲ</hi>マメ。　カチクリ。　ワカメ。　コブノリ。　オゴ。　ミル。</ab>
+<ab xml:id="c065R07" type="column" n="R07">クロメ。　リンコ。　コチ。　カツヲフシ。　スルメ。　フナ。　サイ。　タヒ。　貝附。</ab>
+<ab xml:id="c065L01" type="column" n="L01">サケ。　田<hi rend="small">タ</hi>ニシ。　カハスヽキ。　タコ。　大エビ。　トリ<unclear>申</unclear>ハタシク候魚モ</ab>
+<ab xml:id="c065L02" type="column" n="L02">ハジメニハ用テアシク候久<hi rend="small">ヒサシ</hi>ク煩<hi rend="small">ワヅラヒ</hi>候ハヽ此<hi rend="small">コノ</hi>カウ物<hi rend="small">ブツ</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候トケツ<hi rend="small">吐血</hi>ハ上</ab>
+<ab xml:id="c065L03" type="column" n="L03">實ニテ候。シンノサウ<hi rend="small">心藏</hi>ヒノサウ<hi rend="small">脾藏</hi>ノ煩<hi rend="small">ワヅラヒ</hi>ニ候。是<hi rend="small">コレ</hi>モハジメニハサマスヤウ</ab>
+<ab xml:id="c065L04" type="column" n="L04">生<hi rend="small">シヤウ</hi>肝<hi rend="small">カン</hi>要<hi rend="small">エウ</hi>ニ候。又<hi rend="small">マタ</hi>唐瘡<hi rend="small">サウ</hi>ヲ煩<hi rend="small">ワヅラヒ</hi>候人<hi rend="small">ヒト</hi>ハ白<hi rend="small">シロ</hi>物<hi rend="small">モノ</hi>ノ入<hi rend="small">イリ</hi>候クスリヲ用候ヘ</ab>
+<ab xml:id="c065L05" type="column" n="L05">バノドヨリチナド出<hi rend="small">イデ</hi>候事<hi rend="small">コト</hi>アリ夫<hi rend="small">ソレ</hi>ハ不<hi rend="small">ズレ</hi>苦<hi rend="small">クルシカラ</hi>候</ab>
+<ab xml:id="c065L06" type="column" n="L06">○毒<hi rend="small">ドク</hi>ノ事<hi rend="small">コト</hi>ハサラニ有<hi rend="small">アル</hi>マシク候事ニ候ヘ共<hi rend="small">ドモニ</hi>カラノイシヨ<hi rend="small">唐医書</hi>ニモ出<hi rend="small">イデ</hi>候</ab>
+<ab xml:id="c065L07" type="column" n="L07">ニハカニ腹<hi rend="small">フク</hi>中イタミチヲハキ候ヲバ毒<hi rend="small">ドク</hi>ト申候。是<hi rend="small">コレ</hi>モサマスヤウ生</ab>
+<pb n="066" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/65"/>
+<ab xml:id="c066R01" type="column" n="R01">肝要ニ候。カラノイシヨニハヤブレ<hi rend="small">敗</hi>候タイコ<hi rend="small">鼓</hi>ノカハヲハヒ<hi rend="small">灰</hi>ニヤキ當坐<hi rend="small">ザ</hi></ab>
+<ab xml:id="c066R02" type="column" n="R02">ノミ候水<hi rend="small">ミヅ</hi>ニテ用候ヘバ毒<hi rend="small">ドク</hi>カヒ候人<hi rend="small">ヒト</hi>ノ名<hi rend="small">ナ</hi>ヲ口<hi rend="small">クチ</hi>ハシリ申候由カキシル<unclear>シ</unclear></ab>
+<ab xml:id="c066R03" type="column" n="R03">申候。先々セイタイ<hi rend="small">青黛</hi>圓<hi rend="small">ヱン</hi>ヲ用其<hi rend="small">ソノ</hi>後<hi rend="small">ノチ</hi>如<hi rend="small">ゴトクレ</hi>此<hi rend="small">カクノ</hi>イタシ候テコヽロミ申タク</ab>
+<ab xml:id="c066R04" type="column" n="R04">候早<hi rend="small">ハヤ</hi>ククロヤキヲ用候ハヾ子ツシ候テアシク候食事<hi rend="small">シヨクジ</hi>アタリ候</ab>
+<ab xml:id="c066R05" type="column" n="R05">テドクノミ候ヤウニ煩<hi rend="small">ワヅラヒ</hi>候ハヾヒキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候トキヤクイタシ。リ<hi rend="small">大便</hi></ab>
+<ab xml:id="c066R06" type="column" n="R06">モクダリ候ハヾ腹<hi rend="small">フク</hi>中<hi rend="small">チウ</hi>ニハ毒<hi rend="small">ドク</hi>ハトマリ申マジク候トカクシテ此<hi rend="small">コノ</hi>療治<hi rend="small">リヤウヂ</hi></ab>
+<ab xml:id="c066R07" type="column" n="R07">可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候但<hi rend="small">タヾシ</hi>本心<hi rend="small">ホンシン</hi>ヲウシナヒ候ハヾ先<hi rend="small">マヅ〳〵</hi>々セイタイ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候</ab>
+<ab xml:id="c066L01" type="column" n="L01">青<hi rend="small">セイ</hi>黛<hi rend="small">タイ</hi>圓<hi rend="small">ヱン</hi>。　トクノクスリ　青黛<hi rend="small">三兩｜カラヲ</hi>　ウワウ<hi rend="small"><unclear>一</unclear>兩｜カラヲ</hi>　明礬<hi rend="small">ミヤウバン</hi>一兩</ab>
+<ab xml:id="c066L02" type="column" n="L02">又<hi rend="small">マタ</hi>ウナキヲシホニシテアサゴト用候テ可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi>候。是<hi rend="small">コレ</hi>ハ後<hi rend="small">ノチ〳〵</hi>々ノヤウ生<hi rend="small">シヤウ</hi></ab>
+<ab xml:id="c066L03" type="column" n="L03">タルベク候。當意<hi rend="small">イ</hi>ハ子ツシ候ベク候。シンセン<hi rend="small">神仙</hi>モダイ一ノクスリニ候ヘドモ</ab>
+<ab xml:id="c066L04" type="column" n="L04">熱<hi rend="small">子ツ</hi>シ候ハヾキヽオトリ可<hi rend="small">ベクレ</hi>申候。先<hi rend="small">マヅ〳〵</hi>々セイタイ圓<hi rend="small">ヱン</hi>可<hi rend="small">レ</hi>然候。又<hi rend="small">マタ</hi>ユフガホ</ab>
+<ab xml:id="c066L05" type="column" n="L05">ヲ水<hi rend="small">ミヅ</hi>ニテセンジ朝<hi rend="small">アサ</hi>コト用候ヘバトキヤク候テドクモ下<hi rend="small">クダリ</hi>リ候。食事<hi rend="small">シヨクジ</hi></ab>
+<ab xml:id="c066L06" type="column" n="L06">モクダリ候テトキヤクノヤウニ煩<hi rend="small">ワヅラヒ</hi>候ハヾ。ナホナホヒキウ圓<hi rend="small">ヱン</hi>可<hi rend="small">ベクレ</hi>然<hi rend="small">シカル</hi><unclear>候</unclear></ab>
+<ab xml:id="c066L07" type="column" n="L07">○備<hi rend="small">ビ</hi>急<hi rend="small">キウ</hi>圓<hi rend="small">ヱン</hi>　大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi>五兩　黃<hi rend="small">ワウ</hi>芩<hi rend="small">コン</hi>三兩　青<hi rend="small">セイ</hi>黛<hi rend="small">タイ</hi>二分　芒<hi rend="small">ハウ</hi>消<hi rend="small">セウ</hi>二分</ab>
+<pb n="067" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/66"/>
+<ab xml:id="c067R01" type="column" n="R01">黃<hi rend="small">ワウ</hi>連<hi rend="small">レン</hi>一兩　巴豆三兩　金簿　ヂシノタキクヅ色<hi rend="small">イロ</hi>附<hi rend="small">ツケ</hi></ab>
+<ab xml:id="c067R02" type="column" n="R02">○三<hi rend="small">サン</hi>黃<hi rend="small">ワウ</hi>丸　大<hi rend="small">ダイ</hi>黃<hi rend="small">ワウ</hi>五兩　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi>三兩　黃<hi rend="small">ワウ</hi>連<hi rend="small">レン</hi>三兩</ab>
+<ab xml:id="c067R03" type="column" n="R03">○安<hi rend="small">アン</hi>虫<hi rend="small"><unclear>チウ</unclear></hi>丸　黃<hi rend="small">ワウ</hi>蘗<hi rend="small">バク</hi>五兩　苦參三兩　檳<hi rend="small">ビン</hi>榔<hi rend="small">ラウ</hi>子<hi rend="small">ジ</hi>一兩半　楊梅一兩<hi rend="small">是ハ｜山モヽ</hi></ab>
+<ab xml:id="c067R04" type="column" n="R04"><hi rend="small">イカハニ｜テ候</hi>　黃<hi rend="small">ワウ</hi>連<hi rend="small">レン</hi>三兩　黃<hi rend="small">ワウ</hi>芩<hi rend="small">ゴン</hi>一兩　莪茂一兩</ab>
+<ab xml:id="c067R05" type="column" n="R05">○理<hi rend="small">リ</hi>中<hi rend="small">チウ</hi>圓<hi rend="small">ヱン</hi>　乾薑五兩　人蔘三兩　白<hi rend="small">ビヤク</hi>术<hi rend="small">シユツ</hi>一兩　甘<hi rend="small">カン</hi>草<hi rend="small">ザウ</hi>三兩</ab>
+<ab xml:id="c067L01" type="column" n="L01">右此案<unclear>之</unclear>至極祝年<unclear>存</unclear>候<unclear>共</unclear><gap reason="illegible"/>之御<unclear>懇意</unclear></ab>
+<ab xml:id="c067L02" type="column" n="L02"><unclear>而</unclear>之上近年之御<unclear>懇志</unclear>を不慮<unclear>候</unclear>間</ab>
+<ab xml:id="c067L03" type="column" n="L03"><unclear>ゆへ</unclear>存不得申<unclear>在</unclear>路人之底<unclear>紙</unclear>ニ而書記</ab>
+<ab xml:id="c067L04" type="column" n="L04">進之候萬不一も能見へる<unclear>ら</unclear>迷惑<unclear>曲</unclear>爲要候</ab>
+<ab xml:id="c067L05" type="column" n="L05"><unclear>刀</unclear>人<unclear>之</unclear>申候方者穩<unclear>當</unclear>可<unclear>得</unclear>申候又<unclear>初樣</unclear>之</ab>
+<ab xml:id="c067L06" type="column" n="L06">書進候事と一向無辨候て私存<unclear>之</unclear><gap reason="illegible"/>之旨候</ab>
+<ab xml:id="c067L07" type="column" n="L07"><unclear>疏</unclear>才角之御能見<unclear>き</unclear>可有迷惑候御斷之間</ab>
+<pb n="068" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/67"/>
+<ab xml:id="c068R01" type="column" n="R01"><unclear>乍</unclear>候<unclear>承</unclear>候上者御人あら候<unclear>程</unclear>候御得心肝</ab>
+<ab xml:id="c068R02" type="column" n="R02">要之事ニ候</ab>
+<ab xml:id="c068R03" type="byline" n="R03"><unclear>三喜齋</unclear>昌純</ab>
+<ab xml:id="c068R04" type="byline" n="R04">天文十八年己酉十一月吉日</ab>
+<ab xml:id="c068R05" type="byline" n="R05"><unclear>茂呂</unclear>殿江<hi rend="small">參候</hi></ab>
+<ab xml:id="c068R06" type="imprint" n="R06">安永二癸巳九月吉旦　書林<hi rend="small">大坂高麗橋壹丁目｜藤屋<unclear>彌</unclear>兵衛梓行</hi></ab>
+<ab xml:id="c068L01" type="imprint" n="L01">眞　證</ab>
+<ab xml:id="c068L02" type="imprint" n="L02">每部須認</ab>
+<ab xml:id="c068L03" type="imprint" n="L03">此圖記</ab>
+<ab xml:id="c068L04" type="imprint" n="L04">安永二癸巳年九月</ab>
+<ab xml:id="c068L05" type="imprint" n="L05">大坂高麗橋一丁目角藤屋</ab>
+<ab xml:id="c068L06" type="imprint" n="L06">淺野彌兵衛版</ab>
+<pb n="069" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/68"/>
+<ab xml:id="c069R01" type="catalogue" n="R01">醫療手引草<hi rend="small">三河加藤謙齋翁著｜上編二册中編二册出來</hi></ab>
+<ab xml:id="c069R02" type="catalogue" n="R02">同下編續編　近刻</ab>
+<ab xml:id="c069R03" type="catalogue" n="R03">張氏醫通纂要<hi rend="small">加藤謙齋纂｜全一册</hi></ab>
+<ab xml:id="c069R04" type="catalogue" n="R04">治痢徑驗<hi rend="small">附和漢人參考｜再挍近刻</hi></ab>
+<ab xml:id="c069R05" type="catalogue" n="R05">方的<hi rend="small">加藤謙齋著的効方附六經證｜治綱領各病諸診　全一册</hi></ab>
+<ab xml:id="c069R06" type="catalogue" n="R06">サスノミコ<hi rend="small">道三脉論</hi>　全一册</ab>
+<ab xml:id="c069R07" type="catalogue" n="R07">醫方提要<hi rend="small">野村三友著</hi>　全十二册</ab>
+<ab xml:id="c069R08" type="catalogue" n="R08">天文醫案<hi rend="small">三喜齋昌純著｜三河　芳山立意｜加藤玄順挍</hi>　全一册</ab>
+<ab xml:id="c069R09" type="catalogue" n="R09"><hi rend="small">合｜類</hi>增益衆方規矩　全一册</ab>
+<ab xml:id="c069R10" type="catalogue" n="R10">食物和哥本草<hi rend="small"><unclear>ゑ</unclear>いろは分｜繪毒丸散入</hi>　全一册</ab>
+<ab xml:id="c069R11" type="catalogue" n="R11">仲景全書正誤<hi rend="small">医宗金鑑<unclear>拔</unclear>書｜全<gap reason="illegible"/>册</hi></ab>
+<ab xml:id="c069R12" type="catalogue" n="R12">大同類聚方<hi rend="small">安倍眞直出雲廣貞著｜全一册</hi></ab>
+<ab xml:id="c069R13" type="catalogue" n="R13">玉機微儀<hi rend="small">明　徐彦純｜劉宗厚輯</hi>全廿册</ab>
+<ab xml:id="c069R14" type="catalogue" n="R14">嚴氏濟世方<hi rend="small">明嚴用和撰</hi>全五册</ab>
+<ab xml:id="c069R15" type="catalogue" n="R15"><hi rend="small">撰｜注</hi>金匱通玄類證<hi rend="small">加藤謙齋先生著｜全一册　近刻</hi></ab>
+<ab xml:id="c069R16" type="catalogue" n="R16"><hi rend="small">汸｜玉</hi>六八本草<hi rend="small">右同著</hi>全二册近刻</ab>
+<pb n="070" facs="https://kokusho.nijl.ac.jp/biblio/300055487/canvas/69"/></div></body></text></TEI>
