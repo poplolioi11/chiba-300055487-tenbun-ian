@@ -2,13 +2,13 @@
 
 《天文醫案》是題三喜齋昌純的日本醫書，千葉大學藏本為安永二年（1773）刊本，扉頁題大阪星文堂，列若山立意評註、加藤玄順校正。上卷以辨別寒熱起筆，下卷從中風起述。敬齋在附言說明本書如何改寫原稿的平假名和行草字，也交代書名與傍註的來歷。讀者可據此比較片假名正文、旁列漢字與後加按語，研究醫學語彙如何隨刊印而改變。
 
-一冊 70 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。疑讀另標，未經人工全文校訂。
+一冊 70 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。
 
 Tenbun ian is a Japanese medical work attributed to Sankisai. Chiba University’s 1773 edition names the Osaka bookseller Seibundō and credits Wakayama 立意 and Katō 玄順 with commentary and correction. The upper volume opens with distinctions between cold and heat, the lower with chūfū. The editorial remarks explain how the editors recast a cursive manuscript in printed katakana and kanji. The juxtaposition of vernacular expressions, marginal characters and editorial commentary supports research on the history of medical language in Japan.
 
-All 70 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. Doubtful readings are marked. No full human collation.
+All 70 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation.
 
-**v0.1.0** · [本版下載](https://github.com/poplolioi11/chiba-300055487-tenbun-ian/releases/tag/v0.1.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055487) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055487/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055487-tenbun-ian)
+**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300055487-tenbun-ian/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055487) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055487/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055487-tenbun-ian)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -26,20 +26,20 @@ Read the right side first, then the left, with columns running from right to lef
 
 - [版面索引](regions.tsv) 列各幅的圖像區域。x、y 自左上起算，w、h 為寬及高，按 view_width、view_height 與原圖尺寸的比例換算。observed_index 為獨立版面觀察順序。邊界是估計值。
 - The region index gives estimated rectangles in pixels on scaled views. It does not supply individual character coordinates.
-- [small-text.tsv](small-text.tsv) 列 3526 段小字及訓讀標記。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
+- [small-text.tsv](small-text.tsv) 列 3508 段小字及訓讀標記。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。
 - Small-text offsets include the brackets and count Unicode code points from zero with an exclusive end. Nested notes have greater depth. Column positions do not specify individual glyph coordinates.
 
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標小字、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 77 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 250 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 160 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 151 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the source image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。 This initial edition has no review log.
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。對讀[初錄版](https://github.com/poplolioi11/chiba-300055487-tenbun-ian/tree/v0.1.0)。 The review log records editorial decisions, including unchanged and unresolved readings.
 - JSON and TSV retain the marked columns. TEI XML was parsed and checked against them without a formal TEI schema validation. The uncertainty index counts marked spans from offset zero within each column. Frame notes may overlap with those spans. Neither count measures errors.
 
 ## Methods
 
-<p>AI 依影像逐幅初錄。依原欄保留漢字、假名、句圈、訓點與雙行夾註。旁訓多隨所註詞末列出，原圖位置以影像為準。閱讀本保留本文與句讀，簡省旁訓。透字與印記分列幅註，蟲損與行草難辨處標疑。</p><p>Initial AI transcription from the images. The column edition records kanji, kana, punctuation, reading marks and interlinear text. Glosses usually follow the word they accompany. Consult the scans for exact placement. The reading edition retains punctuation and omits side glosses. Frame notes distinguish seals and show-through. Uncertain readings include damaged and cursive text.</p>
+<p>兩份獨立 AI 讀稿分開封存，逐幅對照原圖，保留校記與疑讀。依原欄保留漢字、假名、句圈、訓點與雙行夾註。旁訓多隨所註詞末列出，原圖位置以影像為準。閱讀本保留本文與句讀，簡省旁訓。透字與印記分列幅註，蟲損與行草難辨處標疑。</p><p>Two independent AI readings were checked against the scans. Decisions and uncertainties are recorded. The column edition records kanji, kana, punctuation, reading marks and interlinear text. Glosses usually follow the word they accompany. Consult the scans for exact placement. The reading edition retains punctuation and omits side glosses. Frame notes distinguish seals and show-through. Uncertain readings include damaged and cursive text.</p>
 
 ## Notes
 
@@ -49,6 +49,6 @@ Read the right side first, then the left, with columns running from right to lef
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu，GitHub [poplolioi11](https://github.com/poplolioi11)）整理。Chu, Chen-Yu (2026). *《天文醫案》（三喜齋昌純，安永二年，千葉大學附屬圖書館亥鼻分館，國書 300055487） / Tenbun ian — A Japanese Medical Casebook Attributed to Sankisai (1773 Edition)*. v0.1.0. GitHub. https://github.com/poplolioi11/chiba-300055487-tenbun-ian/releases/tag/v0.1.0
+曲宸宇（Chen-Yu Chu，GitHub [poplolioi11](https://github.com/poplolioi11)）整理。Chu, Chen-Yu (2026). *《天文醫案》（三喜齋昌純，安永二年，千葉大學附屬圖書館亥鼻分館，國書 300055487） / Tenbun ian — A Japanese Medical Casebook Attributed to Sankisai (1773 Edition)*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300055487-tenbun-ian/releases/tag/v0.2.0
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300055487-tenbun-ian/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).
