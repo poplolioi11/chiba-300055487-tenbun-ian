@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25650477",
+  "concept_doi": "10.5281/zenodo.25650459",
+  "base_archive_sha256": "0ac220d4e996fd83dcb8ccc8392bd511c1d7f70f192692d7c14081e24886d7f0",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 44,
+      "unit": "044L06",
+      "start": 2,
+      "end": 2,
+      "before": "",
+      "after": "ノリ",
+      "decision": "採用",
+      "reason": "フ與ヒ間在同一大字行內先見斜筆，再接兩豎長短異的リ。其後有圈。",
+      "source_image_sha256": "11e0a83f636d9288fc1dc1986be3fe8510dc3f9fb8638ee3dd9800de5deb618b",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055487/v4/CBUL/CBUL-11104/CBUL-11104-00043.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1203,
+        791,
+        1440,
+        2915
+      ],
+      "bbox_image_sha256": "11e0a83f636d9288fc1dc1986be3fe8510dc3f9fb8638ee3dd9800de5deb618b"
+    }
+  ]
+}

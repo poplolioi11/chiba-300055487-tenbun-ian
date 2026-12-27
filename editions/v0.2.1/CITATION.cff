@@ -1,0 +1,50 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "title": "《天文醫案》（三喜齋昌純，安永二年，千葉大學附屬圖書館亥鼻分館，國書 300055487） / Tenbun ian — A Japanese Medical Casebook Attributed to Sankisai (1773 Edition)",
+  "url": "https://github.com/poplolioi11/chiba-300055487-tenbun-ian/releases/tag/v0.2.1",
+  "version": "0.2.1",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "江戶時代",
+    "Edo period",
+    "漢方醫學",
+    "Kampo medicine",
+    "醫案",
+    "Medical casebooks",
+    "醫學術語",
+    "Medical terminology",
+    "症候描述",
+    "Symptom descriptions",
+    "醫學教育",
+    "Medical education",
+    "日本書籍史",
+    "Japanese book history",
+    "醫書評註",
+    "Medical commentary",
+    "假名",
+    "Kana",
+    "片假名",
+    "Katakana",
+    "訓讀",
+    "Japanese glosses",
+    "數位人文",
+    "Digital humanities",
+    "古籍轉錄",
+    "Historical text transcription"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055487-tenbun-ian",
+  "license": "CC-BY-4.0"
+}
